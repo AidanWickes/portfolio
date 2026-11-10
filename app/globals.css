@@ -1,65 +1,37 @@
 @import "tailwindcss";
 
 /* ─── Design Tokens ──────────────────────────────────────────────
-   Minimal, neutral system: near-black ink on warm off-white (light)
-   or the reverse (dark), following the visitor's OS setting.
-   Colour comes from the home page light trail, not the UI chrome.
-   Components use these semantic tokens so themes swap in one place.
+   Minimal, always-dark system: off-white text on pure black (matches
+   the home page light-trail canvas). Colour comes from the light
+   trail, not the UI chrome. Components use these semantic tokens.
    Every text/background pairing here passes WCAG AA (≥4.5:1).
    Type: font-sans (Host Grotesk) for everything, font-mono
    (Geist Mono) for small details like numbers and captions.
    ─────────────────────────────────────────────────────────────── */
 :root {
-  --ink: #0b0b0b;
-  --paper: #f4f4f1;
+  color-scheme: dark;
 
-  --background: var(--paper);
-  --foreground: var(--ink);
+  --background: #000000;
+  --foreground: #f2f2f2;
 
-  --primary: var(--ink);
-  --primary-foreground: var(--paper);
+  --primary: #f2f2f2;
+  --primary-foreground: #000000;
 
-  --secondary: #e6e6e1;
-  --secondary-foreground: var(--ink);
+  --secondary: #1c1c1c;
+  --secondary-foreground: #f2f2f2;
 
-  --muted: #ebebe7;
-  --muted-foreground: #5f5f5b;
+  --muted: #141414;
+  --muted-foreground: #a3a3a3;
 
-  --accent: #e6e6e1;
-  --accent-foreground: var(--ink);
+  --accent: #1c1c1c;
+  --accent-foreground: #f2f2f2;
 
-  --border: #d4d4ce;
-  --input: #8a8a84;
-  --ring: var(--ink);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: var(--ink);
-    --foreground: #f1f1f1;
-
-    --primary: #f1f1f1;
-    --primary-foreground: var(--ink);
-
-    --secondary: #1f1f1f;
-    --secondary-foreground: #f1f1f1;
-
-    --muted: #161616;
-    --muted-foreground: #a3a3a3;
-
-    --accent: #1f1f1f;
-    --accent-foreground: #f1f1f1;
-
-    --border: #2a2a2a;
-    --input: #6b6b6b;
-    --ring: #f1f1f1;
-  }
+  --border: #2a2a2a;
+  --input: #6b6b6b;
+  --ring: #f2f2f2;
 }
 
 @theme inline {
-  --color-ink: var(--ink);
-  --color-paper: var(--paper);
-
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 

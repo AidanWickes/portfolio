@@ -5,53 +5,38 @@ import { ColorItem, ColorPalette, Meta } from "@storybook/addon-docs/blocks";
 
 # Colours
 
-A neutral, minimal system: the UI stays monochrome so the home page light
-trail carries the colour. Use the semantic tokens in components
-(`bg-primary`, `text-muted-foreground`). Light/dark follows the visitor's OS setting.
+A minimal, always-dark system: off-white on pure black, matching the home page
+light-trail canvas. The UI stays monochrome so the light trail carries the colour.
+Use the semantic tokens in components (`bg-primary`, `text-muted-foreground`).
 
 ## Semantic tokens
 
-Each row shows **light → dark** theme values. All text pairings pass WCAG AA.
+All text pairings pass WCAG AA.
 
 <ColorPalette>
   <ColorItem
     title="background / foreground"
     subtitle="Page"
-    colors={{
-      light: "#F4F4F1",
-      "light text": "#0B0B0B",
-      dark: "#0B0B0B",
-      "dark text": "#F1F1F1"
-    }}
+    colors={{ background: "#000000", foreground: "#F2F2F2" }}
   />
   <ColorItem
     title="primary"
-    subtitle="Main actions (ink fill)"
-    colors={{ light: "#0B0B0B", dark: "#F1F1F1" }}
+    subtitle="Main actions (off-white fill, black text)"
+    colors={{ primary: "#F2F2F2", "primary text": "#000000" }}
   />
   <ColorItem
     title="secondary / accent"
     subtitle="Subtle fills, hover surfaces"
-    colors={{ light: "#E6E6E1", dark: "#1F1F1F" }}
+    colors={{ fill: "#1C1C1C" }}
   />
   <ColorItem
     title="muted"
     subtitle="Captions, supporting text"
-    colors={{
-      light: "#EBEBE7",
-      "light text": "#5F5F5B",
-      dark: "#161616",
-      "dark text": "#A3A3A3"
-    }}
+    colors={{ muted: "#141414", "muted text": "#A3A3A3" }}
   />
   <ColorItem
     title="border / input"
     subtitle="Hairlines, form fields (3:1)"
-    colors={{
-      "light border": "#D4D4CE",
-      "light input": "#8A8A84",
-      "dark border": "#2A2A2A",
-      "dark input": "#6B6B6B"
-    }}
+    colors={{ border: "#2A2A2A", input: "#6B6B6B" }}
   />
 </ColorPalette>

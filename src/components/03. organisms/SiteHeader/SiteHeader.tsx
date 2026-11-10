@@ -1,8 +1,7 @@
 // SiteHeader — shared top grid on every page, modelled on helloshivam.com:
 //   desktop (sm+): name + tagline | status | nav | year   (4 columns, ~24px, tight leading)
 //   mobile:        name + tagline across, then nav (left) and year (right); status hidden
-// Overlays the page (absolute) with white text + mix-blend-difference, so it reads light on
-// the dark home Hero and dark on light pages without per-page props.
+// Overlays the page (absolute) so the home Hero canvas runs behind it.
 import NextLink from "next/link";
 
 import { SiteNav } from "./SiteNav";
@@ -24,7 +23,7 @@ const lines = (items: string[]) =>
 
 export function SiteHeader({ name, tagline, status }: SiteHeaderProps) {
   return (
-    <header className="absolute inset-x-0 top-0 z-10 grid grid-cols-2 gap-x-6 gap-y-6 p-6 text-lg leading-[1.1] text-white mix-blend-difference sm:grid-cols-4 sm:text-xl lg:text-2xl">
+    <header className="absolute inset-x-0 top-0 z-10 grid grid-cols-2 gap-x-6 gap-y-6 p-6 text-lg leading-[1.1] text-foreground sm:grid-cols-4 sm:text-xl lg:text-2xl">
       <div className="col-span-2 sm:col-span-1">
         <NextLink
           href="/"

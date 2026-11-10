@@ -24,18 +24,7 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const OnLightPage: Story = {};
-
-/** Same header over the dark home canvas: mix-blend-difference flips it to light text. */
-export const OnDarkHero: Story = {
-  decorators: [
-    (Story) => (
-      <div className="h-56 bg-ink">
-        <Story />
-      </div>
-    )
-  ]
-};
+export const Default: Story = {};
 
 /** Current page is underlined and marked aria-current. */
 export const ActivePage: Story = {
