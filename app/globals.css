@@ -5,6 +5,8 @@
    Tailwind colours (bg-forest, text-sand…). Components should use
    the semantic tokens below so light/dark themes swap in one place.
    Every text/background pairing here passes WCAG AA (≥4.5:1).
+   Type: font-serif (Fraunces) headings, font-sans (Geist) body,
+   font-mono (Geist Mono) buttons and labels.
    Style is brutalist: square corners (no rounded-*), solid
    borders and hard offset shadows (shadow-brutal).
    ─────────────────────────────────────────────────────────────── */
@@ -87,6 +89,7 @@
   --shadow-brutal: 4px 4px 0 0 var(--foreground);
   --shadow-brutal-sm: 2px 2px 0 0 var(--foreground);
 
+  --font-serif: var(--font-fraunces), Georgia, serif;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }

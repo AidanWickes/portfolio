@@ -1,20 +1,21 @@
-// Heading — semantic heading with decoupled visual size.
+// Heading — Fraunces serif heading with decoupled visual size.
 // Use `as` to control the DOM element (h1–h6) and `size` for visual scale.
+// Size keys are the mobile size; 4xl–2xl step up at sm/lg breakpoints.
 import { cva, type VariantProps } from "cva";
 
 import type { HeadingLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 const heading = cva({
-  base: "font-semibold tracking-tight text-foreground",
+  base: "font-serif font-extrabold tracking-tight text-balance text-foreground",
   variants: {
     size: {
-      "4xl": "text-4xl leading-tight",
-      "3xl": "text-3xl leading-tight",
-      "2xl": "text-2xl leading-snug",
-      xl: "text-xl leading-snug",
-      lg: "text-lg leading-normal",
-      md: "text-base leading-normal"
+      "4xl": "text-4xl leading-none sm:text-6xl lg:text-7xl",
+      "3xl": "text-3xl leading-none sm:text-4xl lg:text-5xl",
+      "2xl": "text-2xl leading-tight sm:text-3xl",
+      xl: "text-xl leading-tight",
+      lg: "text-lg leading-snug",
+      md: "text-base leading-snug"
     }
   },
   defaultVariants: {

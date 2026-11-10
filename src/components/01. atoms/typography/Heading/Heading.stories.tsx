@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 
+import { Text } from "../Text/Text";
 import { Heading } from "./Heading";
 
 const meta = {
@@ -34,6 +35,23 @@ export const Scale: Story = {
       <Heading as="h4">Heading 4 — xl</Heading>
       <Heading as="h5">Heading 5 — lg</Heading>
       <Heading as="h6">Heading 6 — md</Heading>
+    </div>
+  )
+};
+
+export const WithBodyText: Story = {
+  render: () => (
+    <div className="flex max-w-prose flex-col gap-4">
+      <Heading as="h1">Building things that work</Heading>
+      <Text size="lg" color="muted">
+        Heading set in Fraunces, body copy in Geist. This pairing should read as
+        bold and editorial without fighting the square, hard-edged layout.
+      </Text>
+      <Heading as="h2">Selected projects</Heading>
+      <Text>
+        A short paragraph of body text to check line length, rhythm and contrast
+        against the heading above it. Body text stays at a comfortable 16px.
+      </Text>
     </div>
   )
 };

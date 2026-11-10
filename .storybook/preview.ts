@@ -1,6 +1,11 @@
 import type { Preview } from "@storybook/nextjs-vite";
 
+import { fontVariables } from "../src/lib/fonts";
+
 import "../app/globals.css";
+
+// Stories don't render app/layout.tsx, so apply the font variables to the iframe's <html> here.
+document.documentElement.classList.add(...fontVariables.split(" "));
 
 const preview: Preview = {
   parameters: {
