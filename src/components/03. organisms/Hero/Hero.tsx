@@ -1,27 +1,20 @@
-// Hero — full-viewport opener: interactive paint-mixing shader with the name in a solid slab.
-// The slab (solid background + 2px border) keeps the h1 readable over any paint colour.
-// Fallback when WebGPU is unavailable: CSS radial "paint blobs" in the palette.
-import Container from "@/components/01. atoms/Container/Container";
-import { Heading } from "@/components/01. atoms/typography/Heading/Heading";
-
-import { PaintBackground } from "./PaintBackground";
+// Hero — full-viewport home opener: the interactive LightTrail canvas, always dark in both themes.
+// The visible name lives in the SiteHeader; the h1 here is screen-reader only so the page
+// still has a proper heading. A faint CSS glow shows when WebGPU is unavailable.
+import { LightTrail, TRAIL_BACKGROUND } from "./LightTrail";
 
 export interface HeroProps {
-  name: string;
+  title: string;
 }
 
-export function Hero({ name }: HeroProps) {
+export function Hero({ title }: HeroProps) {
   return (
-    <section className="relative isolate flex min-h-svh items-end overflow-hidden border-b-2 border-foreground bg-forest bg-[radial-gradient(circle_at_25%_30%,var(--sand),transparent_35%),radial-gradient(circle_at_75%_65%,var(--fern),transparent_45%),radial-gradient(circle_at_55%_20%,var(--olive),transparent_30%)]">
-      <PaintBackground className="absolute inset-0 -z-10" />
-      <Container className="pointer-events-none pb-10 sm:pb-16">
-        <Heading
-          as="h1"
-          className="pointer-events-auto inline-block border-2 border-foreground bg-background px-4 py-3 sm:px-6"
-        >
-          {name}
-        </Heading>
-      </Container>
+    <section
+      className="relative isolate h-svh overflow-hidden bg-[radial-gradient(circle_at_60%_55%,#3b1d4a,transparent_45%)]"
+      style={{ backgroundColor: TRAIL_BACKGROUND }}
+    >
+      <h1 className="sr-only">{title}</h1>
+      <LightTrail className="absolute inset-0 -z-10" />
     </section>
   );
 }

@@ -12,7 +12,7 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-/** Drag across the canvas to pour paint; the marble underneath smears around the cursor. */
+/** Move the cursor across the canvas to draw a glowing, colour-cycling light trail. */
 export const Default: Story = {
-  args: { name: "Aidan Wickes" }
+  args: { title: "Aidan Wickes — computing lecturer" }
 };
