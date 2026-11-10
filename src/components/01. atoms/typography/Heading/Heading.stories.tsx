@@ -45,7 +45,7 @@ export const WithBodyText: Story = {
       <Heading as="h1">Building things that work</Heading>
       <Text size="lg" color="muted">
         Heading set in Fraunces, body copy in Geist. This pairing should read as
-        bold and editorial without fighting the square, hard-edged layout.
+        calm and editorial against the minimal, neutral layout.
       </Text>
       <Heading as="h2">Selected projects</Heading>
       <Text>

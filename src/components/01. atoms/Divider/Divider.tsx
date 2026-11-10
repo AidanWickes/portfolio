@@ -1,15 +1,14 @@
-// Divider — brutalist 2px rule in the foreground colour, horizontal or vertical.
-// Matches the 2px borders on Button/Badge.
+// Divider — 1px hairline in the border colour, horizontal or vertical.
 import { cva, type VariantProps } from "cva";
 
 import { cn } from "@/lib/utils";
 
 const divider = cva({
-  base: "shrink-0 border-0 bg-foreground",
+  base: "shrink-0 border-0 bg-border",
   variants: {
     orientation: {
-      horizontal: "h-0.5 w-full",
-      vertical: "h-full w-0.5"
+      horizontal: "h-px w-full",
+      vertical: "h-full w-px"
     }
   },
   defaultVariants: {

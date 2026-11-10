@@ -7,7 +7,7 @@ import type { HeadingLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 const heading = cva({
-  base: "font-serif font-extrabold tracking-tight text-balance text-foreground",
+  base: "font-serif font-medium tracking-tight text-balance text-foreground",
   variants: {
     size: {
       "4xl": "text-4xl leading-none sm:text-6xl lg:text-7xl",

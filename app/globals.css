@@ -1,71 +1,64 @@
 @import "tailwindcss";
 
 /* ─── Design Tokens ──────────────────────────────────────────────
-   Raw palette (forest, fern, olive, sand, mist) is exposed as
-   Tailwind colours (bg-forest, text-sand…). Components should use
-   the semantic tokens below so light/dark themes swap in one place.
+   Minimal, neutral system: near-black ink on warm off-white (light)
+   or the reverse (dark), following the visitor's OS setting.
+   Colour comes from the home page light trail, not the UI chrome.
+   Components use these semantic tokens so themes swap in one place.
    Every text/background pairing here passes WCAG AA (≥4.5:1).
-   Type: font-serif (Fraunces) headings, font-sans (Geist) body,
-   font-mono (Geist Mono) buttons and labels.
-   Style is brutalist: square corners (no rounded-*), solid
-   borders and hard offset shadows (shadow-brutal).
+   Type: font-serif (Fraunces) page headings, font-sans (Geist) body
+   and UI, font-mono (Geist Mono) small labels.
    ─────────────────────────────────────────────────────────────── */
 :root {
-  --forest: #14281d;
-  --fern: #355834;
-  --olive: #6e633d;
-  --sand: #c2a878;
-  --mist: #f1f5f2;
+  --ink: #0b0b0b;
+  --paper: #f4f4f1;
 
-  --background: var(--mist);
-  --foreground: var(--forest);
+  --background: var(--paper);
+  --foreground: var(--ink);
 
-  --primary: var(--fern);
-  --primary-foreground: var(--mist);
+  --primary: var(--ink);
+  --primary-foreground: var(--paper);
 
-  --secondary: var(--sand);
-  --secondary-foreground: var(--forest);
+  --secondary: #e6e6e1;
+  --secondary-foreground: var(--ink);
 
-  --muted: color-mix(in oklab, var(--sand) 20%, var(--mist));
-  --muted-foreground: var(--olive);
+  --muted: #ebebe7;
+  --muted-foreground: #5f5f5b;
 
-  --accent: color-mix(in oklab, var(--sand) 35%, var(--mist));
-  --accent-foreground: var(--forest);
+  --accent: #e6e6e1;
+  --accent-foreground: var(--ink);
 
-  --border: color-mix(in oklab, var(--olive) 30%, var(--mist));
-  --input: var(--olive);
-  --ring: var(--fern);
+  --border: #d4d4ce;
+  --input: #8a8a84;
+  --ring: var(--ink);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: var(--forest);
-    --foreground: var(--mist);
+    --background: var(--ink);
+    --foreground: #f1f1f1;
 
-    --primary: var(--sand);
-    --primary-foreground: var(--forest);
+    --primary: #f1f1f1;
+    --primary-foreground: var(--ink);
 
-    --secondary: var(--fern);
-    --secondary-foreground: var(--mist);
+    --secondary: #1f1f1f;
+    --secondary-foreground: #f1f1f1;
 
-    --muted: color-mix(in oklab, var(--fern) 40%, var(--forest));
-    --muted-foreground: var(--sand);
+    --muted: #161616;
+    --muted-foreground: #a3a3a3;
 
-    --accent: var(--fern);
-    --accent-foreground: var(--mist);
+    --accent: #1f1f1f;
+    --accent-foreground: #f1f1f1;
 
-    --border: color-mix(in oklab, var(--fern) 70%, var(--forest));
-    --input: var(--sand);
-    --ring: var(--sand);
+    --border: #2a2a2a;
+    --input: #6b6b6b;
+    --ring: #f1f1f1;
   }
 }
 
 @theme inline {
-  --color-forest: var(--forest);
-  --color-fern: var(--fern);
-  --color-olive: var(--olive);
-  --color-sand: var(--sand);
-  --color-mist: var(--mist);
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -85,9 +78,6 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-
-  --shadow-brutal: 4px 4px 0 0 var(--foreground);
-  --shadow-brutal-sm: 2px 2px 0 0 var(--foreground);
 
   --font-serif: var(--font-fraunces), Georgia, serif;
   --font-sans: var(--font-geist-sans);
