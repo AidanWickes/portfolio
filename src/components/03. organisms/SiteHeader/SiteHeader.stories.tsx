@@ -7,10 +7,14 @@ const meta = {
   component: SiteHeader,
   tags: ["autodocs"],
   parameters: { layout: "fullscreen" },
-  args: { name: "Aidan Wickes" },
+  args: {
+    name: "Aidan Wickes",
+    tagline: ["Lecturer,", "Assessor,", "& Teacher."],
+    status: ["Currently teaching at", "South Devon College"]
+  },
   decorators: [
     (Story) => (
-      <div className="relative h-48">
+      <div className="relative h-56">
         <Story />
       </div>
     )
@@ -26,7 +30,7 @@ export const OnLightPage: Story = {};
 export const OnDarkHero: Story = {
   decorators: [
     (Story) => (
-      <div className="h-48 bg-ink">
+      <div className="h-56 bg-ink">
         <Story />
       </div>
     )

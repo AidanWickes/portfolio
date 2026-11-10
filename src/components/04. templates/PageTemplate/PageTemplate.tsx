@@ -15,7 +15,7 @@ export function PageTemplate({
   children
 }: PageTemplateProps) {
   return (
-    <main className="px-6 pt-40 pb-24 sm:pt-48">
+    <main className="px-6 pt-56 pb-24 sm:pt-72">
       <div className="flex max-w-5xl flex-col gap-16">
         <SectionHeading level="h1" title={title} description={description} />
         {children}

@@ -18,7 +18,11 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${fontVariables} h-full antialiased`}>
       <body className="relative flex min-h-full flex-col">
-        <SiteHeader name="Aidan Wickes" />
+        <SiteHeader
+          name="Aidan Wickes"
+          tagline={["Lecturer,", "Assessor,", "& Teacher."]}
+          status={["Currently teaching at", "South Devon College"]}
+        />
         {children}
       </body>
     </html>

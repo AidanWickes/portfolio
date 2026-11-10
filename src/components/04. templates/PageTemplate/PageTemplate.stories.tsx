@@ -24,7 +24,11 @@ export const WithHeader: Story = {
   },
   render: (args) => (
     <div className="relative">
-      <SiteHeader name="Aidan Wickes" />
+      <SiteHeader
+        name="Aidan Wickes"
+        tagline={["Lecturer,", "Assessor,", "& Teacher."]}
+        status={["Currently teaching at", "South Devon College"]}
+      />
       <PageTemplate {...args}>
         <Text className="max-w-prose">Page content goes here.</Text>
       </PageTemplate>
