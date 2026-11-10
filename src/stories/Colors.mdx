@@ -1,0 +1,93 @@
+{/* Colors — design token reference. Source of truth: app/globals.css */}
+import { ColorItem, ColorPalette, Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Foundations/Colors" />
+
+# Colours
+
+Use the **semantic** tokens in components (`bg-primary`, `text-muted-foreground`).
+Raw palette names (`bg-forest`, `text-sand`) are for one-off brand moments only.
+
+## Palette
+
+<ColorPalette>
+  <ColorItem
+    title="forest"
+    subtitle="bg-forest"
+    colors={{ forest: "#14281D" }}
+  />
+  <ColorItem title="fern" subtitle="bg-fern" colors={{ fern: "#355834" }} />
+  <ColorItem title="olive" subtitle="bg-olive" colors={{ olive: "#6E633D" }} />
+  <ColorItem title="sand" subtitle="bg-sand" colors={{ sand: "#C2A878" }} />
+  <ColorItem title="mist" subtitle="bg-mist" colors={{ mist: "#F1F5F2" }} />
+</ColorPalette>
+
+## Semantic tokens
+
+Each row shows **light → dark** theme values.
+
+<ColorPalette>
+  <ColorItem
+    title="background / foreground"
+    subtitle="Page"
+    colors={{
+      light: "#F1F5F2",
+      "light text": "#14281D",
+      dark: "#14281D",
+      "dark text": "#F1F5F2"
+    }}
+  />
+  <ColorItem
+    title="primary"
+    subtitle="Main actions"
+    colors={{
+      light: "#355834",
+      "light text": "#F1F5F2",
+      dark: "#C2A878",
+      "dark text": "#14281D"
+    }}
+  />
+  <ColorItem
+    title="secondary"
+    subtitle="Supporting actions"
+    colors={{
+      light: "#C2A878",
+      "light text": "#14281D",
+      dark: "#355834",
+      "dark text": "#F1F5F2"
+    }}
+  />
+  <ColorItem
+    title="muted"
+    subtitle="Subtle surfaces, captions"
+    colors={{
+      light: "color-mix(in oklab, #C2A878 20%, #F1F5F2)",
+      "light text": "#6E633D",
+      dark: "color-mix(in oklab, #355834 40%, #14281D)",
+      "dark text": "#C2A878"
+    }}
+  />
+  <ColorItem
+    title="accent"
+    subtitle="Hover surfaces"
+    colors={{
+      light: "color-mix(in oklab, #C2A878 35%, #F1F5F2)",
+      dark: "#355834"
+    }}
+  />
+  <ColorItem
+    title="border / ring"
+    subtitle="Dividers, focus"
+    colors={{
+      "light border": "color-mix(in oklab, #6E633D 30%, #F1F5F2)",
+      "light ring": "#355834",
+      "dark border": "color-mix(in oklab, #355834 70%, #14281D)",
+      "dark ring": "#C2A878"
+    }}
+  />
+  <ColorItem
+    title="destructive"
+    subtitle="Off-palette, errors only"
+    colors={{ rust: "#8F3B2B" }}
+  />
+</ColorPalette>

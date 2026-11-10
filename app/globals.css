@@ -1,28 +1,40 @@
 @import "tailwindcss";
 
-/* ─── Design Tokens ──────────────────────────────────────────── */
+/* ─── Design Tokens ──────────────────────────────────────────────
+   Raw palette (forest, fern, olive, sand, mist) is exposed as
+   Tailwind colours (bg-forest, text-sand…). Components should use
+   the semantic tokens below so light/dark themes swap in one place.
+   Every text/background pairing here passes WCAG AA (≥4.5:1).
+   ─────────────────────────────────────────────────────────────── */
 :root {
-  --background: #ffffff;
-  --foreground: #09090b;
+  --forest: #14281d;
+  --fern: #355834;
+  --olive: #6e633d;
+  --sand: #c2a878;
+  --mist: #f1f5f2;
+  --rust: #8f3b2b; /* off-palette: only for destructive states */
 
-  --primary: #18181b;
-  --primary-foreground: #fafafa;
+  --background: var(--mist);
+  --foreground: var(--forest);
 
-  --secondary: #f4f4f5;
-  --secondary-foreground: #18181b;
+  --primary: var(--fern);
+  --primary-foreground: var(--mist);
 
-  --muted: #f4f4f5;
-  --muted-foreground: #71717a;
+  --secondary: var(--sand);
+  --secondary-foreground: var(--forest);
 
-  --accent: #f4f4f5;
-  --accent-foreground: #18181b;
+  --muted: color-mix(in oklab, var(--sand) 20%, var(--mist));
+  --muted-foreground: var(--olive);
 
-  --destructive: #ef4444;
-  --destructive-foreground: #fafafa;
+  --accent: color-mix(in oklab, var(--sand) 35%, var(--mist));
+  --accent-foreground: var(--forest);
 
-  --border: #e4e4e7;
-  --input: #e4e4e7;
-  --ring: #18181b;
+  --destructive: var(--rust);
+  --destructive-foreground: var(--mist);
+
+  --border: color-mix(in oklab, var(--olive) 30%, var(--mist));
+  --input: var(--olive);
+  --ring: var(--fern);
 
   --radius-sm: 0.25rem;
   --radius-md: 0.375rem;
@@ -32,31 +44,34 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #09090b;
-    --foreground: #fafafa;
+    --background: var(--forest);
+    --foreground: var(--mist);
 
-    --primary: #fafafa;
-    --primary-foreground: #09090b;
+    --primary: var(--sand);
+    --primary-foreground: var(--forest);
 
-    --secondary: #27272a;
-    --secondary-foreground: #fafafa;
+    --secondary: var(--fern);
+    --secondary-foreground: var(--mist);
 
-    --muted: #27272a;
-    --muted-foreground: #a1a1aa;
+    --muted: color-mix(in oklab, var(--fern) 40%, var(--forest));
+    --muted-foreground: var(--sand);
 
-    --accent: #27272a;
-    --accent-foreground: #fafafa;
+    --accent: var(--fern);
+    --accent-foreground: var(--mist);
 
-    --destructive: #ef4444;
-    --destructive-foreground: #fafafa;
-
-    --border: #27272a;
-    --input: #27272a;
-    --ring: #d4d4d8;
+    --border: color-mix(in oklab, var(--fern) 70%, var(--forest));
+    --input: var(--sand);
+    --ring: var(--sand);
   }
 }
 
 @theme inline {
+  --color-forest: var(--forest);
+  --color-fern: var(--fern);
+  --color-olive: var(--olive);
+  --color-sand: var(--sand);
+  --color-mist: var(--mist);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 
