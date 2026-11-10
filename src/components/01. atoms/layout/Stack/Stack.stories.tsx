@@ -27,7 +27,7 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 const Box = ({ label }: { label: string }) => (
-  <div className="rounded bg-secondary px-3 py-2 text-sm text-secondary-foreground">
+  <div className="bg-secondary px-3 py-2 text-sm text-secondary-foreground">
     {label}
   </div>
 );

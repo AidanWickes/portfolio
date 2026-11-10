@@ -9,7 +9,7 @@ const meta = {
   argTypes: {
     variant: {
       control: "select",
-      options: ["default", "secondary", "outline", "destructive"]
+      options: ["default", "secondary", "outline"]
     }
   }
 } satisfies Meta<typeof Badge>;
@@ -29,17 +29,12 @@ export const Outline: Story = {
   args: { variant: "outline", children: "Beta" }
 };
 
-export const Destructive: Story = {
-  args: { variant: "destructive", children: "Deprecated" }
-};
-
 export const AllVariants: Story = {
   render: () => (
     <div className="flex items-center gap-2">
       <Badge variant="default">New</Badge>
       <Badge variant="secondary">Draft</Badge>
       <Badge variant="outline">Beta</Badge>
-      <Badge variant="destructive">Deprecated</Badge>
     </div>
   )
 };

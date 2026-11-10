@@ -5,6 +5,8 @@
    Tailwind colours (bg-forest, text-sand…). Components should use
    the semantic tokens below so light/dark themes swap in one place.
    Every text/background pairing here passes WCAG AA (≥4.5:1).
+   Style is brutalist: square corners (no rounded-*), solid
+   borders and hard offset shadows (shadow-brutal).
    ─────────────────────────────────────────────────────────────── */
 :root {
   --forest: #14281d;
@@ -12,7 +14,6 @@
   --olive: #6e633d;
   --sand: #c2a878;
   --mist: #f1f5f2;
-  --rust: #8f3b2b; /* off-palette: only for destructive states */
 
   --background: var(--mist);
   --foreground: var(--forest);
@@ -29,17 +30,9 @@
   --accent: color-mix(in oklab, var(--sand) 35%, var(--mist));
   --accent-foreground: var(--forest);
 
-  --destructive: var(--rust);
-  --destructive-foreground: var(--mist);
-
   --border: color-mix(in oklab, var(--olive) 30%, var(--mist));
   --input: var(--olive);
   --ring: var(--fern);
-
-  --radius-sm: 0.25rem;
-  --radius-md: 0.375rem;
-  --radius-lg: 0.5rem;
-  --radius-xl: 0.75rem;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -87,17 +80,12 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
 
-  --color-destructive: var(--destructive);
-  --color-destructive-foreground: var(--destructive-foreground);
-
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  --radius-sm: var(--radius-sm);
-  --radius-md: var(--radius-md);
-  --radius-lg: var(--radius-lg);
-  --radius-xl: var(--radius-xl);
+  --shadow-brutal: 4px 4px 0 0 var(--foreground);
+  --shadow-brutal-sm: 2px 2px 0 0 var(--foreground);
 
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
