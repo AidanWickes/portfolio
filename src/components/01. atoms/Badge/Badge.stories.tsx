@@ -9,7 +9,7 @@ const meta = {
   argTypes: {
     variant: {
       control: "select",
-      options: ["default", "secondary", "outline"]
+      options: ["primary", "secondary", "outline"]
     }
   }
 } satisfies Meta<typeof Badge>;
@@ -17,24 +17,38 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Default: Story = {
-  args: { variant: "default", children: "New" }
+export const Primary: Story = {
+  args: { variant: "primary", children: "Next.js" }
 };
 
 export const Secondary: Story = {
-  args: { variant: "secondary", children: "Draft" }
+  args: { variant: "secondary", children: "In progress" }
 };
 
 export const Outline: Story = {
-  args: { variant: "outline", children: "Beta" }
+  args: { variant: "outline", children: "TypeScript" }
 };
 
 export const AllVariants: Story = {
   render: () => (
     <div className="flex items-center gap-2">
-      <Badge variant="default">New</Badge>
-      <Badge variant="secondary">Draft</Badge>
-      <Badge variant="outline">Beta</Badge>
+      <Badge variant="primary">Next.js</Badge>
+      <Badge variant="secondary">In progress</Badge>
+      <Badge variant="outline">TypeScript</Badge>
+    </div>
+  )
+};
+
+export const TechStack: Story = {
+  render: () => (
+    <div className="flex max-w-sm flex-wrap gap-2">
+      {["React", "TypeScript", "Tailwind", "Storybook", "Vitest", "Figma"].map(
+        (tag) => (
+          <Badge key={tag} variant="outline">
+            {tag}
+          </Badge>
+        )
+      )}
     </div>
   )
 };
