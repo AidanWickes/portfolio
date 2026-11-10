@@ -27,4 +27,4 @@ await page.screenshot({ path: "out.png" });
 - Component props + defaults: `node_modules/shaders/dist/core/shaders/<Name>/index.d.ts`.
 - Effects (Liquify, Watercolor) wrap children: `<Liquify><FlowingGradient /></Liquify>`.
 - To compare variants, render several `<Shader>`s in a temporary `app/lab/page.tsx` grid; delete it and `.next/` after (stale route types break `tsc`).
-- Hero tuning notes: Marble reads as camouflage, white InkFlow reads as smoke; FlowingGradient + Liquify + hardLight sand InkFlow reads as paint.
+- Hero tuning notes (LightTrail): big InkFlow radius or low decay fills the screen with smoke; ChromaticAberration makes edges blocky. Small radius (~0.28), decay ~0.9, curl ~8, a white CursorTrail head and Glow(size 72) match the reference. Earlier paint version: Marble read as camo, FlowingGradient + Liquify read as paint.
