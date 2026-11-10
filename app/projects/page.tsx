@@ -6,9 +6,6 @@ export const metadata: Metadata = { title: "Projects" };
 
 export default function ProjectsPage() {
   return (
-    <PageTemplate
-      title="Projects"
-      description="Things I've designed and built."
-    />
+    <PageTemplate title="Projects" intro="Things I've designed and built." />
   );
 }

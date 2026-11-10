@@ -5,5 +5,5 @@ import { PageTemplate } from "@/components/04. templates/PageTemplate/PageTempla
 export const metadata: Metadata = { title: "Contact" };
 
 export default function ContactPage() {
-  return <PageTemplate title="Contact" description="Get in touch." />;
+  return <PageTemplate title="Contact" intro="Get in touch." />;
 }

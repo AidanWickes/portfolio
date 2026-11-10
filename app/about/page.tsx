@@ -8,7 +8,7 @@ export default function AboutPage() {
   return (
     <PageTemplate
       title="About"
-      description="Computing lecturer and assessor at South Devon College in Torquay, Devon."
+      intro="Computing lecturer and assessor at South Devon College in Torquay, Devon."
     />
   );
 }

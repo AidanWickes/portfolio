@@ -1,6 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 
-import { Text } from "../../01. atoms/typography/Text/Text";
 import { SiteHeader } from "../../03. organisms/SiteHeader/SiteHeader";
 import { PageTemplate } from "./PageTemplate";
 
@@ -20,7 +19,7 @@ type Story = StoryObj<typeof meta>;
 export const WithHeader: Story = {
   args: {
     title: "About",
-    description: "Computing lecturer and assessor at South Devon College."
+    intro: "Computing lecturer and assessor at South Devon College."
   },
   render: (args) => (
     <div className="relative">
@@ -30,7 +29,7 @@ export const WithHeader: Story = {
         status={["Currently teaching at", "South Devon College"]}
       />
       <PageTemplate {...args}>
-        <Text className="max-w-prose">Page content goes here.</Text>
+        <p>Page content inherits the same type scale.</p>
       </PageTemplate>
     </div>
   )

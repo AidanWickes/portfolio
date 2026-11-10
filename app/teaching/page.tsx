@@ -8,7 +8,7 @@ export default function TeachingPage() {
   return (
     <PageTemplate
       title="Teaching"
-      description="BTEC Level 2 and 3, and FdSc Computing at Levels 4 and 5."
+      intro="BTEC Level 2 and 3, and FdSc Computing at Levels 4 and 5."
     />
   );
 }
