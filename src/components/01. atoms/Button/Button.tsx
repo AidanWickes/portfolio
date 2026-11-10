@@ -2,11 +2,12 @@
 // Hover shrinks the shadow, press flattens it (the button "sinks" into the page).
 // Variants: primary, secondary, outline, ghost (ghost has no border/shadow)
 // Sizes: sm, md, lg (md and lg meet the 44px touch target)
+// buttonVariants is exported so Link can render the same look as an <a>.
 import { cva, type VariantProps } from "cva";
 
 import { cn } from "@/lib/utils";
 
-const button = cva({
+export const buttonVariants = cva({
   base: [
     "inline-flex items-center justify-center gap-2 whitespace-nowrap",
     "border-2 border-foreground font-mono font-bold uppercase tracking-wider",
@@ -47,10 +48,13 @@ const button = cva({
 export interface ButtonProps
   extends
     React.ButtonHTMLAttributes<HTMLButtonElement>,
-    VariantProps<typeof button> {}
+    VariantProps<typeof buttonVariants> {}
 
 export function Button({ className, variant, size, ...props }: ButtonProps) {
   return (
-    <button className={cn(button({ variant, size }), className)} {...props} />
+    <button
+      className={cn(buttonVariants({ variant, size }), className)}
+      {...props}
+    />
   );
 }
