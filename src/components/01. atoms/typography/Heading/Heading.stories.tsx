@@ -44,8 +44,8 @@ export const WithBodyText: Story = {
     <div className="flex max-w-prose flex-col gap-4">
       <Heading as="h1">Building things that work</Heading>
       <Text size="lg" color="muted">
-        Heading set in Fraunces, body copy in Geist. This pairing should read as
-        calm and editorial against the minimal, neutral layout.
+        Headings and body copy both in Host Grotesk; size and colour do the work
+        instead of a second typeface.
       </Text>
       <Heading as="h2">Selected projects</Heading>
       <Text>

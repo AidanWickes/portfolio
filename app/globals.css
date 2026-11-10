@@ -6,8 +6,8 @@
    Colour comes from the home page light trail, not the UI chrome.
    Components use these semantic tokens so themes swap in one place.
    Every text/background pairing here passes WCAG AA (≥4.5:1).
-   Type: font-serif (Fraunces) page headings, font-sans (Geist) body
-   and UI, font-mono (Geist Mono) small labels.
+   Type: font-sans (Host Grotesk) for everything, font-mono
+   (Geist Mono) for small details like numbers and captions.
    ─────────────────────────────────────────────────────────────── */
 :root {
   --ink: #0b0b0b;
@@ -79,8 +79,7 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  --font-serif: var(--font-fraunces), Georgia, serif;
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-host-grotesk), Arial, Helvetica, sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
@@ -88,5 +87,5 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
 }

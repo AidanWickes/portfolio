@@ -1,5 +1,5 @@
 // SectionHeading — opener for each page section (About, Projects, Teaching, Contact).
-// Composes: mono eyebrow label (plain name, e.g. "Projects") + Fraunces Heading + optional
+// Composes: mono eyebrow label (plain name, e.g. "Projects") + Heading + optional
 // muted intro Text. `level` sets the heading element (default h2; pages pass "h1").
 import { Heading } from "@/components/01. atoms/typography/Heading/Heading";
 import { Text } from "@/components/01. atoms/typography/Text/Text";

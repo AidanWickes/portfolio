@@ -1,4 +1,4 @@
-// Button — minimal pill action: 1px border or solid fill, Geist medium label.
+// Button — minimal pill action: 1px border or solid fill, Host Grotesk medium label.
 // Hover shifts the fill colour; no shadows or movement.
 // Variants: primary (ink fill), secondary (subtle fill), outline (hairline), ghost (text only)
 // Sizes: sm, md, lg (md and lg meet the 44px touch target)

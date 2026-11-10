@@ -1,15 +1,9 @@
 // Site fonts (next/font). Shared by app/layout.tsx and .storybook/preview.ts.
-// Fraunces = headings (font-serif), Geist = body (font-sans), Geist Mono = labels/buttons (font-mono).
-import { Fraunces, Geist, Geist_Mono } from "next/font/google";
+// Host Grotesk = everything (font-sans), Geist Mono = small details like numbers and captions (font-mono).
+import { Geist_Mono, Host_Grotesk } from "next/font/google";
 
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
-  subsets: ["latin"],
-  axes: ["opsz"]
-});
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const hostGrotesk = Host_Grotesk({
+  variable: "--font-host-grotesk",
   subsets: ["latin"]
 });
 
@@ -19,6 +13,6 @@ const geistMono = Geist_Mono({
 });
 
 /** Apply to <html> so the font CSS variables are available everywhere. */
-export const fontVariables = [fraunces, geistSans, geistMono]
+export const fontVariables = [hostGrotesk, geistMono]
   .map((font) => font.variable)
   .join(" ");

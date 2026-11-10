@@ -1,4 +1,4 @@
-// Heading — Fraunces serif heading with decoupled visual size.
+// Heading — Host Grotesk heading (regular weight, tight tracking) with decoupled visual size.
 // Use `as` to control the DOM element (h1–h6) and `size` for visual scale.
 // Size keys are the mobile size; 4xl–2xl step up at sm/lg breakpoints.
 import { cva, type VariantProps } from "cva";
@@ -7,7 +7,7 @@ import type { HeadingLevel } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 const heading = cva({
-  base: "font-serif font-medium tracking-tight text-balance text-foreground",
+  base: "font-sans font-normal tracking-tight text-balance text-foreground",
   variants: {
     size: {
       "4xl": "text-4xl leading-none sm:text-6xl lg:text-7xl",
