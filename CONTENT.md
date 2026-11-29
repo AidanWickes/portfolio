@@ -44,8 +44,8 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 - [~] Buttons: Get in touch · View projects
 - [~] Stats
   - 4+ · Years in industry (Proctors 2021–24, Full Fat Things 2025)
-  - 40% · Fewer a11y complaints (Proctors accessibility work, from CV)
-  - BSc · Internet Design
+  - WCAG 2.1 · Accessibility built in (Proctors accessibility work)
+  - BSc · Internet Design, 2:1 (University of Plymouth)
 - [~] Selected work: Actifind, PokéNext (meta: "02 Projects · Personal")
 
 ## About (`/about`)
@@ -131,7 +131,7 @@ Explains the current role.
 
 ## Before launch
 
-- [ ] Every stat and date checked (4+ years, 40%, timeline dates)
+- [ ] Every stat and date checked (4+ years, timeline dates). No unmeasured percentages.
 - [ ] OK to name Dignity Funerals publicly (check any NDA)
 - [ ] Teaching programme names match South Devon College's
 - [ ] No learner names, faces or work without recorded consent
