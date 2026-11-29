@@ -1,121 +1,138 @@
 # Content plan
 
-Plan for what goes on each page once the design is final. The Sketch file
-("Portfolio" → page `04 Templates`) shows every section below, desktop and
-mobile. Most copy in Sketch is **placeholder**: treat it as a length guide only,
-not as fact.
+The copy for every page, matching the Sketch file ("Portfolio" → page
+`04 Templates`, desktop row and mobile row). Drafted from Aidan's developer CV
+on 2026-11-29.
 
-How to use this file:
+Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 
-1. Pick a page.
-2. Fill in the "Real content" column (or link to a draft).
-3. Tick the box when the content is final and approved.
+## Positioning
 
-Status key: `[ ]` not started · `[~]` drafted · `[x]` final
-
----
+- **Designer & developer first.** Teaching is the current role, not the
+  identity.
+- **Goal:** land a full-time design / frontend role.
+- **Voice:** first person, plain, short sentences. British spelling.
+- **Contact:** form only. No email address or phone number shown anywhere.
+- **Naming:** employers and clients are named (Full Fat Things, Dignity
+  Funerals, Proctors).
 
 ## Site-wide
 
-| Item                     | Where it shows                  | Length                                                             | Real content | Status |
-| ------------------------ | ------------------------------- | ------------------------------------------------------------------ | ------------ | ------ |
-| Name / brand             | Navbar, footer                  | 2 words                                                            |              | [ ]    |
-| Availability status      | Navbar pill, Contact card       | 2–4 words (e.g. "Open to freelance", "In class until 4pm")         |              | [ ]    |
-| Primary CTA label        | Navbar button                   | 2–3 words                                                          |              | [ ]    |
-| Contact CTA band         | Bottom of Home, About, Teaching | Kicker (2 words) · headline (≤6 words) · 1–2 sentences · 2 buttons |              | [ ]    |
-| Footer line              | All pages                       | 2 short lines                                                      |              | [ ]    |
-| Email address            | Contact, CTA button             | 1                                                                  |              | [ ]    |
-| Social links             | CTA buttons                     | GitHub + 1–2 more?                                                 |              | [ ]    |
-| Meta title + description | `<head>` per page               | ≤60 / ≤155 chars                                                   |              | [ ]    |
-| Social share image       | Open Graph                      | 1200×630                                                           |              | [ ]    |
+- [~] Brand: **Aidan Wickes**
+- [~] Availability pill: **Open to full-time roles**
+- [~] Navbar CTA: **Get in touch** → `/contact`
+- [~] Nav: Home · About · Projects · Teaching · Contact
+- [~] Contact CTA band (Home, About, Teaching)
+  - Kicker: Hiring?
+  - Headline: Let’s build something good.
+  - Body: I’m open to full-time design and frontend roles. Tell me about the
+    team and what you’re building.
+  - Buttons: Get in touch → `/contact` · GitHub →
+    `https://github.com/AidanWickes`
+- [~] Footer: © 2026 Aidan Wickes · Torquay, Devon / Designed in Sketch · Built
+  with Next.js
+- [ ] Meta title + description per page (≤60 / ≤155 chars)
+- [ ] Social share image (1200×630)
+- [ ] LinkedIn link? (not in design yet)
 
 ## Home (`/`)
 
-| Section       | Content type                               | Length                                       | Real content                   | Status |
-| ------------- | ------------------------------------------ | -------------------------------------------- | ------------------------------ | ------ |
-| Status badge  | Live status                                | 2–4 words                                    |                                | [ ]    |
-| Headline      | Positioning statement                      | 2 lines, ≤8 words                            |                                | [ ]    |
-| Intro         | Who I am, who I teach                      | 1–2 sentences (~30 words)                    |                                | [ ]    |
-| Stats ×3      | Number + label                             | e.g. years teaching, levels taught, learners | **Check every number is true** | [ ]    |
-| Selected work | 2 (mobile) / 4 (desktop) featured projects | Pulled from Projects                         |                                | [ ]    |
+- [~] Status: Open to full-time roles
+- [~] Headline: **I design and build / for the web.**
+- [~] Intro: Designer and frontend developer working in Next.js, TypeScript and
+  Drupal. Currently teaching computing at South Devon College.
+- [~] Buttons: Get in touch · View projects
+- [~] Stats
+  - 4+ · Years in industry (Proctors 2021–24, Full Fat Things 2025)
+  - 40% · Fewer a11y complaints (Proctors accessibility work, from CV)
+  - BSc · Internet Design
+- [~] Selected work: Actifind, PokéNext (meta: "02 Projects · Personal")
 
 ## About (`/about`)
 
-| Section          | Content type                 | Length                                                    | Real content                                     | Status |
-| ---------------- | ---------------------------- | --------------------------------------------------------- | ------------------------------------------------ | ------ |
-| Headline         | Greeting                     | ≤4 words                                                  |                                                  | [ ]    |
-| Intro            | Short bio                    | 2–3 sentences                                             |                                                  | [ ]    |
-| Facts card       | 3 label/value pairs + status | e.g. Role, Based in, Teaching                             |                                                  | [ ]    |
-| The path so far  | Timeline, 3–5 rows           | Each: tag (≤8 chars) · role (≤5 words) · place (≤8 words) | Rows 1–3 drafted; "Earlier" row is a placeholder | [ ]    |
-| Toolkit          | Tags                         | 8–12 tools, 1–2 words each                                |                                                  | [ ]    |
-| Photo (optional) | Portrait                     | 1 image, 4:5                                              | Not in design yet                                | [ ]    |
+- [~] Headline: Hi, I’m Aidan.
+- [~] Bio: I’m a designer and frontend developer from Devon with four years in
+  industry building accessible, content-rich sites in Next.js and Drupal. Right
+  now I’m teaching computing while I look for my next full-time role.
+- [~] Facts card: Role → Designer & developer · Based in → Torquay, Devon ·
+  Currently → Teaching computing · status pill
+- [~] The path so far
+  - Now · Lecturer & assessor · South Devon College · Hi-Tech and Digital
+    Centre
+  - 2025 · Developer · Full Fat Things · Dignity Funerals rebuild in Next.js
+  - 2021–24 · Frontend Web Developer · Proctors · Accessibility, page builder,
+    ordering system
+  - 2017–21 · BSc Internet Design (2:1) · University of Plymouth
+- [~] Toolkit: Next.js, React, TypeScript, Tailwind, Drupal, Twig, Flutter,
+  SCSS, Storybook, Git
+- [ ] Portrait photo (not in design yet)
 
 ## Projects (`/projects`)
 
-| Section       | Content type                         | Length              | Real content | Status |
-| ------------- | ------------------------------------ | ------------------- | ------------ | ------ |
-| Headline      | Page intro                           | ≤4 words            |              | [ ]    |
-| Intro         | What the projects have in common     | 1–2 sentences       |              | [ ]    |
-| Filters       | Categories                           | 3–5, 1–2 words each |              | [ ]    |
-| Project cards | One per project (see template below) | 4–8 projects        |              | [ ]    |
+- [~] Headline: Things I’ve built.
+- [~] Intro: Personal projects I’ve designed and built end to end, from a
+  community sports app to a Pokédex. Client work lives on the About page.
+- [~] Filters: All · 02 / Web / Mobile
 
-### Project card template
+### 01 Actifind
 
-Copy this block once per project.
+- [~] Accent: Ultra · Chip: Mobile app · Flutter · Tags: Flutter, Firebase
+- Summary: A Flutter app for finding, joining and hosting local community
+  sports, with live maps, a team finder and badges.
+- Link: https://github.com/AidanWickes/actifind ("View code")
+- Case study material (CV): event discovery with filters and maps, event
+  creation, profiles, chat and ratings, gamification. Firebase backend, Google
+  Maps API.
 
-```md
-### <Project name>
+### 02 PokéNext
 
-- Number: 01
-- Accent: Ultra | Ember | Volt | Bloom | Tide
-- Chip: <Course or type> · <Year> (e.g. "BTEC L3 · 2026")
-- Tags: <tech>, <level> (2 tags)
-- Summary: <one sentence, ≤20 words>
-- Case study: yes / no
-- Link: <URL or repo>
-- Image: <file or "gradient only">
-- Learner work? yes / no → if yes, consent recorded: yes / no
-```
+- [~] Accent: Ember · Chip: Web app · Next.js · Tags: Next.js, Tailwind
+- Summary: A fast, responsive Pokédex on PokéAPI with search, type filters,
+  evolution trees and saved favourites.
+- Link: https://github.com/AidanWickes/pokedex-next ("View code")
+- Case study material (CV): browsing, search and filter, animated cards, stats
+  and evolution trees, favourites in browser storage.
 
-Placeholder projects currently in Sketch (replace or confirm):
+### Later
 
-- [ ] 01 Kanban for Classrooms
-- [ ] 02 Assessor Toolkit
-- [ ] 03 Arduino Weather Lab
-- [ ] 04 Devon Dev Night
-
-### Case study pages (later)
-
-Not designed yet. Suggested structure when needed: problem · who it was for ·
-what was built · tech · outcome · images · link.
+- [ ] Design work: none yet. Add cards as it's made.
+- [ ] Case study pages: not designed. Structure: problem · role · what was
+      built · tech · outcome · images · link.
+- [ ] Client work cards (Dignity Funerals, Proctors) if you want them as
+      projects rather than timeline rows.
 
 ## Teaching (`/teaching`)
 
-| Section                     | Content type                          | Length                                                  | Real content                | Status |
-| --------------------------- | ------------------------------------- | ------------------------------------------------------- | --------------------------- | ------ |
-| Headline                    | Teaching philosophy in brief          | ≤4 words                                                |                             | [ ]    |
-| Intro                       | What learners leave with              | 1–2 sentences                                           |                             | [ ]    |
-| Facts card                  | Learners, qualifications, HE + status | 3 label/value pairs                                     |                             | [ ]    |
-| What I teach                | Programme cards ×3                    | Each: level label · title (≤5 words) · 1–2 sentences    | BTEC L2, BTEC L3, FdSc L4–5 | [ ]    |
-| How I teach                 | Principles ×4                         | Each: number · principle (≤6 words) · detail (≤8 words) |                             | [ ]    |
-| Learner outcomes (optional) | Quotes or results                     | 2–3 items                                               | Needs consent               | [ ]    |
+Explains the current role.
+
+- [~] Headline: Learn by shipping.
+- [~] Intro: My current role: computing lecturer and assessor at South Devon
+  College. I bring four years of industry practice into the classroom, so
+  learners work the way real teams do.
+- [~] Facts card: Learners → 16–25 year olds · Qualifications → BTEC L2 & L3 ·
+  Higher education → FdSc Computing L4–5 · status: In class until 4pm
+- [~] What I teach: BTEC Level 2, BTEC Level 3 Extended Diploma in IT, FdSc
+  Computing (check programme names and descriptions)
+- [~] How I teach: Real briefs over worksheets · Ship early, demo often ·
+  Feedback that moves you on · Industry in the room
+- [ ] Learner outcomes (optional, needs consent)
 
 ## Contact (`/contact`)
 
-| Section         | Content type                            | Length                                          | Real content | Status |
-| --------------- | --------------------------------------- | ----------------------------------------------- | ------------ | ------ |
-| Headline        | Invitation                              | 2 words                                         |              | [ ]    |
-| Intro           | What to get in touch about + reply time | 1–2 sentences                                   |              | [ ]    |
-| Details card    | Email, location, workplace + status     | 3 label/value pairs                             |              | [ ]    |
-| Buttons         | Email + GitHub                          | 2                                               |              | [ ]    |
-| Form (optional) | Name, email, message                    | Not in design yet; would use arktype validation |              | [ ]    |
+- [~] Headline: Say hello.
+- [~] Intro: Hiring for a design or frontend role? Send me a message and I’ll
+  get back to you within two working days.
+- [~] Status pill: Open to full-time roles
+- [~] Form: Name · Email · Message ("What’s the role, team or project?") · Send
+  message · "Reply within 2 working days"
+- [ ] Form backend: arktype validation + delivery method (decide at build time)
 
 ---
 
 ## Before launch
 
-- [ ] Every stat and date checked for accuracy
+- [ ] Every stat and date checked (4+ years, 40%, timeline dates)
+- [ ] OK to name Dignity Funerals publicly (check any NDA)
+- [ ] Teaching programme names match South Devon College's
 - [ ] No learner names, faces or work without recorded consent
-- [ ] College name and branding usage OK'd (if needed)
 - [ ] Alt text written for every image
-- [ ] Placeholder email `hello@example.com` replaced
