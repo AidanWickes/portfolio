@@ -109,10 +109,17 @@ Explains the current role.
 - [~] Intro: My current role: computing lecturer and assessor at South Devon
   College. I bring four years of industry practice into the classroom, so
   learners work the way real teams do.
-- [~] Facts card: Learners → 16–25 year olds · Qualifications → BTEC L2 & L3 ·
-  Higher education → FdSc Computing L4–5 · status: In class until 4pm
-- [~] What I teach: BTEC Level 2, BTEC Level 3 Extended Diploma in IT, FdSc
-  Computing (check programme names and descriptions)
+- [~] Facts card: Learners → 16–25 year olds · Qualifications → Level 2 & T
+  Level · Higher education → FdSc Computing (no status pill on this page)
+- [x] What I teach
+  - Level 2 · Digital Technologies: AI, Cyber, Software and Data · A broad first
+    look at AI, cyber security, software and data, building confidence before
+    learners specialise.
+  - T Level · Digital Software Development · A two-year technical qualification
+    covering programming, databases and agile teamwork, with an industry
+    placement.
+  - Level 5 · FdSc Computing · Degree-level computing: software, web and
+    research skills, with projects shaped by industry.
 - [~] How I teach: Real briefs over worksheets · Ship early, demo often ·
   Feedback that moves you on · Industry in the room
 - [ ] Learner outcomes (optional, needs consent)
@@ -132,7 +139,7 @@ Explains the current role.
 ## Before launch
 
 - [ ] Every stat and date checked (4+ years, timeline dates). No unmeasured percentages.
-- [ ] OK to name Dignity Funerals publicly (check any NDA)
-- [ ] Teaching programme names match South Devon College's
+- [x] OK to name Dignity Funerals publicly
+- [x] Teaching programme names match South Devon College's
 - [ ] No learner names, faces or work without recorded consent
 - [ ] Alt text written for every image
