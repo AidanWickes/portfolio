@@ -50,6 +50,11 @@
 
     --radius-card: 32px;
     --radius-panel: 40px;
+
+    --shadow-glow-volt: 0 8px 28px -6px
+        color-mix(in oklch, var(--color-volt) 35%, transparent);
+    --shadow-glow-ink: 0 8px 24px -6px
+        color-mix(in oklch, var(--color-ink-950) 25%, transparent);
 }
 
 @utility bg-aurora {

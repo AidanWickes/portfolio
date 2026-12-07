@@ -15,7 +15,9 @@ const preview: Preview = {
 
     decorators: [
         (Story) => (
-            <div className={`font-sans ${fontVariables}`}>
+            <div
+                className={`bg-ink-950 p-6 font-sans text-cream-50 ${fontVariables}`}
+            >
                 <Story />
             </div>
         ),
