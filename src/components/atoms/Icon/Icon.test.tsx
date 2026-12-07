@@ -1,6 +1,6 @@
 import { render } from '@/tests/test-utils'
 
-import { Icon } from '.'
+import Icon from '.'
 
 describe('Icon', () => {
     it('should render the icon', () => {
