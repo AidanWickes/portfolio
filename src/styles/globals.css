@@ -1,25 +1,214 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
 
-@layer utilities {
-    .elevation-surface {
-        border: 2px solid #000;
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+    --color-*: initial;
+    --color-transparent: transparent;
+    --color-current: currentColor;
+
+    --color-amethyst-0: #564c7a;
+    --color-amethyst-10: #675b92;
+    --color-amethyst-20: #786aaa;
+    --color-amethyst-30: #8a79c2;
+    --color-amethyst-40: #9b88db;
+    --color-amethyst-50: #ac97f3;
+    --color-amethyst-60: #b4a1f4;
+    --color-amethyst-70: #bdacf5;
+    --color-amethyst-80: #c5b6f7;
+    --color-amethyst-90: #cdc1f8;
+    --color-amethyst-100: #d6cbf9;
+    --color-amethyst: #ac97f3;
+
+    --color-heliodor-0: #77713c;
+    --color-heliodor-10: #8f8847;
+    --color-heliodor-20: #a79e53;
+    --color-heliodor-30: #beb55f;
+    --color-heliodor-40: #d6cb6b;
+    --color-heliodor-50: #eee277;
+    --color-heliodor-60: #f0e585;
+    --color-heliodor-70: #f1e892;
+    --color-heliodor-80: #f3eba0;
+    --color-heliodor-90: #f5eead;
+    --color-heliodor-100: F7F1BB;
+    --color-heliodor: #eee277;
+
+    --color-onyx-0: #000000;
+    --color-onyx-10: #191919;
+    --color-onyx-20: #333333;
+    --color-onyx-30: #4d4d4d;
+    --color-onyx-40: #666666;
+    --color-onyx-50: #808080;
+    --color-onyx-60: #999999;
+    --color-onyx-70: #b3b3b3;
+    --color-onyx-80: #cccccc;
+    --color-onyx-90: #e6e6e6;
+    --color-onyx-100: #ffffff;
+    --color-onyx: #000000;
+
+    --color-alabaster-0: #cccccc;
+    --color-alabaster-10: #d1d1d1;
+    --color-alabaster-20: #d6d6d6;
+    --color-alabaster-30: #dbdbdb;
+    --color-alabaster-40: #e0e0e0;
+    --color-alabaster-50: #e6e6e6;
+    --color-alabaster-60: #ebebeb;
+    --color-alabaster-70: #f0f0f0;
+    --color-alabaster-80: #f5f5f5;
+    --color-alabaster-90: #fafafa;
+    --color-alabaster-100: #ffffff;
+    --color-alabaster: #ffffff;
+
+    --color-jasper-0: #5a2412;
+    --color-jasper-10: #6b2b16;
+    --color-jasper-20: #7d3219;
+    --color-jasper-30: #8f391d;
+    --color-jasper-40: #a14020;
+    --color-jasper-50: #b34724;
+    --color-jasper-60: #bb593a;
+    --color-jasper-70: #c26c50;
+    --color-jasper-80: #ca7e66;
+    --color-jasper-90: #d1917c;
+    --color-jasper-100: #d9a392;
+    --color-jasper: #b34724;
+
+    --color-amber-0: #53310c;
+    --color-amber-10: #643a0e;
+    --color-amber-20: #744410;
+    --color-amber-30: #854e12;
+    --color-amber-40: #955715;
+    --color-amber-50: #a66117;
+    --color-amber-60: #af712e;
+    --color-amber-70: #b88145;
+    --color-amber-80: #c1905d;
+    --color-amber-90: #caa074;
+    --color-amber-100: #d3b08b;
+    --color-amber: #a66117;
+
+    --color-emerald-0: #133c21;
+    --color-emerald-10: #174827;
+    --color-emerald-20: #1b542e;
+    --color-emerald-30: #1e6034;
+    --color-emerald-40: #226c3b;
+    --color-emerald-50: #267841;
+    --color-emerald-60: #3c8654;
+    --color-emerald-70: #519367;
+    --color-emerald-80: #67a17a;
+    --color-emerald-90: #7dae8d;
+    --color-emerald-100: #93bca0;
+    --color-emerald: #267841;
+
+    --font-sans: var(--font-zilla);
+
+    --text-h1-lg: 80px;
+    --text-h1-lg--font-weight: 700;
+    --text-h1-lg--line-height: 96px;
+    --text-h1-sm: 48px;
+    --text-h1-sm--font-weight: 700;
+    --text-h1-sm--line-height: 60px;
+    --text-h2-lg: 68px;
+    --text-h2-lg--font-weight: 700;
+    --text-h2-lg--line-height: 84px;
+    --text-h2-sm: 40px;
+    --text-h2-sm--font-weight: 700;
+    --text-h2-sm--line-height: 48px;
+    --text-h3-lg: 60px;
+    --text-h3-lg--font-weight: 600;
+    --text-h3-lg--line-height: 72px;
+    --text-h3-sm: 36px;
+    --text-h3-sm--font-weight: 600;
+    --text-h3-sm--line-height: 44px;
+    --text-h4-lg: 52px;
+    --text-h4-lg--font-weight: 600;
+    --text-h4-lg--line-height: 64px;
+    --text-h4-sm: 32px;
+    --text-h4-sm--font-weight: 600;
+    --text-h4-sm--line-height: 40px;
+    --text-h5-lg: 44px;
+    --text-h5-lg--font-weight: 600;
+    --text-h5-lg--line-height: 52px;
+    --text-h5-sm: 28px;
+    --text-h5-sm--font-weight: 600;
+    --text-h5-sm--line-height: 36px;
+    --text-h6-lg: 36px;
+    --text-h6-lg--font-weight: 600;
+    --text-h6-lg--line-height: 44px;
+    --text-h6-sm: 24px;
+    --text-h6-sm--font-weight: 600;
+    --text-h6-sm--line-height: 32px;
+    --text-title-lg: 28px;
+    --text-title-lg--font-weight: 400;
+    --text-title-lg--line-height: 36px;
+    --text-title-sm: 20px;
+    --text-title-sm--font-weight: 400;
+    --text-title-sm--line-height: 28px;
+    --text-body-lg: 24px;
+    --text-body-lg--font-weight: 400;
+    --text-body-lg--line-height: 32px;
+    --text-body-sm: 18px;
+    --text-body-sm--font-weight: 400;
+    --text-body-sm--line-height: 24px;
+    --text-button-lg: 24px;
+    --text-button-lg--font-weight: 700;
+    --text-button-lg--line-height: 32px;
+    --text-button-sm: 18px;
+    --text-button-sm--font-weight: 700;
+    --text-button-sm--line-height: 24px;
+    --text-caption-lg: 20px;
+    --text-caption-lg--font-weight: 400;
+    --text-caption-lg--line-height: 24px;
+    --text-caption-sm: 16px;
+    --text-caption-sm--font-weight: 400;
+    --text-caption-sm--line-height: 20px;
+
+    --spacing-1x: 8px;
+    --spacing-2x: 16px;
+    --spacing-3x: 24px;
+    --spacing-4x: 32px;
+    --spacing-6x: 48px;
+    --spacing-8x: 64px;
+    --spacing-12x: 96px;
+    --spacing-16x: 128px;
+}
+
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+    *,
+    ::after,
+    ::before,
+    ::backdrop,
+    ::file-selector-button {
+        border-color: var(--color-gray-200, currentcolor);
     }
-    .elevation-1 {
-        border: 2px solid #000;
-        box-shadow: 2px 2px #000;
-    }
-    .elevation-2 {
-        border: 2px solid #000;
-        box-shadow: 4px 4px #000;
-    }
-    .elevation-3 {
-        border: 2px solid #000;
-        box-shadow: 6px 6px #000;
-    }
-    .elevation-4 {
-        border: 2px solid #000;
-        box-shadow: 8px 8px #000;
-    }
+}
+
+@utility elevation-surface {
+    border: 2px solid #000;
+}
+
+@utility elevation-1 {
+    border: 2px solid #000;
+    box-shadow: 2px 2px #000;
+}
+
+@utility elevation-2 {
+    border: 2px solid #000;
+    box-shadow: 4px 4px #000;
+}
+
+@utility elevation-3 {
+    border: 2px solid #000;
+    box-shadow: 6px 6px #000;
+}
+
+@utility elevation-4 {
+    border: 2px solid #000;
+    box-shadow: 8px 8px #000;
 }

@@ -6,8 +6,7 @@ import { buttonStyles } from './Helper'
 type ButtonElementProps = ComponentPropsWithRef<'button'>
 
 export interface ButtonProps
-    extends ButtonElementProps,
-        VariantProps<typeof buttonStyles> {
+    extends ButtonElementProps, VariantProps<typeof buttonStyles> {
     children: React.ReactNode
 }
 
