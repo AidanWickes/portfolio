@@ -19,7 +19,6 @@
         "develop": "concurrently -r \"npm run dev\" \"npm run storybook\"",
         "prepare": "husky",
         "generate": "plop --plopfile ./.plop/plopfile.js",
-        "chromatic": "npx chromatic --project-token=chpt_274558fc273fbeb",
         "update": "npx npm-check-updates -i --format group"
     },
     "dependencies": {
@@ -27,21 +26,14 @@
         "clsx": "^2.1.1",
         "cva": "^1.0.0-beta.1",
         "next": "16.5.0",
-        "npm-check-updates": "^16.14.20",
         "react": "19.3.1",
         "react-dom": "19.3.1",
         "tailwind-merge": "^3.7.3",
         "tailwindcss": "^4.3.5"
     },
     "devDependencies": {
-        "@chromatic-com/storybook": "^5.6.1",
-        "@next/eslint-plugin-next": "16.5.0",
         "@storybook/addon-docs": "11.0.2",
-        "@storybook/addon-links": "11.0.2",
-        "@storybook/addon-onboarding": "11.0.2",
-        "@storybook/addon-themes": "11.0.2",
         "@storybook/nextjs-vite": "11.0.2",
-        "@storybook/testing-library": "^0.2.2",
         "@testing-library/jest-dom": "^6.4.8",
         "@testing-library/react": "^16.3.3",
         "@testing-library/user-event": "^14.5.2",
@@ -50,7 +42,7 @@
         "@types/react": "19.3.3",
         "@types/react-dom": "19.3.0",
         "babel-jest": "^29.7.0",
-        "chromatic": "^11.5.6",
+        "concurrently": "^10.1.0",
         "eslint": "9.39.5",
         "eslint-config-next": "16.5.0",
         "eslint-config-prettier": "^10.1.9",

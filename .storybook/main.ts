@@ -6,13 +6,7 @@ const config: StorybookConfig = {
         '../src/components/**/*.stories.@(js|jsx|mjs|ts|tsx)',
     ],
 
-    addons: [
-        '@storybook/addon-onboarding',
-        '@storybook/addon-links',
-        '@chromatic-com/storybook',
-        '@storybook/addon-themes',
-        '@storybook/addon-docs',
-    ],
+    addons: ['@storybook/addon-docs'],
 
     framework: {
         name: '@storybook/nextjs-vite',
