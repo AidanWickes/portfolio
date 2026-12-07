@@ -32,11 +32,5 @@ module.exports = {
             path: '../src/components/{{componentType}}/{{pascalCase name}}/{{pascalCase name}}.stories.tsx',
             templateFile: 'templates/component/stories.tsx.hbs',
         },
-        // tests
-        {
-            type: 'add',
-            path: '../src/components/{{componentType}}/{{pascalCase name}}/{{pascalCase name}}.test.tsx',
-            templateFile: 'templates/component/test.tsx.hbs',
-        },
     ],
 }
