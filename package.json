@@ -26,7 +26,6 @@
         "@heroicons/react": "^2.1.5",
         "clsx": "^2.1.1",
         "cva": "^1.0.0-beta.1",
-        "framer-motion": "^11.3.17",
         "next": "16.5.0",
         "npm-check-updates": "^16.14.20",
         "react": "19.3.1",
@@ -37,12 +36,14 @@
     "devDependencies": {
         "@chromatic-com/storybook": "^5.6.1",
         "@next/eslint-plugin-next": "16.5.0",
+        "@storybook/addon-docs": "11.0.2",
         "@storybook/addon-links": "11.0.2",
         "@storybook/addon-onboarding": "11.0.2",
         "@storybook/addon-themes": "11.0.2",
+        "@storybook/nextjs-vite": "11.0.2",
         "@storybook/testing-library": "^0.2.2",
         "@testing-library/jest-dom": "^6.4.8",
-        "@testing-library/react": "^16.0.0",
+        "@testing-library/react": "^16.3.3",
         "@testing-library/user-event": "^14.5.2",
         "@types/jest": "^29.5.12",
         "@types/node": "^20",
@@ -67,8 +68,6 @@
         "prettier-plugin-tailwindcss": "^0.6.5",
         "storybook": "11.0.2",
         "typescript": "~5.9",
-        "@storybook/addon-docs": "11.0.2",
-        "@storybook/nextjs-vite": "11.0.2",
         "vite": "^7.0.0"
     },
     "overrides": {
