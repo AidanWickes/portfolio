@@ -1,6 +1,6 @@
 import type { Preview } from '@storybook/nextjs-vite'
 import React from 'react'
-import { zilla } from '../src/lib/fonts'
+import fontVariables from '../src/lib/fonts'
 import '../src/styles/globals.css'
 
 const preview: Preview = {
@@ -15,7 +15,7 @@ const preview: Preview = {
 
     decorators: [
         (Story) => (
-            <div className={`font-sans ${zilla.variable}`}>
+            <div className={`font-sans ${fontVariables}`}>
                 <Story />
             </div>
         ),

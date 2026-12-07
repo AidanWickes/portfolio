@@ -1,8 +1,17 @@
-import { Zilla_Slab as zillaSlab } from 'next/font/google'
+import { Bricolage_Grotesque, Geist_Mono } from 'next/font/google'
 
-export const zilla = zillaSlab({
+const bricolage = Bricolage_Grotesque({
     subsets: ['latin'],
     display: 'swap',
-    variable: '--font-zilla',
-    weight: '400',
+    variable: '--font-bricolage',
 })
+
+const geistMono = Geist_Mono({
+    subsets: ['latin'],
+    display: 'swap',
+    variable: '--font-geist-mono',
+})
+
+const fontVariables = `${bricolage.variable} ${geistMono.variable}`
+
+export default fontVariables

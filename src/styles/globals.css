@@ -98,8 +98,6 @@
     --color-emerald-100: #93bca0;
     --color-emerald: #267841;
 
-    --font-sans: var(--font-zilla);
-
     --text-h1-lg: 80px;
     --text-h1-lg--font-weight: 700;
     --text-h1-lg--line-height: 96px;
@@ -211,4 +209,10 @@
 @utility elevation-4 {
     border: 2px solid #000;
     box-shadow: 8px 8px #000;
+}
+
+/* inline: resolve the next/font variables where they're used, not on :root */
+@theme inline {
+    --font-sans: var(--font-bricolage);
+    --font-mono: var(--font-geist-mono);
 }

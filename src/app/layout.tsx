@@ -1,4 +1,4 @@
-import { zilla } from '@/lib/fonts'
+import fontVariables from '@/lib/fonts'
 import { cn } from '@/lib/utils/cn'
 import '@/styles/globals.css'
 import type { Metadata } from 'next'
@@ -18,7 +18,7 @@ export default function RootLayout({
             <body
                 className={cn(
                     'min-h-screen font-sans antialiased',
-                    zilla.variable
+                    fontVariables
                 )}
             >
                 {children}
