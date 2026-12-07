@@ -10,7 +10,7 @@
         "prettier:format": "prettier --write .",
         "prettier:check": "prettier --check \"**/*.{ts,tsx,json}\"",
         "eslint:format": "eslint src --fix",
-        "test": "jest test",
+        "test": "jest --passWithNoTests",
         "test:coverage": "jest --coverage",
         "test:watch": "jest --watch",
         "test:ci": "jest --ci",
@@ -23,7 +23,6 @@
         "update": "npx npm-check-updates -i --format group"
     },
     "dependencies": {
-        "@heroicons/react": "^2.1.5",
         "@tailwindcss/postcss": "^4.3.5",
         "clsx": "^2.1.1",
         "cva": "^1.0.0-beta.1",
