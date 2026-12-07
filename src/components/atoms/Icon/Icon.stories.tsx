@@ -1,5 +1,5 @@
 import * as HeroIcons from '@heroicons/react/24/outline'
-import type { Meta, StoryObj } from '@storybook/react'
+import type { Meta, StoryObj } from '@storybook/nextjs-vite'
 
 import Icon from './Icon'
 

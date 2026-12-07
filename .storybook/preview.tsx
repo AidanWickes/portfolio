@@ -1,4 +1,4 @@
-import type { Preview } from '@storybook/react'
+import type { Preview } from '@storybook/nextjs-vite'
 import React from 'react'
 import { zilla } from '../src/lib/fonts'
 import '../src/styles/globals.css'
