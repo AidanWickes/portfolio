@@ -17,7 +17,7 @@ export default function RootLayout({
         <html lang="en">
             <body
                 className={cn(
-                    'min-h-screen font-sans antialiased',
+                    'min-h-screen bg-ink-950 font-sans text-cream-50 antialiased',
                     fontVariables
                 )}
             >
