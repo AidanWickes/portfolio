@@ -26,8 +26,8 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 | 2     | Button atom (`buttonVariants` + `Button`, 4 kinds × 2 sizes, 6 stories), glow shadow tokens, dark story background      | `e360118`             |
 | 2     | Icon atom (5 inline glyphs, `currentColor`, `aria-hidden` unless labelled, 7 stories)                                   | `5aa59ad`             |
 | 2     | Tag atom (6 tones, `inset-ring` outline, 6 stories), `mono-s` line height 16px                                          | `965ad01`             |
-| —     | `addon-a11y` enabled; story tests fail on accessibility violations (`a11y.test: 'error'`)                               | this commit           |
-| 2     | Avatar atom (S/M/L, initials from `name`, `role="img"` + `aria-label`, 3 stories)                                       | this commit           |
+| —     | `addon-a11y` enabled; story tests fail on accessibility violations (`a11y.test: 'error'`)                               | `7ed7833`             |
+| 2     | Avatar atom (S/M/L, initials from `name`, `role="img"` + `aria-label`, 3 stories)                                       | `28bf5d4`             |
 
 ## In progress: Phase 3, molecules and organisms
 
