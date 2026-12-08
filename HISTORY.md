@@ -23,19 +23,20 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 | 1     | Aurora tokens in `globals.css` (colours, type, radii, `bg-aurora`, `surface-glass`, `surface-card`), fonts, body styles | `585bf43`             |
 | 1     | Storybook Foundations page (`src/components/foundations/Foundations.mdx`)                                               | `1f77107`             |
 | —     | lint-staged formats `.mdx`                                                                                              | `f821e8e`             |
-| 2     | Button atom (`buttonVariants` + `Button`, 4 kinds × 2 sizes, 6 stories), glow shadow tokens, dark story background      | this commit           |
+| 2     | Button atom (`buttonVariants` + `Button`, 4 kinds × 2 sizes, 6 stories), glow shadow tokens, dark story background      | `e360118`             |
+| 2     | Icon atom (5 inline glyphs, `currentColor`, `aria-hidden` unless labelled, 7 stories)                                   | this commit           |
 
 ## In progress: Phase 2, atoms
 
-Button is done (see the table above). Its arrow icon is passed in as a child; it gets added to the stories once Icon exists.
+Button and Icon are done (see the table above).
 
-Next atom: **Icon**. Glyphs in Sketch: Arrow Up Right, Arrow Right, Mail, Github, Sparkle (24px). Icons must use `currentColor`, because Button colours them with `[&_svg]:text-…`.
+Next: add the arrow Icon to the Button stories, then **Tag**.
 
-Loose end: add `storybook-static/` to `.gitignore`.
+Loose end: `addon-a11y` is not enabled, so story tests skip accessibility checks.
 
 ## Still to do
 
-- **Phase 2 atoms:** Icon (Arrow Up Right, Arrow Right, Mail, Github, Sparkle; `currentColor`), Tag (Volt, Ember, Ultra, Bloom, Tide, Outline), Avatar (S 40, M 56, L 112).
+- **Phase 2 atoms:** Tag (Volt, Ember, Ultra, Bloom, Tide, Outline), Avatar (S 40, M 56, L 112).
 - **Phase 3 molecules and organisms:** Nav Link, Status, Stat, Navbar, Project Card, Hero, Contact CTA, Footer, Contact Form (arktype + server action).
 - **Phase 4 pages:** Home, About, Projects, Teaching, Contact; desktop 1440 and mobile 390.
 - **Phase 5 launch:** metadata (still "Create Next App"), accessibility pass, merge to `main`, domain on Vercel.
