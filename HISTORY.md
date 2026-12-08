@@ -30,7 +30,7 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 
 Button and Icon are done (see the table above).
 
-Next: add the arrow Icon to the Button stories, then **Tag**.
+Next atom: **Tag** (Volt, Ember, Ultra, Bloom, Tide, Outline).
 
 Loose end: `addon-a11y` is not enabled, so story tests skip accessibility checks.
 

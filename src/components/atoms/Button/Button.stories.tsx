@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite'
 import { expect, fn } from 'storybook/test'
 
+import { Icon } from '../Icon'
 import { Button } from './Button'
 
 const meta = {
@@ -21,7 +22,14 @@ export const Primary: Story = {
 }
 
 export const Secondary: Story = {
-    args: { kind: 'secondary', children: 'View projects' },
+    args: {
+        kind: 'secondary',
+        children: (
+            <>
+                View projects <Icon name="arrow-up-right" />
+            </>
+        ),
+    },
 }
 export const Ghost: Story = {
     args: { kind: 'ghost', children: 'Read more' },
