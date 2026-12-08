@@ -28,15 +28,15 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 
 ## In progress: Phase 2, atoms
 
-Button and Icon are done (see the table above).
+Button, Icon and Tag are done (see the table above).
 
-Next atom: **Tag** (Volt, Ember, Ultra, Bloom, Tide, Outline).
+Next atom: **Avatar** (S 40, M 56, L 112; initials on an aurora gradient).
 
 Loose end: `addon-a11y` is not enabled, so story tests skip accessibility checks.
 
 ## Still to do
 
-- **Phase 2 atoms:** Tag (Volt, Ember, Ultra, Bloom, Tide, Outline), Avatar (S 40, M 56, L 112).
+- **Phase 2 atoms:** Avatar (S 40, M 56, L 112).
 - **Phase 3 molecules and organisms:** Nav Link, Status, Stat, Navbar, Project Card, Hero, Contact CTA, Footer, Contact Form (arktype + server action).
 - **Phase 4 pages:** Home, About, Projects, Teaching, Contact; desktop 1440 and mobile 390.
 - **Phase 5 launch:** metadata (still "Create Next App"), accessibility pass, merge to `main`, domain on Vercel.
