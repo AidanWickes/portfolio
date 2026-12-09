@@ -35,7 +35,7 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 
 Phase 2 (atoms) is done: Button, Icon, Tag, Avatar.
 
-Next: **Nav Link** (its Default / Hover / Active variants are in Sketch; hover should follow the veil rule below).
+Next: **Nav Link** (Default / Hover / Active in Sketch, `Molecules/Nav Link`).
 
 ### Hover states (designs approved 2026-12-09)
 
@@ -51,6 +51,7 @@ Rules for every hover:
 | Component                        | Hover                                                                                                                                                                                                                                                                             | When              |
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | Button (all 4 kinds, both sizes) | Veil: an 8% wash of the button's own text colour (`currentColor`) over the button. Icon nudges 3px toward where it points (↗: 3px right and 3px up; →: 3px right). Text, fill and glow otherwise unchanged. Ghost's veil is a pill 4px inset top and bottom, 10px past each side. | Done (`7c81045`)  |
+| Nav Link                         | Same 8% veil as Button (Sketch Hover variant updated from 10% to 8% on 2026-12-09). The Active link (`aria-current="page"`) gets no hover state.                                                                                                                                  | Next              |
 | Text Link, no icon               | 1.5px underline in `currentColor`, 3px below the text, draws in from the left and leaves to the right. Inline links in body copy use the same underline.                                                                                                                          | With the Footer   |
 | Text Link, with icon             | No underline. Icon (14px, volt) nudges 2px.                                                                                                                                                                                                                                       | With the Footer   |
 | Project Card                     | Image zooms to 1.03× inside its frame (800ms) with `brightness(1.1) saturate(1.1)`; a 4% cream veil covers the whole card; the "Read more" arrow nudges 3px with no veil of its own.                                                                                              | With Project Card |
