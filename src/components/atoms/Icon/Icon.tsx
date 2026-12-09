@@ -35,6 +35,7 @@ type IconProps = ComponentProps<'svg'> & { name: keyof typeof glyphs }
 
 export const Icon = ({ name, className, ...props }: IconProps) => (
     <svg
+        data-icon={name}
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"

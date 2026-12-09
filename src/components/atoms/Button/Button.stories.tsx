@@ -59,3 +59,47 @@ export const Disabled: Story = {
         await expect(canvas.getByRole('button')).toBeDisabled()
     },
 }
+
+export const Hover: Story = {
+    parameters: { pseudo: { hover: true } },
+    render: () => (
+        <div className="flex flex-wrap items-center gap-6">
+            <Button>
+                Primary button <Icon name={'arrow-up-right'}></Icon>
+            </Button>
+            <Button kind="secondary">
+                Secondary button <Icon name={'arrow-up-right'}></Icon>
+            </Button>
+            <Button kind="ghost">
+                Ghost button <Icon name={'arrow-up-right'}></Icon>
+            </Button>
+            <div className="bg-aurora">
+                <Button kind="inverse">
+                    Inverse button <Icon name={'arrow-up-right'}></Icon>
+                </Button>
+            </div>
+        </div>
+    ),
+}
+
+export const Focus: Story = {
+    parameters: { pseudo: { focusVisible: true } },
+    render: () => (
+        <div className="flex flex-wrap items-center gap-6">
+            <Button>
+                Primary button <Icon name={'arrow-up-right'}></Icon>
+            </Button>
+            <Button kind="secondary">
+                Secondary button <Icon name={'arrow-up-right'}></Icon>
+            </Button>
+            <Button kind="ghost">
+                Ghost button <Icon name={'arrow-up-right'}></Icon>
+            </Button>
+            <div className="bg-aurora p-4">
+                <Button kind="inverse">
+                    Inverse button <Icon name={'arrow-up-right'}></Icon>
+                </Button>
+            </div>
+        </div>
+    ),
+}
