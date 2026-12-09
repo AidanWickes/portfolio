@@ -53,7 +53,7 @@ Rules for every hover:
 | Text Link, with icon             | No underline. Icon (14px, volt) nudges 2px.                                                                                                                                                                                                                                       | With the Footer      |
 | Project Card                     | Image zooms to 1.03× inside its frame (800ms) with `brightness(1.1) saturate(1.1)`; a 4% cream veil covers the whole card; the "Read more" arrow nudges 3px with no veil of its own.                                                                                              | With Project Card    |
 
-Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hover` is synthetic). To show hover states as stories, add `@storybook/addon-pseudo-states` (not installed yet).
+Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hover` is synthetic). Hover stories use `storybook-addon-pseudo-states` (installed 2026-12-09): set `parameters: { pseudo: { hover: true } }` on a story.
 
 ## Still to do
 

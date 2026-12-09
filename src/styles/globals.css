@@ -56,6 +56,8 @@
         color-mix(in oklch, var(--color-volt) 35%, transparent);
     --shadow-glow-ink: 0 8px 24px -6px
         color-mix(in oklch, var(--color-ink-950) 25%, transparent);
+
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 @utility bg-aurora {
@@ -77,6 +79,17 @@
 @utility surface-card {
     background: var(--color-ink-900);
     border: 1px solid var(--color-ink-700);
+}
+
+@custom-variant hocus {
+    &:focus-visible {
+        @slot;
+    }
+    @media (hover: hover) {
+        &:hover {
+            @slot;
+        }
+    }
 }
 
 /* inline: resolve the next/font variables where they're used, not on :root */
