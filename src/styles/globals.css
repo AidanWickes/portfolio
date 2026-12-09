@@ -56,6 +56,10 @@
         color-mix(in oklch, var(--color-volt) 35%, transparent);
     --shadow-glow-ink: 0 8px 24px -6px
         color-mix(in oklch, var(--color-ink-950) 25%, transparent);
+    --shadow-glow-volt-hover: 0 12px 36px -6px
+        color-mix(in oklch, var(--color-volt) 60%, transparent);
+    --shadow-glow-ink-hover: 0 12px 28px -6px
+        color-mix(in oklch, var(--color-ink-950) 40%, transparent);
 }
 
 @utility bg-aurora {
