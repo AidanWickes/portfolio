@@ -17,23 +17,25 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 
 ## Done
 
-| Phase | What                                                                                                                    | Commit                |
-| ----- | ----------------------------------------------------------------------------------------------------------------------- | --------------------- |
-| 0     | Upgrade to Next 16, Storybook 11, ESLint 9, Vitest; package audit                                                       | `3582d9b` … `b85f225` |
-| 1     | Aurora tokens in `globals.css` (colours, type, radii, `bg-aurora`, `surface-glass`, `surface-card`), fonts, body styles | `585bf43`             |
-| 1     | Storybook Foundations page (`src/components/foundations/Foundations.mdx`)                                               | `1f77107`             |
-| —     | lint-staged formats `.mdx`                                                                                              | `f821e8e`             |
-| 2     | Button atom (`buttonVariants` + `Button`, 4 kinds × 2 sizes, 6 stories), glow shadow tokens, dark story background      | `e360118`             |
-| 2     | Icon atom (5 inline glyphs, `currentColor`, `aria-hidden` unless labelled, 7 stories)                                   | `5aa59ad`             |
-| 2     | Tag atom (6 tones, `inset-ring` outline, 6 stories), `mono-s` line height 16px                                          | `965ad01`             |
-| —     | `addon-a11y` enabled; story tests fail on accessibility violations (`a11y.test: 'error'`)                               | `7ed7833`             |
-| 2     | Avatar atom (S/M/L, initials from `name`, `role="img"` + `aria-label`, 3 stories)                                       | `28bf5d4`             |
+| Phase | What                                                                                                                       | Commit                |
+| ----- | -------------------------------------------------------------------------------------------------------------------------- | --------------------- |
+| 0     | Upgrade to Next 16, Storybook 11, ESLint 9, Vitest; package audit                                                          | `3582d9b` … `b85f225` |
+| 1     | Aurora tokens in `globals.css` (colours, type, radii, `bg-aurora`, `surface-glass`, `surface-card`), fonts, body styles    | `585bf43`             |
+| 1     | Storybook Foundations page (`src/components/foundations/Foundations.mdx`)                                                  | `1f77107`             |
+| —     | lint-staged formats `.mdx`                                                                                                 | `f821e8e`             |
+| 2     | Button atom (`buttonVariants` + `Button`, 4 kinds × 2 sizes, 6 stories), glow shadow tokens, dark story background         | `e360118`             |
+| 2     | Icon atom (5 inline glyphs, `currentColor`, `aria-hidden` unless labelled, 7 stories)                                      | `5aa59ad`             |
+| 2     | Tag atom (6 tones, `inset-ring` outline, 6 stories), `mono-s` line height 16px                                             | `965ad01`             |
+| —     | `addon-a11y` enabled; story tests fail on accessibility violations (`a11y.test: 'error'`)                                  | `7ed7833`             |
+| 2     | Avatar atom (S/M/L, initials from `name`, `role="img"` + `aria-label`, 3 stories)                                          | `28bf5d4`             |
+| —     | Hover groundwork: `storybook-addon-pseudo-states`, `hocus` variant, `--ease-out-expo`; Storybook packages pinned to 11.0.3 | `24fcfbd`             |
+| 3     | Button hover and focus: 8% veil, 3px icon nudge (motion-safe), Hover and Focus stories                                     | `7c81045`             |
 
 ## In progress: Phase 3, molecules and organisms
 
 Phase 2 (atoms) is done: Button, Icon, Tag, Avatar.
 
-Next: **Button hover state**, then **Nav Link**.
+Next: **Nav Link** (its Default / Hover / Active variants are in Sketch; hover should follow the veil rule below).
 
 ### Hover states (designs approved 2026-12-09)
 
@@ -46,14 +48,14 @@ Rules for every hover:
 - `prefers-reduced-motion`: nothing moves (no nudge, no zoom). Colour changes still show.
 - Disabled buttons get no hover.
 
-| Component                        | Hover                                                                                                                                                                                                                                                                             | When                 |
-| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
-| Button (all 4 kinds, both sizes) | Veil: an 8% wash of the button's own text colour (`currentColor`) over the button. Icon nudges 3px toward where it points (↗: 3px right and 3px up; →: 3px right). Text, fill and glow otherwise unchanged. Ghost's veil is a pill 4px inset top and bottom, 10px past each side. | Now, before Nav Link |
-| Text Link, no icon               | 1.5px underline in `currentColor`, 3px below the text, draws in from the left and leaves to the right. Inline links in body copy use the same underline.                                                                                                                          | With the Footer      |
-| Text Link, with icon             | No underline. Icon (14px, volt) nudges 2px.                                                                                                                                                                                                                                       | With the Footer      |
-| Project Card                     | Image zooms to 1.03× inside its frame (800ms) with `brightness(1.1) saturate(1.1)`; a 4% cream veil covers the whole card; the "Read more" arrow nudges 3px with no veil of its own.                                                                                              | With Project Card    |
+| Component                        | Hover                                                                                                                                                                                                                                                                             | When              |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| Button (all 4 kinds, both sizes) | Veil: an 8% wash of the button's own text colour (`currentColor`) over the button. Icon nudges 3px toward where it points (↗: 3px right and 3px up; →: 3px right). Text, fill and glow otherwise unchanged. Ghost's veil is a pill 4px inset top and bottom, 10px past each side. | Done (`7c81045`)  |
+| Text Link, no icon               | 1.5px underline in `currentColor`, 3px below the text, draws in from the left and leaves to the right. Inline links in body copy use the same underline.                                                                                                                          | With the Footer   |
+| Text Link, with icon             | No underline. Icon (14px, volt) nudges 2px.                                                                                                                                                                                                                                       | With the Footer   |
+| Project Card                     | Image zooms to 1.03× inside its frame (800ms) with `brightness(1.1) saturate(1.1)`; a 4% cream veil covers the whole card; the "Read more" arrow nudges 3px with no veil of its own.                                                                                              | With Project Card |
 
-Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hover` is synthetic). Hover stories use `storybook-addon-pseudo-states` (installed 2026-12-09): set `parameters: { pseudo: { hover: true } }` on a story.
+Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hover` is synthetic). Hover stories use `storybook-addon-pseudo-states` (installed 2026-12-09): set `parameters: { pseudo: { hover: true } }` on a story. The addon only works in the Storybook UI, not in `storybook tools test run`, so don't assert forced hover styles in a `play` function.
 
 ## Still to do
 
