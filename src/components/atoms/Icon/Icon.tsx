@@ -42,7 +42,6 @@ export const Icon = ({ name, className, ...props }: IconProps) => (
         strokeLinecap="round"
         strokeLinejoin="round"
         className={cx('size-6', className)}
-        data-icon={name}
         aria-hidden={!props['aria-label']}
         role={props['aria-label'] ? 'img' : undefined}
         {...props}
