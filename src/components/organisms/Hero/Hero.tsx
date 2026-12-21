@@ -29,7 +29,7 @@ export const Hero = () => (
             </span>
         </h1>
         <div className="mt-5 flex gap-5 max-lg:flex-col lg:mt-10 lg:items-end lg:gap-16">
-            <p className="max-w-[560px] text-[17px]/[26px] text-cream-300 lg:text-body-l">
+            <p className="max-w-[560px] text-lead text-cream-300 lg:text-body-l">
                 Designer and frontend developer working in Next.js, TypeScript
                 and Drupal. Currently teaching computing at South Devon College.
             </p>

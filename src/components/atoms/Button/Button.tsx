@@ -2,7 +2,7 @@ import { cva, type VariantProps } from 'cva'
 import type { ComponentProps } from 'react'
 
 export const buttonVariants = cva({
-    base: 'relative isolate inline-flex cursor-pointer items-center rounded-full whitespace-nowrap before:absolute before:inset-0 before:-z-10 before:rounded-[inherit] before:bg-current before:opacity-0 before:transition-opacity before:duration-350 before:ease-out-expo focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-volt disabled:pointer-events-none disabled:opacity-50 hocus:before:opacity-8 motion-safe:hocus:[&_[data-icon=arrow-up-right]]:-translate-y-[3px] [&_svg]:size-6 [&_svg]:transition-transform [&_svg]:duration-350 [&_svg]:ease-out-expo motion-safe:hocus:[&_svg]:translate-x-[3px]',
+    base: 'veil relative isolate inline-flex cursor-pointer items-center rounded-full whitespace-nowrap focus-ring disabled:pointer-events-none disabled:opacity-50 hocus:before:opacity-8 motion-safe:hocus:[&_[data-icon=arrow-up-right]]:-translate-y-[3px] [&_svg]:size-6 [&_svg]:transition-transform [&_svg]:duration-350 [&_svg]:ease-out-expo motion-safe:hocus:[&_svg]:translate-x-[3px]',
     variants: {
         kind: {
             primary: 'bg-volt text-ink-950 shadow-glow-volt',

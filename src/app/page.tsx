@@ -18,7 +18,7 @@ export default function Home() {
                         {String(projects.length).padStart(2, '0')} Projects ·
                         Personal
                     </p>
-                    <h2 className="text-[40px]/[44px] font-bold tracking-[-2px] lg:text-display-l">
+                    <h2 className="text-display-s lg:text-display-l">
                         Selected work
                     </h2>
                 </div>

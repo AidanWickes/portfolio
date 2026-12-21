@@ -21,7 +21,7 @@ export const FactsCard = ({ facts, children, className }: FactsCardProps) => (
                     <dt className="font-mono text-mono-s text-ink-500 uppercase">
                         {label}
                     </dt>
-                    <dd className="text-[24px]/[30px] font-semibold tracking-[-0.5px] lg:text-heading-m">
+                    <dd className="text-heading-s lg:text-heading-m">
                         {value}
                     </dd>
                 </div>

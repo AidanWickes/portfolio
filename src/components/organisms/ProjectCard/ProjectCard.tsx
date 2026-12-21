@@ -36,7 +36,7 @@ export const ProjectCard = ({
     const { from, large, small } = accents[accent]
 
     return (
-        <article className="group relative isolate rounded-card p-[11px] surface-card before:absolute before:inset-0 before:-z-10 before:rounded-[inherit] before:bg-cream-50 before:opacity-0 before:transition-opacity before:duration-350 before:ease-out-expo hover:before:opacity-4 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-volt has-focus-visible:before:opacity-4">
+        <article className="group veil rounded-card p-[11px] surface-card hover:before:opacity-4 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-volt has-focus-visible:before:opacity-4">
             <div className="relative h-55 overflow-hidden rounded-[20px] sm:h-80">
                 <div
                     aria-hidden

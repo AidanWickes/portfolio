@@ -57,10 +57,10 @@ export default function AboutPage() {
             <Glow />
             <div className="flex gap-5 pt-14 pb-12 max-lg:flex-col lg:items-end lg:justify-between lg:gap-12 lg:py-30">
                 <div className="flex min-w-0 flex-col gap-5 lg:gap-6">
-                    <h1 className="text-sunset w-fit text-[60px]/[60px] font-bold text-balance max-lg:tracking-[-2px] lg:text-display-l xl:text-display-xl">
+                    <h1 className="text-sunset w-fit text-display-m text-balance lg:text-display-l xl:text-display-xl">
                         Hi, I’m Aidan.
                     </h1>
-                    <p className="max-w-[540px] text-[17px]/[26px] text-cream-300 lg:text-body-l">
+                    <p className="max-w-[540px] text-lead text-cream-300 lg:text-body-l">
                         I’m a designer and frontend developer from Devon with
                         four years in industry building accessible, content-rich
                         sites in Next.js and Drupal. Right now I’m teaching
@@ -82,7 +82,7 @@ export default function AboutPage() {
             />
             <section className="flex gap-4 pb-14 max-lg:flex-col lg:justify-between lg:gap-12 lg:pb-30">
                 <div className="flex flex-col gap-4">
-                    <h2 className="text-[40px]/[44px] font-bold tracking-[-2px] lg:text-display-l">
+                    <h2 className="text-display-s lg:text-display-l">
                         Toolkit
                     </h2>
                     <p className="text-body-m text-cream-300 max-lg:hidden">

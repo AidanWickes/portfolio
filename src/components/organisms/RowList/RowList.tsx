@@ -10,9 +10,7 @@ type RowListProps = {
 export const RowList = ({ title, meta, rows, className }: RowListProps) => (
     <section className={className}>
         <div className="flex items-end justify-between gap-6 pb-3 lg:pb-8">
-            <h2 className="text-[40px]/[44px] font-bold tracking-[-2px] lg:text-display-l">
-                {title}
-            </h2>
+            <h2 className="text-display-s lg:text-display-l">{title}</h2>
             {meta && (
                 <p className="font-mono text-mono-s text-ink-500 uppercase max-lg:hidden">
                     {meta}
@@ -28,7 +26,7 @@ export const RowList = ({ title, meta, rows, className }: RowListProps) => (
                     <p className="font-mono text-mono-s text-volt uppercase lg:w-32 lg:shrink-0 xl:w-50">
                         {row.key}
                     </p>
-                    <p className="text-[24px]/[30px] font-semibold tracking-[-0.5px] lg:shrink-0 lg:text-heading-m">
+                    <p className="text-heading-s lg:shrink-0 lg:text-heading-m">
                         {row.title}
                     </p>
                     <p className="text-body-m text-cream-300 lg:ml-auto lg:pl-8 lg:text-right">

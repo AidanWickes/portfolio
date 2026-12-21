@@ -44,9 +44,8 @@ export const ProjectGrid = ({ projects }: { projects: Project[] }) => {
                             className={tagVariants({
                                 kind: selected ? 'volt' : 'outline',
                                 className: cx(
-                                    'relative isolate cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-volt',
-                                    !selected &&
-                                        'before:absolute before:inset-0 before:-z-10 before:rounded-[inherit] before:bg-current before:opacity-0 before:transition-opacity before:duration-350 before:ease-out-expo hocus:before:opacity-8'
+                                    'veil cursor-pointer focus-ring',
+                                    !selected && 'hocus:before:opacity-8'
                                 ),
                             })}
                         >

@@ -14,7 +14,7 @@ import { links } from './links'
 const MenuButton = (props: ComponentProps<'button'>) => (
     <button
         type="button"
-        className="flex size-11 cursor-pointer flex-col items-center justify-center gap-1.5 rounded-full border border-cream-50/15 bg-cream-50/6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-volt"
+        className="flex size-11 cursor-pointer flex-col items-center justify-center gap-1.5 rounded-full border border-cream-50/15 bg-cream-50/6 focus-ring"
         {...props}
     >
         <span className="h-0.5 w-[18px] bg-cream-50" />

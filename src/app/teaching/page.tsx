@@ -60,12 +60,12 @@ export default function TeachingPage() {
             <Glow />
             <div className="flex gap-5 pt-14 pb-12 max-lg:flex-col lg:items-end lg:justify-between lg:gap-12 lg:py-30">
                 <div className="flex min-w-0 flex-col gap-5 lg:gap-6">
-                    <h1 className="text-sunset w-fit text-[60px]/[60px] font-bold text-balance max-lg:tracking-[-2px] lg:text-display-l xl:text-display-xl">
+                    <h1 className="text-sunset w-fit text-display-m text-balance lg:text-display-l xl:text-display-xl">
                         Learn by
                         <br />
                         shipping.
                     </h1>
-                    <p className="max-w-[540px] text-[17px]/[26px] text-cream-300 lg:text-body-l">
+                    <p className="max-w-[540px] text-lead text-cream-300 lg:text-body-l">
                         My current role: computing lecturer and assessor at
                         South Devon College. I bring four years of industry
                         practice into the classroom, so learners work the way
@@ -79,7 +79,7 @@ export default function TeachingPage() {
             </div>
             <section className="pb-14 lg:pt-10 lg:pb-30">
                 <div className="flex items-end justify-between gap-6 pb-4 lg:pb-10">
-                    <h2 className="text-[40px]/[44px] font-bold tracking-[-2px] lg:text-display-l">
+                    <h2 className="text-display-s lg:text-display-l">
                         What I teach
                     </h2>
                     <p className="font-mono text-mono-s text-ink-500 uppercase max-lg:hidden">
@@ -95,7 +95,7 @@ export default function TeachingPage() {
                             <p className="font-mono text-mono-s text-volt uppercase">
                                 {course.level}
                             </p>
-                            <h3 className="text-[24px]/[30px] font-semibold tracking-[-0.5px] xl:text-heading-m">
+                            <h3 className="text-heading-s xl:text-heading-m">
                                 {course.title}
                             </h3>
                             <p className="text-body-m text-cream-300">

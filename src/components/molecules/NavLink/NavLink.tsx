@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation'
 import type { ComponentProps } from 'react'
 
 export const navLinkVariants = cva({
-    base: 'relative isolate inline-flex h-[39px] items-center rounded-full px-[18px] text-label-m before:absolute before:inset-0 before:-z-10 before:rounded-[inherit] before:bg-current before:opacity-0 before:transition-opacity before:duration-350 before:ease-out-expo focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-volt',
+    base: 'veil relative isolate inline-flex h-[39px] items-center rounded-full px-[18px] text-label-m focus-ring',
     variants: {
         active: {
             true: 'bg-cream-50 text-ink-950',

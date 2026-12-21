@@ -25,10 +25,30 @@
     --text-display-l--letter-spacing: -2px;
     --text-display-l--font-weight: 700;
 
+    /* Mobile sizes of the headings above */
+    --text-display-m: 60px;
+    --text-display-m--line-height: 60px;
+    --text-display-m--letter-spacing: -2px;
+    --text-display-m--font-weight: 700;
+
+    --text-display-s: 40px;
+    --text-display-s--line-height: 44px;
+    --text-display-s--letter-spacing: -2px;
+    --text-display-s--font-weight: 700;
+
     --text-heading-m: 36px;
     --text-heading-m--line-height: 40px;
     --text-heading-m--letter-spacing: -0.5px;
     --text-heading-m--font-weight: 600;
+
+    --text-heading-s: 24px;
+    --text-heading-s--line-height: 30px;
+    --text-heading-s--letter-spacing: -0.5px;
+    --text-heading-s--font-weight: 600;
+
+    /* Intro paragraphs on mobile; body-l from lg */
+    --text-lead: 17px;
+    --text-lead--line-height: 26px;
 
     --text-body-l: 22px;
     --text-body-l--line-height: 30px;
@@ -95,6 +115,30 @@
     /* Room for descenders, which background-clip: text would cut off */
     padding-bottom: 0.2em;
     margin-bottom: -0.2em;
+}
+
+/* The volt ring on every focused link and button */
+@utility focus-ring {
+    &:focus-visible {
+        outline: 2px solid var(--color-volt);
+        outline-offset: 2px;
+    }
+}
+
+/* A tint of the text colour behind the content. Show it with hocus:before:opacity-8 */
+@utility veil {
+    position: relative;
+    isolation: isolate;
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        border-radius: inherit;
+        background: currentColor;
+        opacity: 0;
+        transition: opacity 350ms var(--ease-out-expo);
+    }
 }
 
 /* The mobile menu is a full-screen dialog: stop the page behind it scrolling */

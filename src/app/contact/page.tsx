@@ -15,7 +15,7 @@ export default function ContactPage() {
                 <h1 className="text-sunset w-fit text-display-l max-xl:tracking-[-3px] xl:text-display-xl">
                     Say hello.
                 </h1>
-                <p className="max-w-[540px] text-[17px]/[26px] text-cream-300 lg:text-body-l">
+                <p className="max-w-[540px] text-lead text-cream-300 lg:text-body-l">
                     Hiring for a design or frontend role? Send me a message and
                     I’ll get back to you within two working days.
                 </p>

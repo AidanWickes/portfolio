@@ -53,7 +53,7 @@ const Field = ({
                 defaultValue={state.values?.[name]}
                 aria-invalid={!!error}
                 aria-describedby={error ? `${name}-error` : undefined}
-                className={`w-full rounded-2xl border border-cream-50/18 bg-ink-950/60 px-[15px] py-[13px] text-body-m placeholder:text-ink-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-volt aria-invalid:border-ember ${className}`}
+                className={`w-full rounded-2xl border border-cream-50/18 bg-ink-950/60 px-[15px] py-[13px] text-body-m focus-ring placeholder:text-ink-500 aria-invalid:border-ember ${className}`}
                 {...props}
             />
             {error && (
