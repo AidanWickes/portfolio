@@ -28,6 +28,11 @@ const path = [
         detail: 'South Devon College · Hi-Tech and Digital Centre',
     },
     {
+        key: '2025–Now',
+        title: 'Independent developer',
+        detail: 'My own mobile apps and sites, like Actifind and PokéNext',
+    },
+    {
         key: '2025',
         title: 'Developer',
         detail: 'Full Fat Things · Dignity Funerals rebuild in Next.js',
@@ -82,7 +87,7 @@ export default function AboutPage() {
             </div>
             <RowList
                 title="The path so far"
-                meta="04 Chapters"
+                meta={`${String(path.length).padStart(2, '0')} Chapters`}
                 rows={path}
                 className="pb-14 lg:pt-10 lg:pb-30"
             />
