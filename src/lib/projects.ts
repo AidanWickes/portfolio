@@ -19,7 +19,6 @@ export const projects: Project[] = [
         tags: ['Flutter', 'Firebase'],
         caption: 'Personal project',
         href: 'https://github.com/AidanWickes/actifind',
-        linkLabel: 'View code',
     },
     {
         kind: 'web',
@@ -31,6 +30,5 @@ export const projects: Project[] = [
         tags: ['Next.js', 'Tailwind'],
         caption: 'Personal project',
         href: 'https://github.com/AidanWickes/pokedex-next',
-        linkLabel: 'View code',
     },
 ]

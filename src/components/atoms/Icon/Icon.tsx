@@ -8,12 +8,6 @@ const glyphs = {
             <path d="M7 17 17 7" />
         </>
     ),
-    'arrow-right': (
-        <>
-            <path d="M5 12h14" />
-            <path d="m12 5 7 7-7 7" />
-        </>
-    ),
     mail: (
         <>
             <rect x="2" y="4" width="20" height="16" rx="2" />

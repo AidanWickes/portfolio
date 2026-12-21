@@ -8,8 +8,6 @@ import { Tag } from '@/components/atoms/Tag'
 const accents = {
     ultra: { from: 'from-ultra', large: 'bg-bloom', small: 'bg-tide' },
     ember: { from: 'from-ember', large: 'bg-volt', small: 'bg-bloom' },
-    volt: { from: 'from-volt', large: 'bg-tide', small: 'bg-ultra' },
-    bloom: { from: 'from-bloom', large: 'bg-ultra', small: 'bg-ember' },
 }
 
 type ProjectCardProps = {
@@ -23,7 +21,6 @@ type ProjectCardProps = {
     tags: string[]
     caption: string
     href: string
-    linkLabel?: string
 }
 
 export const ProjectCard = ({
@@ -35,7 +32,6 @@ export const ProjectCard = ({
     tags,
     caption,
     href,
-    linkLabel = 'Read more',
 }: ProjectCardProps) => {
     const { from, large, small } = accents[accent]
 
@@ -88,10 +84,10 @@ export const ProjectCard = ({
                     {/* The link's ::after covers the card, so all of it is clickable */}
                     <Link
                         href={href}
-                        aria-label={`${linkLabel}: ${title}`}
+                        aria-label={`View code: ${title}`}
                         className="inline-flex h-12 items-center gap-2 px-1 text-label-m outline-none after:absolute after:inset-0 after:rounded-card"
                     >
-                        {linkLabel}
+                        View code
                         <Icon
                             name="arrow-up-right"
                             className="text-volt transition-transform duration-350 ease-out-expo motion-safe:group-hover:translate-x-[3px] motion-safe:group-hover:-translate-y-[3px] motion-safe:group-has-focus-visible:translate-x-[3px] motion-safe:group-has-focus-visible:-translate-y-[3px]"

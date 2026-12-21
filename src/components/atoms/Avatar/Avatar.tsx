@@ -1,33 +1,12 @@
-import { cva, type VariantProps } from 'cva'
-import type { ComponentProps } from 'react'
-
-export const avatarVariants = cva({
-    base: 'inline-flex items-center justify-center rounded-full bg-aurora font-sans font-bold tracking-[-0.5px] text-ink-950',
-    variants: {
-        size: {
-            s: 'size-10 text-sm',
-            m: 'size-14 text-xl',
-            l: 'size-28 text-[40px]',
-        },
-    },
-    defaultVariants: { size: 'm' },
-})
-
-type AvatarProps = ComponentProps<'div'> &
-    VariantProps<typeof avatarVariants> & { name: string }
-
-export const Avatar = ({ name, size, className, ...props }: AvatarProps) => (
+/** Initials on the aurora gradient. Decorative: show the name next to it */
+export const Avatar = ({ name }: { name: string }) => (
     <div
-        className={avatarVariants({ size, className })}
-        role="img"
-        aria-label={name}
-        {...props}
+        aria-hidden
+        className="inline-flex size-10 items-center justify-center rounded-full bg-aurora text-sm font-bold tracking-[-0.5px] text-ink-950"
     >
-        <span aria-hidden>
-            {name
-                .split(' ')
-                .map((w) => w[0])
-                .join('')}
-        </span>
+        {name
+            .split(' ')
+            .map((word) => word[0])
+            .join('')}
     </div>
 )

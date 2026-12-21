@@ -9,7 +9,7 @@ export const Brand = (props: Omit<ComponentProps<typeof Link>, 'href'>) => (
         className="inline-flex items-center gap-3 rounded-full pr-3 text-label-l focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-volt"
         {...props}
     >
-        <Avatar name="Aidan Wickes" size="s" aria-hidden />
+        <Avatar name="Aidan Wickes" />
         Aidan Wickes
     </Link>
 )

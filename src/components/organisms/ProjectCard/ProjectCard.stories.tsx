@@ -15,7 +15,6 @@ const meta = {
         tags: ['Flutter', 'Firebase'],
         caption: 'Personal project',
         href: 'https://github.com/AidanWickes/actifind',
-        linkLabel: 'View code',
     },
     parameters: { nextjs: { appDirectory: true } },
     decorators: [
@@ -51,10 +50,6 @@ export const Ember: Story = {
         href: 'https://github.com/AidanWickes/pokedex-next',
     },
 }
-
-export const Volt: Story = { args: { accent: 'volt', index: 3 } }
-
-export const Bloom: Story = { args: { accent: 'bloom', index: 4 } }
 
 export const Hover: Story = { parameters: { pseudo: { hover: true } } }
 

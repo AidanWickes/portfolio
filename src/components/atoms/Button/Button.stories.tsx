@@ -31,9 +31,6 @@ export const Secondary: Story = {
         ),
     },
 }
-export const Ghost: Story = {
-    args: { kind: 'ghost', children: 'Read more' },
-}
 
 export const Inverse: Story = {
     args: {
@@ -65,17 +62,14 @@ export const Hover: Story = {
     render: () => (
         <div className="flex flex-wrap items-center gap-6">
             <Button>
-                Primary button <Icon name={'arrow-up-right'}></Icon>
+                Primary button <Icon name="arrow-up-right" />
             </Button>
             <Button kind="secondary">
-                Secondary button <Icon name={'arrow-up-right'}></Icon>
-            </Button>
-            <Button kind="ghost">
-                Ghost button <Icon name={'arrow-up-right'}></Icon>
+                Secondary button <Icon name="arrow-up-right" />
             </Button>
             <div className="bg-aurora p-4">
                 <Button kind="inverse">
-                    Inverse button <Icon name={'arrow-up-right'}></Icon>
+                    Inverse button <Icon name="arrow-up-right" />
                 </Button>
             </div>
         </div>
@@ -87,17 +81,14 @@ export const Focus: Story = {
     render: () => (
         <div className="flex flex-wrap items-center gap-6">
             <Button>
-                Primary button <Icon name={'arrow-up-right'}></Icon>
+                Primary button <Icon name="arrow-up-right" />
             </Button>
             <Button kind="secondary">
-                Secondary button <Icon name={'arrow-up-right'}></Icon>
-            </Button>
-            <Button kind="ghost">
-                Ghost button <Icon name={'arrow-up-right'}></Icon>
+                Secondary button <Icon name="arrow-up-right" />
             </Button>
             <div className="bg-aurora p-4">
                 <Button kind="inverse">
-                    Inverse button <Icon name={'arrow-up-right'}></Icon>
+                    Inverse button <Icon name="arrow-up-right" />
                 </Button>
             </div>
         </div>

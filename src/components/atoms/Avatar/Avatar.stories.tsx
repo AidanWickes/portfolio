@@ -13,19 +13,8 @@ export default meta
 
 type Story = StoryObj<typeof meta>
 
-export const Small: Story = {
-    args: { size: 's' },
+export const Default: Story = {
     play: async ({ canvas }) => {
-        await expect(
-            canvas.getByRole('img', { name: 'Aidan Wickes' })
-        ).toBeVisible()
+        await expect(canvas.getByText('AW')).toBeVisible()
     },
-}
-
-export const Medium: Story = {
-    args: { size: 'm' },
-}
-
-export const Large: Story = {
-    args: { size: 'l' },
 }
