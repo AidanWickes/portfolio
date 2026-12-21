@@ -190,6 +190,63 @@
     }
 }
 
+/*
+ * Page transitions (View Transitions, from React's <ViewTransition>): the page
+ * content fades out and the new page rises in, and the active nav pill slides.
+ * Browsers without them just navigate
+ */
+::view-transition {
+    pointer-events: none;
+}
+/* The Aurora, Navbar and Footer stay still: no cross-fade of the whole page */
+::view-transition-group(root),
+::view-transition-new(root) {
+    animation: none;
+}
+::view-transition-old(root) {
+    display: none;
+}
+::view-transition-old(.page-out) {
+    animation: 100ms ease-in both page-out;
+}
+::view-transition-new(.page-in) {
+    /* Starts once the old page has gone, so the two never overlap */
+    animation: 300ms var(--ease-out-expo) 100ms both page-in;
+}
+/* The group draws the pill, so the labels cross-fade at their own size */
+::view-transition-group(nav-pill) {
+    animation-duration: 350ms;
+    animation-timing-function: var(--ease-out-expo);
+    border-radius: 9999px;
+    overflow: hidden;
+    background: var(--color-cream-50);
+}
+::view-transition-old(nav-pill),
+::view-transition-new(nav-pill) {
+    height: 100%;
+    object-fit: none;
+}
+@media (prefers-reduced-motion: reduce) {
+    ::view-transition-group(*),
+    ::view-transition-old(*),
+    ::view-transition-new(*) {
+        animation: none !important;
+    }
+}
+
+@keyframes page-out {
+    to {
+        opacity: 0;
+    }
+}
+
+@keyframes page-in {
+    from {
+        opacity: 0;
+        translate: 0 14px;
+    }
+}
+
 /* The mobile menu is a full-screen dialog: stop the page behind it scrolling */
 html:has(dialog[open]) {
     overflow: hidden;

@@ -9,7 +9,8 @@ export const navLinkVariants = cva({
     base: 'veil relative isolate inline-flex h-[39px] items-center rounded-full px-[18px] text-label-m focus-ring',
     variants: {
         active: {
-            true: 'bg-cream-50 text-ink-950',
+            // One name for whichever link is active, so a view transition slides the pill (globals.css)
+            true: 'bg-cream-50 text-ink-950 [view-transition-name:nav-pill]',
             false: 'text-cream-50 hocus:before:opacity-8',
         },
     },
