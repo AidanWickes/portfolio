@@ -1,25 +1,270 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
 
-@layer utilities {
-    .elevation-surface {
-        border: 2px solid #000;
+@theme {
+    --color-*: initial;
+    --color-ink-950: #0b0816;
+    --color-ink-900: #130f24;
+    --color-ink-800: #1e1838;
+    --color-ink-700: #2e2652;
+    --color-ink-500: #8a80b3;
+    --color-cream-50: #fff7ec;
+    --color-cream-300: #d8ceea;
+    --color-volt: #c6ff3d;
+    --color-ember: #ff5a36;
+    --color-ultra: #7a5cff;
+    --color-bloom: #ff7ad6;
+    --color-tide: #3be3ff;
+
+    --text-display-xl: 136px;
+    --text-display-xl--line-height: 120px;
+    --text-display-xl--letter-spacing: -5px;
+    --text-display-xl--font-weight: 700;
+
+    --text-display-l: 72px;
+    --text-display-l--line-height: 72px;
+    --text-display-l--letter-spacing: -2px;
+    --text-display-l--font-weight: 700;
+
+    /* Mobile sizes of the headings above */
+    --text-display-m: 60px;
+    --text-display-m--line-height: 60px;
+    --text-display-m--letter-spacing: -2px;
+    --text-display-m--font-weight: 700;
+
+    --text-display-s: 40px;
+    --text-display-s--line-height: 44px;
+    --text-display-s--letter-spacing: -2px;
+    --text-display-s--font-weight: 700;
+
+    --text-heading-m: 36px;
+    --text-heading-m--line-height: 40px;
+    --text-heading-m--letter-spacing: -0.5px;
+    --text-heading-m--font-weight: 600;
+
+    --text-heading-s: 24px;
+    --text-heading-s--line-height: 30px;
+    --text-heading-s--letter-spacing: -0.5px;
+    --text-heading-s--font-weight: 600;
+
+    /* Intro paragraphs on mobile; body-l from lg */
+    --text-lead: 17px;
+    --text-lead--line-height: 26px;
+
+    --text-body-l: 22px;
+    --text-body-l--line-height: 30px;
+    --text-body-l--font-weight: 400;
+
+    --text-body-m: 16px;
+    --text-body-m--line-height: 24px;
+    --text-body-m--font-weight: 400;
+
+    --text-label-l: 19px;
+    --text-label-l--font-weight: 600;
+
+    --text-label-m: 16px;
+    --text-label-m--font-weight: 600;
+
+    --text-mono-s: 12px;
+    --text-mono-s--line-height: 16px;
+    --text-mono-s--letter-spacing: 1px;
+    --text-mono-s--font-weight: 400;
+
+    --radius-card: 32px;
+    --radius-panel: 40px;
+
+    --shadow-glow-volt: 0 8px 28px -6px
+        color-mix(in oklch, var(--color-volt) 35%, transparent);
+    --shadow-glow-ink: 0 8px 24px -6px
+        color-mix(in oklch, var(--color-ink-950) 25%, transparent);
+
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Set --aurora-angle on wide or tall boxes, where Sketch's angle differs */
+@utility bg-aurora {
+    background-image: linear-gradient(
+        var(--aurora-angle, to bottom right) in oklch,
+        var(--color-ultra) 0%,
+        var(--color-bloom) 40%,
+        var(--color-ember) 72%,
+        var(--color-volt) 100%
+    );
+}
+
+@utility surface-glass {
+    background: color-mix(in oklch, var(--color-ink-800) 40%, transparent);
+    border: 1px solid color-mix(in oklch, white 18%, transparent);
+    backdrop-filter: blur(24px) saturate(1.3);
+}
+
+@utility surface-card {
+    background: var(--color-ink-900);
+    border: 1px solid var(--color-ink-700);
+}
+
+/*
+ * Gradient headlines. The gradient is twice the text's width and mirrored, so
+ * the colours drift across the text and loop without a seam. Sunset by default
+ */
+@utility text-shimmer {
+    background-image: linear-gradient(
+        to right in oklch,
+        var(
+            --shimmer,
+            var(--color-bloom),
+            var(--color-ember) 25%,
+            var(--color-volt) 50%,
+            var(--color-ember) 75%,
+            var(--color-bloom)
+        )
+    );
+    background-size: 200% 100%;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 12s linear infinite;
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
     }
-    .elevation-1 {
-        border: 2px solid #000;
-        box-shadow: 2px 2px #000;
+    /* Room for descenders, which background-clip: text would cut off */
+    padding-bottom: 0.2em;
+    margin-bottom: -0.2em;
+}
+
+/* The Hero's colours for text-shimmer */
+@utility shimmer-spectrum {
+    --shimmer:
+        var(--color-volt), var(--color-tide) 20%, var(--color-ultra) 35%,
+        var(--color-bloom) 50%, var(--color-ultra) 65%, var(--color-tide) 80%,
+        var(--color-volt);
+}
+
+@keyframes shimmer {
+    to {
+        background-position: -200% 0;
     }
-    .elevation-2 {
-        border: 2px solid #000;
-        box-shadow: 4px 4px #000;
+}
+
+/* The volt ring on every focused link and button */
+@utility focus-ring {
+    &:focus-visible {
+        outline: 2px solid var(--color-volt);
+        outline-offset: 2px;
     }
-    .elevation-3 {
-        border: 2px solid #000;
-        box-shadow: 6px 6px #000;
+}
+
+/* A tint of the text colour behind the content. Show it with hocus:before:opacity-8 */
+@utility veil {
+    position: relative;
+    isolation: isolate;
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        border-radius: inherit;
+        background: currentColor;
+        opacity: 0;
+        transition: opacity 350ms var(--ease-out-expo);
     }
-    .elevation-4 {
-        border: 2px solid #000;
-        box-shadow: 8px 8px #000;
+}
+
+/*
+ * Scroll reveal: fades and rises 16px as it scrolls into view, done once its top
+ * is a quarter of the viewport up. Shown as is without scroll-driven animations
+ * or with reduced motion. Only for content below the fold
+ */
+@utility reveal {
+    @supports (animation-timeline: view()) {
+        @media (prefers-reduced-motion: no-preference) {
+            animation: reveal ease-out both;
+            animation-timeline: view();
+            animation-range: cover 0% cover 25vh;
+        }
     }
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        translate: 0 16px;
+    }
+}
+
+/*
+ * Page transitions (View Transitions, from React's <ViewTransition>): the page
+ * content fades out and the new page rises in, and the active nav pill slides.
+ * Browsers without them just navigate
+ */
+::view-transition {
+    pointer-events: none;
+}
+/* The Aurora, Navbar and Footer stay still: no cross-fade of the whole page */
+::view-transition-group(root),
+::view-transition-new(root) {
+    animation: none;
+}
+::view-transition-old(root) {
+    display: none;
+}
+::view-transition-old(.page-out) {
+    animation: 100ms ease-in both page-out;
+}
+::view-transition-new(.page-in) {
+    /* Starts once the old page has gone, so the two never overlap */
+    animation: 300ms var(--ease-out-expo) 100ms both page-in;
+}
+/* The group draws the pill, so the labels cross-fade at their own size */
+::view-transition-group(nav-pill) {
+    animation-duration: 350ms;
+    animation-timing-function: var(--ease-out-expo);
+    border-radius: 9999px;
+    overflow: hidden;
+    background: var(--color-cream-50);
+}
+::view-transition-old(nav-pill),
+::view-transition-new(nav-pill) {
+    height: 100%;
+    object-fit: none;
+}
+@media (prefers-reduced-motion: reduce) {
+    ::view-transition-group(*),
+    ::view-transition-old(*),
+    ::view-transition-new(*) {
+        animation: none !important;
+    }
+}
+
+@keyframes page-out {
+    to {
+        opacity: 0;
+    }
+}
+
+@keyframes page-in {
+    from {
+        opacity: 0;
+        translate: 0 14px;
+    }
+}
+
+/* The mobile menu is a full-screen dialog: stop the page behind it scrolling */
+html:has(dialog[open]) {
+    overflow: hidden;
+}
+
+@custom-variant hocus {
+    &:focus-visible {
+        @slot;
+    }
+    @media (hover: hover) {
+        &:hover {
+            @slot;
+        }
+    }
+}
+
+/* inline: resolve the next/font variables where they're used, not on :root */
+@theme inline {
+    --font-sans: var(--font-bricolage);
+    --font-mono: var(--font-geist-mono);
 }

@@ -8,5 +8,6 @@
     "tabWidth": 4,
     "semi": false,
     "singleQuote": true,
-    "organizeImportsSkipDestructiveCodeActions": true
+    "organizeImportsSkipDestructiveCodeActions": true,
+    "tailwindStylesheet": "./src/styles/globals.css"
 }

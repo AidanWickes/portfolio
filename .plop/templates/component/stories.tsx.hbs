@@ -1,19 +1,20 @@
-import type { Meta, StoryObj } from '@storybook/react';
+import type { Meta, StoryObj } from '@storybook/nextjs-vite'
+import { expect } from 'storybook/test'
 
-import { {{pascalCase name}} } from './{{pascalCase name}}';
+import { {{pascalCase name}} } from './{{pascalCase name}}'
 
-const meta: Meta<typeof {{pascalCase name}}> = {
-  title: '{{pascalCase componentType}}/{{pascalCase name}}',
-  component: {{pascalCase name}},
-  tags: ['autodocs'],
-  args: {
-    children: 'Example',
-    variant: 'default'
-  }
-};
+const meta = {
+    title: '{{pascalCase componentType}}/{{pascalCase name}}',
+    component: {{pascalCase name}},
+    tags: ['autodocs'],
+} satisfies Meta<typeof {{pascalCase name}}>
 
-export default meta;
+export default meta
 
-type Story = StoryObj<typeof {{pascalCase name}}>;
+type Story = StoryObj<typeof meta>
 
-export const Default: Story = {};
+export const Default: Story = {
+    play: async ({ canvas }) => {
+        await expect(canvas.getByRole('heading')).toBeVisible()
+    },
+}

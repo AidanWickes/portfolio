@@ -1,19 +1,22 @@
-import type { StorybookConfig } from "@storybook/nextjs";
+import type { StorybookConfig } from '@storybook/nextjs-vite'
 
 const config: StorybookConfig = {
-  stories: ["../src/components/**/*.mdx", "../src/components/**/*.stories.@(js|jsx|mjs|ts|tsx)"],
-  addons: [
-    "@storybook/addon-onboarding",
-    "@storybook/addon-links",
-    "@storybook/addon-essentials",
-    "@chromatic-com/storybook",
-    "@storybook/addon-interactions",
-    "@storybook/addon-themes"
-  ],
-  framework: {
-    name: "@storybook/nextjs",
-    options: {},
-  },
-  staticDirs: ["../public"],
-};
-export default config;
+    stories: [
+        '../src/components/**/*.mdx',
+        '../src/components/**/*.stories.tsx',
+    ],
+
+    addons: [
+        '@storybook/addon-docs',
+        '@storybook/addon-vitest',
+        '@storybook/addon-a11y',
+        'storybook-addon-pseudo-states',
+    ],
+
+    framework: '@storybook/nextjs-vite',
+
+    features: {
+        docgenServer: true,
+    },
+}
+export default config

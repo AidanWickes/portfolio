@@ -1,0 +1,166 @@
+# Content plan
+
+The copy for every page, matching the Sketch file ("Portfolio" → page
+`04 Templates`, desktop row and mobile row). Drafted from Aidan's developer CV
+on 2026-11-29.
+
+Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
+
+## Positioning
+
+- **Designer & developer first.** Teaching is the current role, not the
+  identity.
+- **Goal:** land a full-time design / frontend role.
+- **Voice:** first person, plain, short sentences. British spelling.
+- **Contact:** form only. No email address or phone number shown anywhere.
+- **Naming:** employers and clients are named (Full Fat Things, Dignity
+  Funerals, Proctors).
+
+## Site-wide
+
+- [~] Brand: **Aidan Wickes**
+- [~] Availability pill: **Open to full-time roles**
+- [~] Navbar CTA: **Get in touch** → `/contact`
+- [~] Nav: Home · About · Projects · Teaching · Contact
+- [~] Contact CTA band (Home, About, Teaching)
+    - Kicker: Hiring?
+    - Headline: Let’s build something good.
+    - Body: I’m open to full-time design and frontend roles. Tell me about the
+      team and what you’re building.
+    - Buttons: Get in touch → `/contact` · GitHub →
+      `https://github.com/AidanWickes`
+- [~] Footer: © 2026 Aidan Wickes · Torquay, Devon / Designed in Sketch · Built
+  with Next.js
+- [~] Meta title + description per page (≤60 / ≤155 chars). Titles are
+  "Page · Aidan Wickes"; descriptions (drafted, not in Sketch):
+    - Home: I’m Aidan Wickes, a designer and frontend developer in Devon
+      building accessible, fast sites in Next.js, TypeScript and Drupal. Open
+      to full-time roles.
+    - About: I’m a designer and frontend developer from Torquay, Devon, with
+      four years in industry building accessible, content-rich sites in
+      Next.js and Drupal.
+    - Projects: Personal projects I’ve designed and built end to end:
+      Actifind, a Flutter app for local community sports, and PokéNext, a fast
+      Pokédex in Next.js.
+    - Teaching: I teach computing at South Devon College, on Level 2, T Level
+      and FdSc Computing courses, bringing four years of industry practice
+      into the classroom.
+    - Contact: Hiring for a design or frontend role? Send me a message and
+      I’ll get back to you within two working days.
+- [~] Social share image (1200×630): avatar and name, "I design and build /
+  for the web.", "Designer & frontend developer · Torquay, Devon"
+  (`src/app/opengraph-image.tsx`, not in Sketch)
+- [~] 404 page: "Page not found." · "That link doesn’t go anywhere. Try the
+  home page instead." · Back to home (not in Sketch)
+- [ ] LinkedIn link? (not in design yet)
+
+## Home (`/`)
+
+- [~] Status: Open to full-time roles
+- [~] Headline: **I design and build / for the web.**
+- [~] Intro: Designer and frontend developer working in Next.js, TypeScript and
+  Drupal. Currently teaching computing at South Devon College.
+- [~] Buttons: Get in touch · View projects
+- [~] Stats
+    - 4+ · Years in industry (Proctors 2021–24, Full Fat Things 2025)
+    - WCAG 2.1 · Accessibility built in (Proctors accessibility work)
+    - BSc · Internet Design, 2:1 (University of Plymouth)
+- [~] Selected work: Actifind, PokéNext (meta: "02 Projects · Personal")
+
+## About (`/about`)
+
+- [~] Headline: Hi, I’m Aidan.
+- [~] Bio: I’m a designer and frontend developer from Devon with four years in
+  industry building accessible, content-rich sites in Next.js and Drupal. Right
+  now I’m teaching computing while I look for my next full-time role.
+- [~] Facts card: Role → Designer & developer · Based in → Torquay, Devon ·
+  Currently → Teaching computing · status pill
+- [~] The path so far
+    - Now · Lecturer & assessor · South Devon College · Hi-Tech and Digital
+      Centre
+    - 2025 · Developer · Full Fat Things · Dignity Funerals rebuild in Next.js
+    - 2021–24 · Frontend Web Developer · Proctors · Accessibility, page builder,
+      ordering system
+    - 2017–21 · BSc Internet Design (2:1) · University of Plymouth
+- [~] Toolkit: Next.js, React, TypeScript, Tailwind, Drupal, Twig, Flutter,
+  SCSS, Storybook, Git
+- [ ] Portrait photo (not in design yet)
+
+## Projects (`/projects`)
+
+- [~] Headline: Things I’ve built.
+- [~] Intro: Personal projects I’ve designed and built end to end, from a
+  community sports app to a Pokédex. Client work lives on the About page.
+- [~] Filters: All · 02 / Web / Mobile
+
+### 01 Actifind
+
+- [~] Accent: Ultra · Chip: Mobile app · Flutter · Tags: Flutter, Firebase
+- Summary: A Flutter app for finding, joining and hosting local community
+  sports, with live maps, a team finder and badges.
+- Link: https://github.com/AidanWickes/actifind ("View code")
+- Case study material (CV): event discovery with filters and maps, event
+  creation, profiles, chat and ratings, gamification. Firebase backend, Google
+  Maps API.
+
+### 02 PokéNext
+
+- [~] Accent: Ember · Chip: Web app · Next.js · Tags: Next.js, Tailwind
+- Summary: A fast, responsive Pokédex on PokéAPI with search, type filters,
+  evolution trees and saved favourites.
+- Link: https://github.com/AidanWickes/pokedex-next ("View code")
+- Case study material (CV): browsing, search and filter, animated cards, stats
+  and evolution trees, favourites in browser storage.
+
+### Later
+
+- [ ] Design work: none yet. Add cards as it's made.
+- [ ] Case study pages: not designed. Structure: problem · role · what was
+      built · tech · outcome · images · link.
+- [ ] Client work cards (Dignity Funerals, Proctors) if you want them as
+      projects rather than timeline rows.
+
+## Teaching (`/teaching`)
+
+Explains the current role.
+
+- [~] Headline: Learn by shipping.
+- [~] Intro: My current role: computing lecturer and assessor at South Devon
+  College. I bring four years of industry practice into the classroom, so
+  learners work the way real teams do.
+- [~] Facts card: Learners → 16–25 year olds · Qualifications → Level 2 & T
+  Level · Higher education → FdSc Computing (no status pill on this page)
+- [x] What I teach
+    - Level 2 · Digital Technologies: AI, Cyber, Software and Data · A broad first
+      look at AI, cyber security, software and data, building confidence before
+      learners specialise.
+    - T Level · Digital Software Development · A two-year technical qualification
+      covering programming, databases and agile teamwork, with an industry
+      placement.
+    - Level 5 · FdSc Computing · Degree-level computing: software, web and
+      research skills, with projects shaped by industry.
+- [~] How I teach: Real briefs over worksheets · Ship early, demo often ·
+  Feedback that moves you on · Industry in the room
+- [ ] Learner outcomes (optional, needs consent)
+
+## Contact (`/contact`)
+
+- [~] Headline: Say hello.
+- [~] Intro: Hiring for a design or frontend role? Send me a message and I’ll
+  get back to you within two working days.
+- [~] Status pill: Open to full-time roles
+- [~] Form: Name · Email · Message ("What’s the role, team or project?") · Send
+  message · "Reply within 2 working days"
+- [~] Sent: button "Message sent" · status "Thanks, I’ll reply within 2
+  working days"
+- [x] Form backend: arktype validation, delivered by Resend
+
+---
+
+## Before launch
+
+- [ ] Every stat and date checked (4+ years, timeline dates). No unmeasured percentages.
+- [x] OK to name Dignity Funerals publicly
+- [x] Teaching programme names match South Devon College's
+- [ ] No learner names, faces or work without recorded consent
+- [ ] Alt text written for every image
