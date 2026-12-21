@@ -14,6 +14,18 @@ const preview: Preview = {
         a11y: {
             test: 'error',
         },
+        viewport: {
+            options: {
+                desktop: {
+                    name: 'Desktop',
+                    styles: { width: '1440px', height: '900px' },
+                },
+                mobile: {
+                    name: 'Mobile',
+                    styles: { width: '390px', height: '844px' },
+                },
+            },
+        },
     },
 
     decorators: [
