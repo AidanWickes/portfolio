@@ -70,6 +70,8 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 
 ## Launched 2026-12-21
 
+Sketch matches the code as of 2026-12-21: `ink-500` is `#8a80b3`, the text styles Display/M, Display/S, Heading/S and Lead exist, and the variants the code dropped are gone (Ghost button, Text Link, Status Teaching and Away, Avatar M and L, Volt and Bloom project cards, Arrow Right icon). The project card link is a plain "View code" link, as in the code. One gap: Sketch has no Check icon (the code uses it in the contact form's sent state).
+
 All phases are done. Pull request #1 merged the rebuild into `main`, and Vercel deploys `main` to a free `vercel.app` address. There is no custom domain: Aidan chose not to pay for one. Every component and page was reviewed against Sketch at 390, 768, 1024 and 1440 with real-pixel contrast checks.
 
 Open from the page review (nice to have): one darker-glass utility for Facts Card and the Contact form backing (they solve the same contrast problem two ways).
@@ -99,5 +101,4 @@ Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hove
 
 ## Still to do
 
-- **Sketch (Aidan):** set `ink-500` to `#8a80b3`; delete the variants the code dropped (TextLink, Button ghost, Status teaching/away, Avatar m/l, ProjectCard volt/bloom); add the text styles `display-m`, `display-s`, `heading-s` and `lead`.
 - **If a domain is ever bought:** add it in Vercel (Settings → Domains), verify it in Resend, set `CONTACT_FROM` to an address on it and redeploy. No code changes needed.
