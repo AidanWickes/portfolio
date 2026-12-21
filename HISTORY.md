@@ -56,6 +56,10 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 | 4     | Cleanup: `focus-ring` and `veil` utilities; `display-m`, `display-s`, `heading-s` and `lead` type tokens                                     | `24b42d4`             |
 | 4     | Motion: animated WebGL aurora background (Aurora atom replaces Glow and the Hero orbs)                                                       | `f593de7`             |
 | 4     | Motion: gradient headlines shimmer (`text-shimmer`, `shimmer-spectrum`)                                                                      | `d2ef8ad`             |
+| 4     | Motion: contact form sending and sent states (check icon)                                                                                    | `afb5bc0`             |
+| 4     | Motion: scroll reveals (`reveal` utility, CSS scroll-driven)                                                                                 | `4219d4d`             |
+| 4     | Motion: mobile menu fade and staggered links                                                                                                 | `00f7960`             |
+| 4     | Motion: page transitions and sliding nav pill (`app/template.tsx`)                                                                           | `a05c2b5`             |
 | —     | `ink-500` lightened to `#8a80b3` for AA contrast (was `#7a70a3`, 4.41:1)                                                                     | `e3fa02e`             |
 | —     | `bg-aurora` blends in Oklch; `--aurora-angle` sets the angle                                                                                 | `9fbf05a`             |
 | —     | Button labels stay on one line                                                                                                               | `4409c8d`             |
