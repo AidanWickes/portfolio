@@ -79,8 +79,8 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 - [~] The path so far (new Independent developer row drafted 2026-12-21)
     - Now · Lecturer & assessor · South Devon College · Hi-Tech and Digital
       Centre
-    - 2025–Now · Independent developer · My own mobile apps and sites, like
-      Actifind and PokéNext
+    - 2025–Now · Independent developer · Own products · HanuFit, guitar.io and a
+      kart tracker
     - 2025 · Developer · Full Fat Things · Dignity Funerals rebuild in Next.js
     - 2021–24 · Frontend Web Developer · Proctors · Accessibility, page builder,
       ordering system

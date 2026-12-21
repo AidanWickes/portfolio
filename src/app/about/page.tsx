@@ -30,7 +30,7 @@ const path = [
     {
         key: '2025–Now',
         title: 'Independent developer',
-        detail: 'My own mobile apps and sites, like Actifind and PokéNext',
+        detail: 'Own products · HanuFit, guitar.io and a kart tracker',
     },
     {
         key: '2025',
