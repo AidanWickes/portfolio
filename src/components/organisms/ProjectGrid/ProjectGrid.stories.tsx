@@ -38,6 +38,10 @@ export const Filtered: Story = {
             canvas.getByRole('button', { name: 'All · 02' })
         ).toHaveAttribute('aria-pressed', 'false')
         await expect(titles(canvas)).toEqual(['PokéNext'])
+        await expect(canvas.getByText('1 project')).toHaveAttribute(
+            'aria-live',
+            'polite'
+        )
         // Keeps its number from the full list
         await expect(canvas.getByText('02')).toBeInTheDocument()
 
@@ -46,6 +50,7 @@ export const Filtered: Story = {
 
         await userEvent.click(canvas.getByRole('button', { name: 'All · 02' }))
         await expect(titles(canvas)).toEqual(['Actifind', 'PokéNext'])
+        await expect(canvas.getByText('2 projects')).toBeInTheDocument()
     },
 }
 

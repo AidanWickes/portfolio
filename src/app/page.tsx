@@ -11,32 +11,24 @@ export default function Home() {
     return (
         <>
             <Hero />
-            <section
-                aria-labelledby="selected-work"
-                className="flex flex-col gap-5 pb-14 lg:gap-10 lg:pt-10 lg:pb-30"
-            >
+            <section className="flex flex-col gap-5 pb-14 lg:gap-10 lg:pt-10 lg:pb-30">
                 {/* Caption sits above the heading on mobile, to its right on desktop */}
                 <div className="flex flex-col gap-5 lg:flex-row-reverse lg:items-end lg:justify-between">
                     <p className="font-mono text-mono-s text-ink-500 uppercase">
                         {String(projects.length).padStart(2, '0')} Projects ·
                         Personal
                     </p>
-                    <h2
-                        id="selected-work"
-                        className="text-[40px]/[44px] font-bold tracking-[-2px] lg:text-display-l"
-                    >
+                    <h2 className="text-[40px]/[44px] font-bold tracking-[-2px] lg:text-display-l">
                         Selected work
                     </h2>
                 </div>
-                <div className="grid gap-5 lg:grid-cols-2 lg:gap-8">
+                <ul className="grid gap-5 lg:grid-cols-2 lg:gap-8">
                     {projects.map((project, i) => (
-                        <ProjectCard
-                            key={project.title}
-                            index={i + 1}
-                            {...project}
-                        />
+                        <li key={project.title}>
+                            <ProjectCard index={i + 1} {...project} />
+                        </li>
                     ))}
-                </div>
+                </ul>
                 <Link
                     href="/projects"
                     className={buttonVariants({

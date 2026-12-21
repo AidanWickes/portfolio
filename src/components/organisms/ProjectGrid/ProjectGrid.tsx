@@ -17,6 +17,7 @@ const filters = [
 /** The filter pills and project cards on /projects. Cards keep their number when filtered. */
 export const ProjectGrid = ({ projects }: { projects: Project[] }) => {
     const [kind, setKind] = useState<Project['kind'] | null>(null)
+    const shown = projects.filter((p) => !kind || p.kind === kind).length
     const pills = [
         {
             kind: null,
@@ -54,6 +55,9 @@ export const ProjectGrid = ({ projects }: { projects: Project[] }) => {
                     )
                 })}
             </div>
+            <p aria-live="polite" className="sr-only">
+                {shown === 1 ? '1 project' : `${shown} projects`}
+            </p>
             <ul className="grid gap-5 lg:grid-cols-2 lg:gap-8">
                 {projects.map(
                     ({ kind: projectKind, ...project }, i) =>

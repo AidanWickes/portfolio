@@ -97,6 +97,11 @@
     margin-bottom: -0.2em;
 }
 
+/* The mobile menu is a full-screen dialog: stop the page behind it scrolling */
+html:has(dialog[open]) {
+    overflow: hidden;
+}
+
 @custom-variant hocus {
     &:focus-visible {
         @slot;
