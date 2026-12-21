@@ -41,18 +41,28 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 | 3     | Hero organism                                                                                                                                | `6788dc7`             |
 | 3     | Contact Form organism (takes its server action as the `action` prop)                                                                         | `ded3b83`             |
 | 3     | Contact form server action (`src/app/contact/actions.ts`: arktype validation, sent through Resend) and Vitest `unit` project for `*.test.ts` | `f41f7df`             |
+| 4     | Site layout (Navbar, Footer, skip link, page titles) and Glow atom; `.env` ignored                                                           | `f92374b`             |
+| 4     | Shared project data (`src/lib/projects.ts`)                                                                                                  | `6ee5998`             |
+| 4     | Home page                                                                                                                                    | `13d2afd`             |
+| 4     | Projects page with accessible filters (Project Grid organism)                                                                                | `57940ac`             |
+| 4     | Contact page; Contact Form padding and note spacing                                                                                          | `de20154`             |
+| 4     | About page; Facts Card and Row List organisms                                                                                                | `5509b5d`             |
+| 4     | Teaching page                                                                                                                                | `a66b7cd`             |
+| 4     | Review fix: mobile menu closes at desktop width and on navigation                                                                            | `8ec9f23`             |
+| 4     | Review fix: shared `text-sunset` gradient headline; headline tracking and sizes match Sketch                                                 | `f16df0c`             |
+| 4     | Review fixes: skip link, menu scroll lock, filter announcements, card lists, CTA at tablet                                                   | `58a9ab1`             |
 | —     | `ink-500` lightened to `#8a80b3` for AA contrast (was `#7a70a3`, 4.41:1)                                                                     | `e3fa02e`             |
 | —     | `bg-aurora` blends in Oklch; `--aurora-angle` sets the angle                                                                                 | `9fbf05a`             |
 | —     | Button labels stay on one line                                                                                                               | `4409c8d`             |
 | —     | Vitest pre-bundles `next/link` and `next/navigation`                                                                                         | `410892e`             |
 
-## In progress: Phase 4, pages
+## In progress: Phase 5, launch
 
-Phases 2 (atoms) and 3 (molecules and organisms) are done.
+Phases 2–4 are done: every component and all five pages, reviewed against Sketch at 390, 768, 1024 and 1440 with real-pixel contrast checks.
 
-Next: **Home**. Put `isolate overflow-x-clip` on the page wrapper, or the Hero glow causes sideways scrolling. The Contact page passes `sendMessage` to `ContactForm`.
+Open from the page review (nice to have): one darker-glass utility for Facts Card and the Contact form backing (they solve the same contrast problem two ways); tokens for the repeated mobile type sizes (40/44, 17/26, 24/30, 60/60).
 
-The contact form needs `RESEND_API_KEY`, `CONTACT_TO` and `CONTACT_FROM` (see `.env.example`) in `.env.local` and in Vercel. No spam protection yet: add it if spam arrives.
+The contact form needs `RESEND_API_KEY`, `CONTACT_TO` and `CONTACT_FROM` (see `.env.example`) in `.env` (git-ignored) and in Vercel. No spam protection yet: add it if spam arrives.
 
 Sketch still has the old `ink-500` (`#7a70a3`); update it to `#8a80b3`.
 
@@ -79,6 +89,5 @@ Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hove
 
 ## Still to do
 
-- **Phase 4 pages:** Home, About, Projects, Teaching, Contact; desktop 1440 and mobile 390.
 - **Phase 5 launch:** Resend domain verified and a test message received, metadata (still "Create Next App"), accessibility pass, merge to `main`, domain on Vercel.
 - Not yet decided: pushing the branch and connecting Vercel.
