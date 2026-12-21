@@ -68,15 +68,13 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 | —     | Button labels stay on one line                                                                                                               | `4409c8d`             |
 | —     | Vitest pre-bundles `next/link` and `next/navigation`                                                                                         | `410892e`             |
 
-## In progress: Phase 5, launch
+## Launched 2026-12-21
 
-Phases 2–4 are done: every component and all five pages, reviewed against Sketch at 390, 768, 1024 and 1440 with real-pixel contrast checks.
+All phases are done. Pull request #1 merged the rebuild into `main`, and Vercel deploys `main` to a free `vercel.app` address. There is no custom domain: Aidan chose not to pay for one. Every component and page was reviewed against Sketch at 390, 768, 1024 and 1440 with real-pixel contrast checks.
 
 Open from the page review (nice to have): one darker-glass utility for Facts Card and the Contact form backing (they solve the same contrast problem two ways).
 
-The contact form needs `RESEND_API_KEY`, `CONTACT_TO` and `CONTACT_FROM` (see `.env.example`) in `.env` (git-ignored) and in Vercel. No spam protection yet: add it if spam arrives.
-
-Sketch still has the old `ink-500` (`#7a70a3`); update it to `#8a80b3`.
+The contact form needs `RESEND_API_KEY`, `CONTACT_TO` and `CONTACT_FROM` (see `.env.example`) in `.env` (git-ignored) and in Vercel, where all three are set and the form is tested. Without a domain, Resend sends from its test sender `onboarding@resend.dev`, which only delivers to the Resend account email, so `CONTACT_TO` must stay that address. No spam protection yet: add it if spam arrives.
 
 ### Hover states (designs approved 2026-12-09)
 
@@ -101,4 +99,6 @@ Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hove
 
 ## Still to do
 
-- **Phase 5 launch (Aidan):** approve the draft copy in CONTENT.md (meta descriptions, share image, 404, sent message); connect Vercel and add the three env vars; verify a domain in Resend and send a test message from the live site; merge to `main`; point the domain at Vercel.
+- **Copy (Aidan):** approve the drafts in CONTENT.md: meta descriptions, share image, 404 page, sent message.
+- **Sketch (Aidan):** set `ink-500` to `#8a80b3`; delete the variants the code dropped (TextLink, Button ghost, Status teaching/away, Avatar m/l, ProjectCard volt/bloom); add the text styles `display-m`, `display-s`, `heading-s` and `lead`.
+- **If a domain is ever bought:** add it in Vercel (Settings → Domains), verify it in Resend, set `CONTACT_FROM` to an address on it and redeploy. No code changes needed.
