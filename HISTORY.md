@@ -89,5 +89,5 @@ Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hove
 
 ## Still to do
 
-- **Phase 5 launch:** Resend domain verified and a test message received, metadata (still "Create Next App"), accessibility pass, merge to `main`, domain on Vercel.
-- Not yet decided: pushing the branch and connecting Vercel.
+- **Phase 5 launch:** Resend domain verified and a test message received, meta descriptions and social image (page titles are done), accessibility pass, merge to `main`, domain on Vercel.
+- Not yet decided: connecting Vercel (the branch is on GitHub).
