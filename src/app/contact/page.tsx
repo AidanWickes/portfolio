@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 
-import { Glow } from '@/components/atoms/Glow'
 import { Status } from '@/components/molecules/Status'
 import { ContactForm } from '@/components/organisms/ContactForm'
 import { sendMessage } from './actions'
@@ -9,8 +8,7 @@ export const metadata: Metadata = { title: 'Contact' }
 
 export default function ContactPage() {
     return (
-        <div className="relative flex flex-col gap-5 py-18 lg:flex-row lg:items-end lg:justify-between lg:gap-12 lg:py-30">
-            <Glow className="lg:-top-18" />
+        <div className="flex flex-col gap-5 py-18 lg:flex-row lg:items-end lg:justify-between lg:gap-12 lg:py-30">
             <div className="flex flex-col items-start gap-5 lg:gap-6">
                 <h1 className="text-sunset w-fit text-display-l max-xl:tracking-[-3px] xl:text-display-xl">
                     Say hello.

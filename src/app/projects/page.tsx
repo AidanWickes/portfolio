@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 
-import { Glow } from '@/components/atoms/Glow'
 import { ProjectGrid } from '@/components/organisms/ProjectGrid'
 import { projects } from '@/lib/projects'
 
@@ -8,8 +7,7 @@ export const metadata: Metadata = { title: 'Projects' }
 
 export default function Projects() {
     return (
-        <div className="relative pt-14 pb-20 lg:pt-30 lg:pb-30">
-            <Glow />
+        <div className="pt-14 pb-20 lg:pt-30 lg:pb-30">
             <h1 className="text-sunset w-fit text-display-m text-balance lg:text-display-l xl:text-display-xl">
                 Things I’ve built.
             </h1>

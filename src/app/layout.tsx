@@ -1,3 +1,4 @@
+import { Aurora } from '@/components/atoms/Aurora'
 import { Footer } from '@/components/organisms/Footer'
 import { Navbar } from '@/components/organisms/Navbar'
 import fontVariables from '@/lib/fonts'
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 {/* Clips the glows at the window edge, not at the 1440 column */}
                 <div className="isolate overflow-x-clip">
                     <div className="relative mx-auto max-w-[1440px] px-6 pt-4 lg:px-16 lg:pt-6">
+                        <Aurora />
                         <Navbar />
                         <main id="main">{children}</main>
                         <Footer />
