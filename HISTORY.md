@@ -99,6 +99,5 @@ Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hove
 
 ## Still to do
 
-- **Copy (Aidan):** approve the drafts in CONTENT.md: meta descriptions, share image, 404 page, sent message.
 - **Sketch (Aidan):** set `ink-500` to `#8a80b3`; delete the variants the code dropped (TextLink, Button ghost, Status teaching/away, Avatar m/l, ProjectCard volt/bloom); add the text styles `display-m`, `display-s`, `heading-s` and `lead`.
 - **If a domain is ever bought:** add it in Vercel (Settings → Domains), verify it in Resend, set `CONTACT_FROM` to an address on it and redeploy. No code changes needed.
