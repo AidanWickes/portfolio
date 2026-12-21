@@ -8,6 +8,7 @@ const glyphs = {
             <path d="M7 17 17 7" />
         </>
     ),
+    check: <path d="M20 6 9 17l-5-5" />,
     mail: (
         <>
             <rect x="2" y="4" width="20" height="16" rx="2" />

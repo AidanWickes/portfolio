@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite'
 import type { ComponentProps } from 'react'
-import { expect, fn } from 'storybook/test'
+import { expect, fn, waitFor } from 'storybook/test'
 
 import { ContactForm, type ContactState } from './ContactForm'
 
@@ -12,7 +12,7 @@ const meta = {
     args: {
         action: fn<Action>(async () => ({
             status: 'sent',
-            message: 'Message sent',
+            message: 'Thanks, I’ll reply within 2 working days',
         })),
     },
 } satisfies Meta<typeof ContactForm>
@@ -43,8 +43,11 @@ export const Sent: Story = {
     play: async (context) => {
         await fillAndSend(context)
         await expect(
-            await context.canvas.findByText('Message sent')
-        ).toBeVisible()
+            await context.canvas.findByRole('button', { name: 'Message sent' })
+        ).toBeEnabled()
+        await expect(context.canvas.getByRole('status')).toHaveTextContent(
+            'Thanks, I’ll reply within 2 working days'
+        )
         await expect(context.canvas.getByLabelText('Name')).toHaveValue('')
     },
 }
@@ -85,10 +88,15 @@ export const Invalid: Story = {
     },
     play: async (context) => {
         await fillAndSend(context)
-        const email = context.canvas.getByLabelText('Email')
         await expect(
-            await context.canvas.findByText('Enter a full email address')
-        ).toBeVisible()
+            await context.canvas.findByRole('status')
+        ).toHaveTextContent('Check the email field')
+        const email = context.canvas.getByLabelText('Email')
+        const error = await context.canvas.findByText(
+            'Enter a full email address'
+        )
+        // It fades in from opacity 0
+        await waitFor(() => expect(error).toBeVisible())
         await expect(email).toBeInvalid()
         await expect(email).toHaveValue('sam@example.com')
     },

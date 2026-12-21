@@ -78,5 +78,8 @@ export async function sendMessage(
         }
     }
 
-    return { status: 'sent', message: 'Message sent' }
+    return {
+        status: 'sent',
+        message: 'Thanks, I’ll reply within 2 working days',
+    }
 }

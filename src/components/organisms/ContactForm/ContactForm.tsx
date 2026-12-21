@@ -57,7 +57,10 @@ const Field = ({
                 {...props}
             />
             {error && (
-                <p id={`${name}-error`} className="text-body-m text-ember">
+                <p
+                    id={`${name}-error`}
+                    className="text-body-m text-ember motion-safe:transition-[opacity,translate] motion-safe:duration-350 motion-safe:ease-out-expo starting:-translate-y-1 starting:opacity-0"
+                >
                     {error}
                 </p>
             )}
@@ -74,6 +77,9 @@ export const ContactForm = ({ action }: ContactFormProps) => {
     const [state, formAction, pending] = useActionState(action, {
         status: 'idle',
     })
+    const sent = state.status === 'sent' && !pending
+    const swap =
+        'col-start-1 row-start-1 motion-safe:transition-[opacity,scale] motion-safe:duration-300 motion-safe:ease-out-expo'
 
     return (
         <form
@@ -106,15 +112,44 @@ export const ContactForm = ({ action }: ContactFormProps) => {
             {/* gap-5, not Sketch's 12px: the button's glow lowers the note's contrast below AA */}
             <div className="flex flex-col items-start gap-5">
                 <Button size="l" disabled={pending}>
-                    {pending ? 'Sending…' : 'Send message'}
-                    <Icon name="arrow-up-right" />
+                    {pending
+                        ? 'Sending…'
+                        : sent
+                          ? 'Message sent'
+                          : 'Send message'}
+                    {/* Arrow and check share one cell and cross-fade */}
+                    <span className="grid">
+                        <span
+                            className={`${swap} ${sent ? 'scale-50 opacity-0' : ''}`}
+                        >
+                            {/* Pulses on the icon, not the span, so the fade out isn't cut short */}
+                            <Icon
+                                name="arrow-up-right"
+                                className={
+                                    pending ? 'motion-safe:animate-pulse' : ''
+                                }
+                            />
+                        </span>
+                        <span
+                            className={`${swap} ${sent ? '' : 'scale-50 opacity-0'}`}
+                        >
+                            <Icon name="check" />
+                        </span>
+                    </span>
                 </Button>
+                {/* The live region stays; only its text is swapped, so the change is announced */}
                 <p
                     role="status"
                     data-status={state.status}
                     className="font-mono text-mono-s text-ink-500 uppercase data-[status=error]:text-ember data-[status=sent]:text-volt"
                 >
-                    {state.message ?? 'Reply within 2 working days'}
+                    <span
+                        key={`${state.status}${state.message}`}
+                        // The idle note is there on load: only a result rises in
+                        className={`inline-block motion-safe:transition-[opacity,translate] motion-safe:duration-350 motion-safe:ease-out-expo ${state.status === 'idle' ? '' : 'starting:translate-y-1 starting:opacity-0'}`}
+                    >
+                        {state.message ?? 'Reply within 2 working days'}
+                    </span>
                 </p>
             </div>
         </form>

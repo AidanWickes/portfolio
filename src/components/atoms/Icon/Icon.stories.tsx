@@ -20,6 +20,10 @@ export const ArrowUpRight: Story = {
     },
 }
 
+export const Check: Story = {
+    args: { name: 'check' },
+}
+
 export const Github: Story = {
     args: { name: 'github' },
 }
@@ -43,6 +47,7 @@ export const AllIcons: Story = {
     render: () => (
         <div className="flex gap-4">
             <Icon name="arrow-up-right" />
+            <Icon name="check" />
             <Icon name="github" />
             <Icon name="mail" />
             <Icon name="sparkle" />
