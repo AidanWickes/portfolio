@@ -3,7 +3,7 @@ import type { StorybookConfig } from '@storybook/nextjs-vite'
 const config: StorybookConfig = {
     stories: [
         '../src/components/**/*.mdx',
-        '../src/components/**/*.stories.@(js|jsx|mjs|ts|tsx)',
+        '../src/components/**/*.stories.tsx',
     ],
 
     addons: [
@@ -13,10 +13,7 @@ const config: StorybookConfig = {
         'storybook-addon-pseudo-states',
     ],
 
-    framework: {
-        name: '@storybook/nextjs-vite',
-        options: {},
-    },
+    framework: '@storybook/nextjs-vite',
 
     staticDirs: ['../public'],
 

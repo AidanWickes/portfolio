@@ -1,9 +1,10 @@
 import { Footer } from '@/components/organisms/Footer'
 import { Navbar } from '@/components/organisms/Navbar'
 import fontVariables from '@/lib/fonts'
-import { cn } from '@/lib/utils/cn'
 import '@/styles/globals.css'
+import { cx } from 'cva'
 import type { Metadata } from 'next'
+import type { ReactNode } from 'react'
 
 // Descriptions come in Phase 5, with the copy in CONTENT.md
 export const metadata: Metadata = {
@@ -13,15 +14,11 @@ export const metadata: Metadata = {
     },
 }
 
-export default function RootLayout({
-    children,
-}: Readonly<{
-    children: React.ReactNode
-}>) {
+export default function RootLayout({ children }: { children: ReactNode }) {
     return (
         <html lang="en">
             <body
-                className={cn(
+                className={cx(
                     'min-h-screen bg-ink-950 font-sans text-cream-50 antialiased',
                     fontVariables
                 )}

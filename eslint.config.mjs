@@ -7,13 +7,10 @@ const config = [
     ...nextTs,
     prettier,
     {
-        rules: {
-            curly: ['error', 'multi'],
-            'import/prefer-default-export': 'warn',
-        },
+        rules: { curly: ['error', 'multi'] },
     },
     {
-        // CommonJS tooling files (plop, lint-staged, jest)
+        // CommonJS tooling files (plop, lint-staged)
         files: ['**/*.js'],
         rules: { '@typescript-eslint/no-require-imports': 'off' },
     },
