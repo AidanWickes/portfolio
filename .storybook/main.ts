@@ -15,8 +15,6 @@ const config: StorybookConfig = {
 
     framework: '@storybook/nextjs-vite',
 
-    staticDirs: ['../public'],
-
     features: {
         docgenServer: true,
     },
