@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite'
-import { expect } from 'storybook/test'
+import { expect, waitFor } from 'storybook/test'
 
 import { Navbar } from './Navbar'
 
@@ -28,11 +28,15 @@ export const Mobile: Story = {
     globals: { viewport: { value: 'mobile' } },
     play: async ({ canvas, userEvent }) => {
         await userEvent.click(canvas.getByRole('button', { name: 'Open menu' }))
-        await expect(canvas.getByRole('dialog')).toBeVisible()
+        // The menu fades in, and out again when closed
+        await waitFor(() => expect(canvas.getByRole('dialog')).toBeVisible())
         await userEvent.click(
             canvas.getByRole('button', { name: 'Close menu' })
         )
-        await expect(canvas.queryByRole('dialog')).toBeNull()
+        await waitFor(() => expect(canvas.queryByRole('dialog')).toBeNull())
+        await expect(
+            canvas.getByRole('button', { name: 'Open menu' })
+        ).toHaveFocus()
     },
 }
 
