@@ -13,7 +13,7 @@ export default function Home() {
             <Hero />
             <section className="flex flex-col gap-5 pb-14 lg:gap-10 lg:pt-10 lg:pb-30">
                 {/* Caption sits above the heading on mobile, to its right on desktop */}
-                <div className="flex flex-col gap-5 lg:flex-row-reverse lg:items-end lg:justify-between">
+                <div className="flex reveal flex-col gap-5 lg:flex-row-reverse lg:items-end lg:justify-between">
                     <p className="font-mono text-mono-s text-ink-500 uppercase">
                         {String(projects.length).padStart(2, '0')} Projects ·
                         Personal
@@ -24,7 +24,7 @@ export default function Home() {
                 </div>
                 <ul className="grid gap-5 lg:grid-cols-2 lg:gap-8">
                     {projects.map((project, i) => (
-                        <li key={project.title}>
+                        <li key={project.title} className="reveal">
                             <ProjectCard index={i + 1} {...project} />
                         </li>
                     ))}
@@ -33,7 +33,7 @@ export default function Home() {
                     href="/projects"
                     className={buttonVariants({
                         kind: 'secondary',
-                        className: 'self-start lg:hidden',
+                        className: 'reveal self-start lg:hidden',
                     })}
                 >
                     All projects <Icon name="arrow-up-right" />

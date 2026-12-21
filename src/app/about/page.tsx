@@ -79,7 +79,7 @@ export default function AboutPage() {
                 className="pb-14 lg:pt-10 lg:pb-30"
             />
             <section className="flex gap-4 pb-14 max-lg:flex-col lg:justify-between lg:gap-12 lg:pb-30">
-                <div className="flex flex-col gap-4">
+                <div className="flex reveal flex-col gap-4">
                     <h2 className="text-display-s lg:text-display-l">
                         Toolkit
                     </h2>
@@ -87,7 +87,7 @@ export default function AboutPage() {
                         What I reach for when I design and build.
                     </p>
                 </div>
-                <ul className="flex flex-wrap content-start gap-2 lg:w-[640px] lg:gap-3">
+                <ul className="flex reveal flex-wrap content-start gap-2 lg:w-[640px] lg:gap-3">
                     {toolkit.map((tool) => (
                         <li key={tool}>
                             <Tag kind="outline">{tool}</Tag>

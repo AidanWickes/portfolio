@@ -4,7 +4,7 @@ import { buttonVariants } from '@/components/atoms/Button'
 import { Icon } from '@/components/atoms/Icon'
 
 export const ContactCta = () => (
-    <section className="relative flex flex-col items-start gap-5 rounded-[48px] bg-aurora p-7 text-ink-950 [--aurora-angle:144deg] lg:gap-6 lg:p-20 lg:[--aurora-angle:108deg]">
+    <section className="relative flex reveal flex-col items-start gap-5 rounded-[48px] bg-aurora p-7 text-ink-950 [--aurora-angle:144deg] lg:gap-6 lg:p-20 lg:[--aurora-angle:108deg]">
         <p className="font-mono text-mono-s uppercase">Hiring?</p>
         <h2 className="text-display-s max-sm:max-w-[286px] lg:text-display-l">
             Let’s build something good.

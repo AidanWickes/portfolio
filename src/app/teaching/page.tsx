@@ -107,7 +107,8 @@ export default function TeachingPage() {
                 title="How I teach"
                 meta="04 Principles"
                 rows={principles}
-                className="pb-14 lg:pt-10 lg:pb-30"
+                // Header and each row reveal on their own as they scroll in
+                className="pb-14 lg:pt-10 lg:pb-30 [&_li]:reveal [&>div]:reveal"
             />
             <ContactCta />
         </div>
