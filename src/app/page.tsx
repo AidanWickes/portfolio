@@ -26,7 +26,8 @@ export default function Home() {
                     </h2>
                 </div>
                 <ul className="grid gap-5 lg:grid-cols-2 lg:gap-8">
-                    {projects.map((project, i) => (
+                    {/* The first two; the rest are on /projects */}
+                    {projects.slice(0, 2).map((project, i) => (
                         <li key={project.title} className="reveal">
                             <ProjectCard index={i + 1} {...project} />
                         </li>

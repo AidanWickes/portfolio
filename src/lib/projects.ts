@@ -31,4 +31,35 @@ export const projects: Project[] = [
         caption: 'Personal project',
         href: 'https://github.com/AidanWickes/pokedex-next',
     },
+    {
+        kind: 'web',
+        accent: 'ultra',
+        title: 'Guitar.io',
+        description:
+            'Practice tools for guitarists: scale charts, a note finder, a metronome and the circle of fifths.',
+        type: 'Web app · JavaScript',
+        tags: ['JavaScript', 'CSS'],
+        caption: 'Personal project',
+        href: 'https://github.com/AidanWickes/Guitar.io',
+    },
+    {
+        kind: 'mobile',
+        accent: 'ember',
+        title: 'HanuFit',
+        description:
+            'A fitness app that builds a plan around your goal, with a run/walk timer that speaks cues with the phone locked.',
+        type: 'iOS app · SwiftUI',
+        tags: ['SwiftUI', 'Apple Health'],
+        caption: 'Personal project',
+    },
+    {
+        kind: 'mobile',
+        accent: 'ultra',
+        title: 'Kart Lap Tracker',
+        description:
+            'Log karting sessions and lap times, then chart your pace and best laps. Everything stays on the phone.',
+        type: 'Mobile app · Expo',
+        tags: ['React Native', 'TypeScript'],
+        caption: 'Personal project',
+    },
 ]
