@@ -37,13 +37,13 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
       building accessible, fast sites in Next.js, TypeScript and Drupal. Open
       to full-time roles.
     - About: I’m a designer and frontend developer from Torquay, Devon, with
-      four years in industry building accessible, content-rich sites in
+      five years in industry building accessible, content-rich sites in
       Next.js and Drupal.
     - Projects: Personal projects I’ve designed and built end to end:
       Actifind, a Flutter app for local community sports, and PokéNext, a fast
       Pokédex in Next.js.
     - Teaching: I teach computing at South Devon College, on Level 2, T Level
-      and FdSc Computing courses, bringing four years of industry practice
+      and FdSc Computing courses, bringing five years of industry practice
       into the classroom.
     - Contact: Hiring for a design or frontend role? Send me a message and
       I’ll get back to you within two working days.
@@ -62,7 +62,8 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
       Drupal. Currently teaching computing at South Devon College.
 - [x] Buttons: Get in touch · View projects
 - [x] Stats
-    - 4+ · Years in industry (Proctors 2021–24, Full Fat Things 2025)
+    - 5+ · Years in industry, counted from 2021 so it rises each January
+      (Proctors 2021–24, Full Fat Things 2025, independent since 2025)
     - WCAG 2.1 · Accessibility built in (Proctors accessibility work)
     - BSc · Internet Design, 2:1 (University of Plymouth)
 - [x] Selected work: Actifind, PokéNext (meta: "02 Projects · Personal")
@@ -70,14 +71,16 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 ## About (`/about`)
 
 - [x] Headline: Hi, I’m Aidan.
-- [x] Bio: I’m a designer and frontend developer from Devon with four years in
+- [x] Bio: I’m a designer and frontend developer from Devon with five years in
       industry building accessible, content-rich sites in Next.js and Drupal. Right
       now I’m teaching computing while I look for my next full-time role.
 - [x] Facts card: Role → Designer & developer · Based in → Torquay, Devon ·
       Currently → Teaching computing · status pill
-- [x] The path so far
+- [~] The path so far (new Independent developer row drafted 2026-12-21)
     - Now · Lecturer & assessor · South Devon College · Hi-Tech and Digital
       Centre
+    - 2025–Now · Independent developer · My own mobile apps and sites, like
+      Actifind and PokéNext
     - 2025 · Developer · Full Fat Things · Dignity Funerals rebuild in Next.js
     - 2021–24 · Frontend Web Developer · Proctors · Accessibility, page builder,
       ordering system
@@ -126,7 +129,7 @@ Explains the current role.
 
 - [x] Headline: Learn by shipping.
 - [x] Intro: My current role: computing lecturer and assessor at South Devon
-      College. I bring four years of industry practice into the classroom, so
+      College. I bring five years of industry practice into the classroom, so
       learners work the way real teams do.
 - [x] Facts card: Learners → 16–25 year olds · Qualifications → Level 2 & T
       Level · Higher education → FdSc Computing (no status pill on this page)
@@ -159,7 +162,7 @@ Explains the current role.
 
 ## Before launch
 
-- [x] Every stat and date checked (4+ years, timeline dates). No unmeasured percentages.
+- [x] Every stat and date checked (years in industry, timeline dates). No unmeasured percentages.
 - [x] OK to name Dignity Funerals publicly
 - [x] Teaching programme names match South Devon College's
 - [x] No learner names, faces or work without recorded consent (none on the site)
