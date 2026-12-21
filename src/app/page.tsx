@@ -7,6 +7,9 @@ import { Hero } from '@/components/organisms/Hero'
 import { ProjectCard } from '@/components/organisms/ProjectCard'
 import { projects } from '@/lib/projects'
 
+// Rebuilt daily, so the years in industry tick over each January
+export const revalidate = 86400
+
 export default function Home() {
     return (
         <>

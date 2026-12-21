@@ -4,6 +4,7 @@ import { buttonVariants } from '@/components/atoms/Button'
 import { Icon } from '@/components/atoms/Icon'
 import { Stat } from '@/components/molecules/Stat'
 import { Status } from '@/components/molecules/Status'
+import { yearsInIndustry } from '@/lib/years'
 
 // Medium buttons on mobile, large from lg up
 const largeFromLg = 'lg:h-[60px] lg:gap-2.5 lg:px-[30px] lg:text-label-l'
@@ -43,7 +44,7 @@ export const Hero = () => (
             </div>
         </div>
         <div className="mt-5 flex gap-5 max-md:flex-col md:gap-16 lg:mt-18 lg:gap-24">
-            <Stat value="4+" caption="Years in industry" />
+            <Stat value={`${yearsInIndustry()}+`} caption="Years in industry" />
             <Stat
                 kind="bloom"
                 value="WCAG 2.1"

@@ -3,12 +3,15 @@ import type { Metadata } from 'next'
 import { ContactCta } from '@/components/organisms/ContactCta'
 import { FactsCard } from '@/components/organisms/FactsCard'
 import { RowList } from '@/components/organisms/RowList'
+import { yearsInWords } from '@/lib/years'
 
-export const metadata: Metadata = {
+// Rebuilt daily, so the years in industry tick over each January
+export const revalidate = 86400
+
+export const generateMetadata = (): Metadata => ({
     title: 'Teaching',
-    description:
-        'I teach computing at South Devon College, on Level 2, T Level and FdSc Computing courses, bringing four years of industry practice into the classroom.',
-}
+    description: `I teach computing at South Devon College, on Level 2, T Level and FdSc Computing courses, bringing ${yearsInWords()} years of industry practice into the classroom.`,
+})
 
 const facts = [
     { label: 'Learners', value: '16–25 year olds' },
@@ -69,9 +72,9 @@ export default function TeachingPage() {
                     </h1>
                     <p className="max-w-[540px] text-lead text-cream-300 lg:text-body-l">
                         My current role: computing lecturer and assessor at
-                        South Devon College. I bring four years of industry
-                        practice into the classroom, so learners work the way
-                        real teams do.
+                        South Devon College. I bring {yearsInWords()} years of
+                        industry practice into the classroom, so learners work
+                        the way real teams do.
                     </p>
                 </div>
                 <FactsCard

@@ -20,7 +20,7 @@ export const RowList = ({ title, meta, rows, className }: RowListProps) => (
         <ul className="flex flex-col gap-3 lg:gap-0">
             {rows.map((row) => (
                 <li
-                    key={row.key}
+                    key={row.title}
                     className="flex flex-col gap-1.5 border-t border-ink-700 py-5 lg:min-h-24 lg:flex-row lg:items-center lg:gap-0 lg:py-7"
                 >
                     <p className="font-mono text-mono-s text-volt uppercase lg:w-32 lg:shrink-0 xl:w-50">

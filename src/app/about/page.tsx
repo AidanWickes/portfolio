@@ -5,12 +5,15 @@ import { Status } from '@/components/molecules/Status'
 import { ContactCta } from '@/components/organisms/ContactCta'
 import { FactsCard } from '@/components/organisms/FactsCard'
 import { RowList } from '@/components/organisms/RowList'
+import { yearsInWords } from '@/lib/years'
 
-export const metadata: Metadata = {
+// Rebuilt daily, so the years in industry tick over each January
+export const revalidate = 86400
+
+export const generateMetadata = (): Metadata => ({
     title: 'About',
-    description:
-        'I’m a designer and frontend developer from Torquay, Devon, with four years in industry building accessible, content-rich sites in Next.js and Drupal.',
-}
+    description: `I’m a designer and frontend developer from Torquay, Devon, with ${yearsInWords()} years in industry building accessible, content-rich sites in Next.js and Drupal.`,
+})
 
 const facts = [
     { label: 'Role', value: 'Designer & developer' },
@@ -23,6 +26,11 @@ const path = [
         key: 'Now',
         title: 'Lecturer & assessor',
         detail: 'South Devon College · Hi-Tech and Digital Centre',
+    },
+    {
+        key: 'Now',
+        title: 'Independent developer',
+        detail: 'Self-employed · Mobile apps and sites',
     },
     {
         key: '2025',
@@ -64,9 +72,10 @@ export default function AboutPage() {
                     </h1>
                     <p className="max-w-[540px] text-lead text-cream-300 lg:text-body-l">
                         I’m a designer and frontend developer from Devon with
-                        four years in industry building accessible, content-rich
-                        sites in Next.js and Drupal. Right now I’m teaching
-                        computing while I look for my next full-time role.
+                        {yearsInWords()} years in industry building accessible,
+                        content-rich sites in Next.js and Drupal. Right now I’m
+                        teaching computing while I look for my next full-time
+                        role.
                     </p>
                 </div>
                 <FactsCard
@@ -78,7 +87,7 @@ export default function AboutPage() {
             </div>
             <RowList
                 title="The path so far"
-                meta="04 Chapters"
+                meta={`${String(path.length).padStart(2, '0')} Chapters`}
                 rows={path}
                 className="pb-14 lg:pt-10 lg:pb-30"
             />
