@@ -78,7 +78,7 @@ export const ContactForm = ({ action }: ContactFormProps) => {
     return (
         <form
             action={formAction}
-            className="flex w-full max-w-[520px] flex-col gap-5 rounded-card p-[23px] surface-glass sm:p-[31px]"
+            className="flex w-full max-w-[520px] flex-col gap-5 rounded-card p-[31px] surface-glass"
         >
             <Field
                 name="name"
@@ -103,7 +103,8 @@ export const ContactForm = ({ action }: ContactFormProps) => {
                 className="h-[140px] resize-y"
                 state={state}
             />
-            <div className="flex flex-col items-start gap-3">
+            {/* gap-5, not Sketch's 12px: the button's glow lowers the note's contrast below AA */}
+            <div className="flex flex-col items-start gap-5">
                 <Button size="l" disabled={pending}>
                     {pending ? 'Sending…' : 'Send message'}
                     <Icon name="arrow-up-right" />
