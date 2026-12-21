@@ -3,7 +3,11 @@ import type { Metadata } from 'next'
 import { ProjectGrid } from '@/components/organisms/ProjectGrid'
 import { projects } from '@/lib/projects'
 
-export const metadata: Metadata = { title: 'Projects' }
+export const metadata: Metadata = {
+    title: 'Projects',
+    description:
+        'Personal projects I’ve designed and built end to end: Actifind, a Flutter app for local community sports, and PokéNext, a fast Pokédex in Next.js.',
+}
 
 export default function Projects() {
     return (

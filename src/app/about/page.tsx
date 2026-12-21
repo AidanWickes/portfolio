@@ -6,7 +6,11 @@ import { ContactCta } from '@/components/organisms/ContactCta'
 import { FactsCard } from '@/components/organisms/FactsCard'
 import { RowList } from '@/components/organisms/RowList'
 
-export const metadata: Metadata = { title: 'About' }
+export const metadata: Metadata = {
+    title: 'About',
+    description:
+        'I’m a designer and frontend developer from Torquay, Devon, with four years in industry building accessible, content-rich sites in Next.js and Drupal.',
+}
 
 const facts = [
     { label: 'Role', value: 'Designer & developer' },

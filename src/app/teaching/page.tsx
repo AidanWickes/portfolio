@@ -4,7 +4,11 @@ import { ContactCta } from '@/components/organisms/ContactCta'
 import { FactsCard } from '@/components/organisms/FactsCard'
 import { RowList } from '@/components/organisms/RowList'
 
-export const metadata: Metadata = { title: 'Teaching' }
+export const metadata: Metadata = {
+    title: 'Teaching',
+    description:
+        'I teach computing at South Devon College, on Level 2, T Level and FdSc Computing courses, bringing four years of industry practice into the classroom.',
+}
 
 const facts = [
     { label: 'Learners', value: '16–25 year olds' },

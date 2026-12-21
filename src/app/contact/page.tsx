@@ -4,7 +4,11 @@ import { Status } from '@/components/molecules/Status'
 import { ContactForm } from '@/components/organisms/ContactForm'
 import { sendMessage } from './actions'
 
-export const metadata: Metadata = { title: 'Contact' }
+export const metadata: Metadata = {
+    title: 'Contact',
+    description:
+        'Hiring for a design or frontend role? Send me a message and I’ll get back to you within two working days.',
+}
 
 export default function ContactPage() {
     return (

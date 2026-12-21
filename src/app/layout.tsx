@@ -7,17 +7,24 @@ import { cx } from 'cva'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 
-// Descriptions come in Phase 5, with the copy in CONTENT.md
+// Vercel sets this at build time; social images need an absolute URL
+const host = process.env.VERCEL_PROJECT_PRODUCTION_URL
+
 export const metadata: Metadata = {
+    metadataBase: new URL(host ? `https://${host}` : 'http://localhost:3000'),
     title: {
         default: 'Aidan Wickes · Designer and frontend developer',
         template: '%s · Aidan Wickes',
     },
+    description:
+        'I’m Aidan Wickes, a designer and frontend developer in Devon building accessible, fast sites in Next.js, TypeScript and Drupal. Open to full-time roles.',
+    openGraph: { siteName: 'Aidan Wickes', locale: 'en_GB', type: 'website' },
+    twitter: { card: 'summary_large_image' },
 }
 
 export default function RootLayout({ children }: { children: ReactNode }) {
     return (
-        <html lang="en">
+        <html lang="en-GB">
             <body
                 className={cx(
                     'min-h-screen bg-ink-950 font-sans text-cream-50 antialiased',
