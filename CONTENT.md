@@ -76,7 +76,7 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
       now I’m teaching computing while I look for my next full-time role.
 - [x] Facts card: Role → Designer & developer · Based in → Torquay, Devon ·
       Currently → Teaching computing · status pill
-- [~] The path so far (new Independent developer row drafted 2026-12-21)
+- [x] The path so far
     - Now · Lecturer & assessor · South Devon College · Hi-Tech and Digital
       Centre
     - Now · Independent developer · Self-employed · Mobile apps and sites
