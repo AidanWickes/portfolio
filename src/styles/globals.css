@@ -60,9 +60,10 @@
     --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* Set --aurora-angle on wide or tall boxes, where Sketch's angle differs */
 @utility bg-aurora {
     background-image: linear-gradient(
-        to bottom right,
+        var(--aurora-angle, to bottom right) in oklch,
         var(--color-ultra) 0%,
         var(--color-bloom) 40%,
         var(--color-ember) 72%,
