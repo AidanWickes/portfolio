@@ -54,6 +54,8 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 | 4     | Cleanup: unused components, variants and options deleted                                                                                     | `92760cf`             |
 | 4     | Cleanup: generated boilerplate replaced (README, one path alias, three dependencies dropped)                                                 | `6ee7068`             |
 | 4     | Cleanup: `focus-ring` and `veil` utilities; `display-m`, `display-s`, `heading-s` and `lead` type tokens                                     | `24b42d4`             |
+| 4     | Motion: animated WebGL aurora background (Aurora atom replaces Glow and the Hero orbs)                                                       | `f593de7`             |
+| 4     | Motion: gradient headlines shimmer (`text-shimmer`, `shimmer-spectrum`)                                                                      | `d2ef8ad`             |
 | —     | `ink-500` lightened to `#8a80b3` for AA contrast (was `#7a70a3`, 4.41:1)                                                                     | `e3fa02e`             |
 | —     | `bg-aurora` blends in Oklch; `--aurora-angle` sets the angle                                                                                 | `9fbf05a`             |
 | —     | Button labels stay on one line                                                                                                               | `4409c8d`             |
