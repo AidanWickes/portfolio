@@ -30,12 +30,13 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 | 2     | Avatar atom (S/M/L, initials from `name`, `role="img"` + `aria-label`, 3 stories)                                          | `28bf5d4`             |
 | —     | Hover groundwork: `storybook-addon-pseudo-states`, `hocus` variant, `--ease-out-expo`; Storybook packages pinned to 11.0.3 | `24fcfbd`             |
 | 3     | Button hover and focus: 8% veil, 3px icon nudge (motion-safe), Hover and Focus stories                                     | `7c81045`             |
+| 3     | Nav Link molecule (active page from `usePathname`, 4 stories)                                                              | `412c22e`             |
 
 ## In progress: Phase 3, molecules and organisms
 
 Phase 2 (atoms) is done: Button, Icon, Tag, Avatar.
 
-Next: **Nav Link** (Default / Hover / Active in Sketch, `Molecules/Nav Link`).
+Next: **Status** (Available / Teaching / Away in Sketch, `Molecules/Status`).
 
 ### Hover states (designs approved 2026-12-09)
 
@@ -51,7 +52,7 @@ Rules for every hover:
 | Component                        | Hover                                                                                                                                                                                                                                                                             | When              |
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | Button (all 4 kinds, both sizes) | Veil: an 8% wash of the button's own text colour (`currentColor`) over the button. Icon nudges 3px toward where it points (↗: 3px right and 3px up; →: 3px right). Text, fill and glow otherwise unchanged. Ghost's veil is a pill 4px inset top and bottom, 10px past each side. | Done (`7c81045`)  |
-| Nav Link                         | Same 8% veil as Button (Sketch Hover variant updated from 10% to 8% on 2026-12-09). The Active link (`aria-current="page"`) gets no hover state.                                                                                                                                  | Next              |
+| Nav Link                         | Same 8% veil as Button (Sketch Hover variant updated from 10% to 8% on 2026-12-09). The Active link (`aria-current="page"`) gets no hover state.                                                                                                                                  | Done (`412c22e`)  |
 | Text Link, no icon               | 1.5px underline in `currentColor`, 3px below the text, draws in from the left and leaves to the right. Inline links in body copy use the same underline.                                                                                                                          | With the Footer   |
 | Text Link, with icon             | No underline. Icon (14px, volt) nudges 2px.                                                                                                                                                                                                                                       | With the Footer   |
 | Project Card                     | Image zooms to 1.03× inside its frame (800ms) with `brightness(1.1) saturate(1.1)`; a 4% cream veil covers the whole card; the "Read more" arrow nudges 3px with no veil of its own.                                                                                              | With Project Card |
@@ -60,7 +61,7 @@ Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hove
 
 ## Still to do
 
-- **Phase 3 molecules and organisms:** Nav Link, Status, Stat, Navbar, Project Card, Hero, Contact CTA, Footer, Contact Form (arktype + server action).
+- **Phase 3 molecules and organisms:** Status, Stat, Navbar, Project Card, Hero, Contact CTA, Footer, Contact Form (arktype + server action).
 - **Phase 4 pages:** Home, About, Projects, Teaching, Contact; desktop 1440 and mobile 390.
 - **Phase 5 launch:** metadata (still "Create Next App"), accessibility pass, merge to `main`, domain on Vercel.
 - Not yet decided: pushing the branch and connecting Vercel.
