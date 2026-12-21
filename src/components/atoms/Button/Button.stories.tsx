@@ -73,7 +73,7 @@ export const Hover: Story = {
             <Button kind="ghost">
                 Ghost button <Icon name={'arrow-up-right'}></Icon>
             </Button>
-            <div className="bg-aurora">
+            <div className="bg-aurora p-4">
                 <Button kind="inverse">
                     Inverse button <Icon name={'arrow-up-right'}></Icon>
                 </Button>
