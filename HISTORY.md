@@ -51,6 +51,9 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 | 4     | Review fix: mobile menu closes at desktop width and on navigation                                                                            | `8ec9f23`             |
 | 4     | Review fix: shared `text-sunset` gradient headline; headline tracking and sizes match Sketch                                                 | `f16df0c`             |
 | 4     | Review fixes: skip link, menu scroll lock, filter announcements, card lists, CTA at tablet                                                   | `58a9ab1`             |
+| 4     | Cleanup: unused components, variants and options deleted                                                                                     | `92760cf`             |
+| 4     | Cleanup: generated boilerplate replaced (README, one path alias, three dependencies dropped)                                                 | `6ee7068`             |
+| 4     | Cleanup: `focus-ring` and `veil` utilities; `display-m`, `display-s`, `heading-s` and `lead` type tokens                                     | `24b42d4`             |
 | —     | `ink-500` lightened to `#8a80b3` for AA contrast (was `#7a70a3`, 4.41:1)                                                                     | `e3fa02e`             |
 | —     | `bg-aurora` blends in Oklch; `--aurora-angle` sets the angle                                                                                 | `9fbf05a`             |
 | —     | Button labels stay on one line                                                                                                               | `4409c8d`             |
@@ -60,7 +63,7 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 
 Phases 2–4 are done: every component and all five pages, reviewed against Sketch at 390, 768, 1024 and 1440 with real-pixel contrast checks.
 
-Open from the page review (nice to have): one darker-glass utility for Facts Card and the Contact form backing (they solve the same contrast problem two ways); tokens for the repeated mobile type sizes (40/44, 17/26, 24/30, 60/60).
+Open from the page review (nice to have): one darker-glass utility for Facts Card and the Contact form backing (they solve the same contrast problem two ways).
 
 The contact form needs `RESEND_API_KEY`, `CONTACT_TO` and `CONTACT_FROM` (see `.env.example`) in `.env` (git-ignored) and in Vercel. No spam protection yet: add it if spam arrives.
 
