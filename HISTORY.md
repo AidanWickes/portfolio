@@ -31,12 +31,27 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 | —     | Hover groundwork: `storybook-addon-pseudo-states`, `hocus` variant, `--ease-out-expo`; Storybook packages pinned to 11.0.3 | `24fcfbd`             |
 | 3     | Button hover and focus: 8% veil, 3px icon nudge (motion-safe), Hover and Focus stories                                     | `7c81045`             |
 | 3     | Nav Link molecule (active page from `usePathname`, 4 stories)                                                              | `412c22e`             |
+| 3     | Status molecule (3 kinds)                                                                                                  | `a1389fd`             |
+| 3     | Stat molecule (3 accents)                                                                                                  | `77b0b4a`             |
+| 3     | Text Link molecule (underline or arrow hover)                                                                              | `b91ef35`             |
+| 3     | Navbar organism (mobile menu is a native `<dialog>`); Desktop 1440 and Mobile 390 viewports in Storybook                   | `5918eef`             |
+| 3     | Footer organism                                                                                                            | `8d40912`             |
+| 3     | Project Card organism (4 accents; whole card is clickable)                                                                 | `ef37f31`             |
+| 3     | Contact CTA organism                                                                                                       | `54d2aad`             |
+| 3     | Hero organism                                                                                                              | `6788dc7`             |
+| 3     | Contact Form organism (takes its server action as the `action` prop)                                                       | `ded3b83`             |
+| —     | `ink-500` lightened to `#8a80b3` for AA contrast (was `#7a70a3`, 4.41:1)                                                   | `e3fa02e`             |
+| —     | `bg-aurora` blends in Oklch; `--aurora-angle` sets the angle                                                               | `9fbf05a`             |
+| —     | Button labels stay on one line                                                                                             | `4409c8d`             |
+| —     | Vitest pre-bundles `next/link` and `next/navigation`                                                                       | `410892e`             |
 
 ## In progress: Phase 3, molecules and organisms
 
 Phase 2 (atoms) is done: Button, Icon, Tag, Avatar.
 
-Next: **Status** (Available / Teaching / Away in Sketch, `Molecules/Status`).
+All the molecules and organisms are built. Next: the **Contact Form server action** (arktype validation + delivery). Decide how messages are delivered first.
+
+Sketch still has the old `ink-500` (`#7a70a3`); update it to `#8a80b3`.
 
 ### Hover states (designs approved 2026-12-09)
 
@@ -49,19 +64,19 @@ Rules for every hover:
 - `prefers-reduced-motion`: nothing moves (no nudge, no zoom). Colour changes still show.
 - Disabled buttons get no hover.
 
-| Component                        | Hover                                                                                                                                                                                                                                                                             | When              |
-| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| Button (all 4 kinds, both sizes) | Veil: an 8% wash of the button's own text colour (`currentColor`) over the button. Icon nudges 3px toward where it points (↗: 3px right and 3px up; →: 3px right). Text, fill and glow otherwise unchanged. Ghost's veil is a pill 4px inset top and bottom, 10px past each side. | Done (`7c81045`)  |
-| Nav Link                         | Same 8% veil as Button (Sketch Hover variant updated from 10% to 8% on 2026-12-09). The Active link (`aria-current="page"`) gets no hover state.                                                                                                                                  | Done (`412c22e`)  |
-| Text Link, no icon               | 1.5px underline in `currentColor`, 3px below the text, draws in from the left and leaves to the right. Inline links in body copy use the same underline.                                                                                                                          | With the Footer   |
-| Text Link, with icon             | No underline. Icon (14px, volt) nudges 2px.                                                                                                                                                                                                                                       | With the Footer   |
-| Project Card                     | Image zooms to 1.03× inside its frame (800ms) with `brightness(1.1) saturate(1.1)`; a 4% cream veil covers the whole card; the "Read more" arrow nudges 3px with no veil of its own.                                                                                              | With Project Card |
+| Component                        | Hover                                                                                                                                                                                                                                                                             | When             |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
+| Button (all 4 kinds, both sizes) | Veil: an 8% wash of the button's own text colour (`currentColor`) over the button. Icon nudges 3px toward where it points (↗: 3px right and 3px up; →: 3px right). Text, fill and glow otherwise unchanged. Ghost's veil is a pill 4px inset top and bottom, 10px past each side. | Done (`7c81045`) |
+| Nav Link                         | Same 8% veil as Button (Sketch Hover variant updated from 10% to 8% on 2026-12-09). The Active link (`aria-current="page"`) gets no hover state.                                                                                                                                  | Done (`412c22e`) |
+| Text Link, no icon               | 1.5px underline in `currentColor`, 3px below the text, draws in from the left and leaves to the right. Inline links in body copy use the same underline.                                                                                                                          | Done (`b91ef35`) |
+| Text Link, with icon             | No underline. Icon (14px, volt) nudges 2px.                                                                                                                                                                                                                                       | Done (`b91ef35`) |
+| Project Card                     | Image zooms to 1.03× inside its frame (800ms) with `brightness(1.1) saturate(1.1)`; a 4% cream veil covers the whole card; the "Read more" arrow nudges 3px with no veil of its own.                                                                                              | Done (`ef37f31`) |
 
 Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hover` is synthetic). Hover stories use `storybook-addon-pseudo-states` (installed 2026-12-09): set `parameters: { pseudo: { hover: true } }` on a story. The addon only works in the Storybook UI, not in `storybook tools test run`, so don't assert forced hover styles in a `play` function.
 
 ## Still to do
 
-- **Phase 3 molecules and organisms:** Status, Stat, Navbar, Project Card, Hero, Contact CTA, Footer, Contact Form (arktype + server action).
+- **Phase 3:** Contact Form server action (arktype + delivery method).
 - **Phase 4 pages:** Home, About, Projects, Teaching, Contact; desktop 1440 and mobile 390.
 - **Phase 5 launch:** metadata (still "Create Next App"), accessibility pass, merge to `main`, domain on Vercel.
 - Not yet decided: pushing the branch and connecting Vercel.
