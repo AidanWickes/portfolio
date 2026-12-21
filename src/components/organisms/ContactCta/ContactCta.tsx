@@ -6,7 +6,7 @@ import { Icon } from '@/components/atoms/Icon'
 export const ContactCta = () => (
     <section className="relative flex flex-col items-start gap-5 rounded-[48px] bg-aurora p-7 text-ink-950 [--aurora-angle:144deg] lg:gap-6 lg:p-20 lg:[--aurora-angle:108deg]">
         <p className="font-mono text-mono-s uppercase">Hiring?</p>
-        <h2 className="text-[40px]/[44px] font-bold tracking-[-2px] max-lg:max-w-[286px] lg:text-display-l">
+        <h2 className="text-[40px]/[44px] font-bold tracking-[-2px] max-sm:max-w-[286px] lg:text-display-l">
             Let’s build something good.
         </h2>
         <p className="max-w-[560px] text-[17px]/[26px] text-ink-900 lg:text-body-l">
