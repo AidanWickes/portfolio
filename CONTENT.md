@@ -31,8 +31,27 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
       `https://github.com/AidanWickes`
 - [~] Footer: © 2026 Aidan Wickes · Torquay, Devon / Designed in Sketch · Built
   with Next.js
-- [ ] Meta title + description per page (≤60 / ≤155 chars)
-- [ ] Social share image (1200×630)
+- [~] Meta title + description per page (≤60 / ≤155 chars). Titles are
+  "Page · Aidan Wickes"; descriptions (drafted, not in Sketch):
+    - Home: I’m Aidan Wickes, a designer and frontend developer in Devon
+      building accessible, fast sites in Next.js, TypeScript and Drupal. Open
+      to full-time roles.
+    - About: I’m a designer and frontend developer from Torquay, Devon, with
+      four years in industry building accessible, content-rich sites in
+      Next.js and Drupal.
+    - Projects: Personal projects I’ve designed and built end to end:
+      Actifind, a Flutter app for local community sports, and PokéNext, a fast
+      Pokédex in Next.js.
+    - Teaching: I teach computing at South Devon College, on Level 2, T Level
+      and FdSc Computing courses, bringing four years of industry practice
+      into the classroom.
+    - Contact: Hiring for a design or frontend role? Send me a message and
+      I’ll get back to you within two working days.
+- [~] Social share image (1200×630): avatar and name, "I design and build /
+  for the web.", "Designer & frontend developer · Torquay, Devon"
+  (`src/app/opengraph-image.tsx`, not in Sketch)
+- [~] 404 page: "Page not found." · "That link doesn’t go anywhere. Try the
+  home page instead." · Back to home (not in Sketch)
 - [ ] LinkedIn link? (not in design yet)
 
 ## Home (`/`)
@@ -132,7 +151,9 @@ Explains the current role.
 - [~] Status pill: Open to full-time roles
 - [~] Form: Name · Email · Message ("What’s the role, team or project?") · Send
   message · "Reply within 2 working days"
-- [ ] Form backend: arktype validation + delivery method (decide at build time)
+- [~] Sent: button "Message sent" · status "Thanks, I’ll reply within 2
+  working days"
+- [x] Form backend: arktype validation, delivered by Resend
 
 ---
 

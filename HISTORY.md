@@ -60,6 +60,9 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 | 4     | Motion: scroll reveals (`reveal` utility, CSS scroll-driven)                                                                                 | `4219d4d`             |
 | 4     | Motion: mobile menu fade and staggered links                                                                                                 | `00f7960`             |
 | 4     | Motion: page transitions and sliding nav pill (`app/template.tsx`)                                                                           | `a05c2b5`             |
+| 5     | Page descriptions, Open Graph and Twitter card, `en-GB`                                                                                      | `950cbe1`             |
+| 5     | Generated share image and favicon (`assets/` fonts)                                                                                          | `da9ae24`             |
+| 5     | Branded 404 page                                                                                                                             | `0f92eb7`             |
 | —     | `ink-500` lightened to `#8a80b3` for AA contrast (was `#7a70a3`, 4.41:1)                                                                     | `e3fa02e`             |
 | —     | `bg-aurora` blends in Oklch; `--aurora-angle` sets the angle                                                                                 | `9fbf05a`             |
 | —     | Button labels stay on one line                                                                                                               | `4409c8d`             |
@@ -98,5 +101,4 @@ Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hove
 
 ## Still to do
 
-- **Phase 5 launch:** Resend domain verified and a test message received, meta descriptions and social image (page titles are done), accessibility pass, merge to `main`, domain on Vercel.
-- Not yet decided: connecting Vercel (the branch is on GitHub).
+- **Phase 5 launch (Aidan):** approve the draft copy in CONTENT.md (meta descriptions, share image, 404, sent message); connect Vercel and add the three env vars; verify a domain in Resend and send a test message from the live site; merge to `main`; point the domain at Vercel.
