@@ -17,39 +17,42 @@ Next.js 16.5 · React 19.3 · TypeScript 6.0 · Tailwind 4.3 (tokens in `src/sty
 
 ## Done
 
-| Phase | What                                                                                                                       | Commit                |
-| ----- | -------------------------------------------------------------------------------------------------------------------------- | --------------------- |
-| 0     | Upgrade to Next 16, Storybook 11, ESLint 9, Vitest; package audit                                                          | `3582d9b` … `b85f225` |
-| 1     | Aurora tokens in `globals.css` (colours, type, radii, `bg-aurora`, `surface-glass`, `surface-card`), fonts, body styles    | `585bf43`             |
-| 1     | Storybook Foundations page (`src/components/foundations/Foundations.mdx`)                                                  | `1f77107`             |
-| —     | lint-staged formats `.mdx`                                                                                                 | `f821e8e`             |
-| 2     | Button atom (`buttonVariants` + `Button`, 4 kinds × 2 sizes, 6 stories), glow shadow tokens, dark story background         | `e360118`             |
-| 2     | Icon atom (5 inline glyphs, `currentColor`, `aria-hidden` unless labelled, 7 stories)                                      | `5aa59ad`             |
-| 2     | Tag atom (6 tones, `inset-ring` outline, 6 stories), `mono-s` line height 16px                                             | `965ad01`             |
-| —     | `addon-a11y` enabled; story tests fail on accessibility violations (`a11y.test: 'error'`)                                  | `7ed7833`             |
-| 2     | Avatar atom (S/M/L, initials from `name`, `role="img"` + `aria-label`, 3 stories)                                          | `28bf5d4`             |
-| —     | Hover groundwork: `storybook-addon-pseudo-states`, `hocus` variant, `--ease-out-expo`; Storybook packages pinned to 11.0.3 | `24fcfbd`             |
-| 3     | Button hover and focus: 8% veil, 3px icon nudge (motion-safe), Hover and Focus stories                                     | `7c81045`             |
-| 3     | Nav Link molecule (active page from `usePathname`, 4 stories)                                                              | `412c22e`             |
-| 3     | Status molecule (3 kinds)                                                                                                  | `a1389fd`             |
-| 3     | Stat molecule (3 accents)                                                                                                  | `77b0b4a`             |
-| 3     | Text Link molecule (underline or arrow hover)                                                                              | `b91ef35`             |
-| 3     | Navbar organism (mobile menu is a native `<dialog>`); Desktop 1440 and Mobile 390 viewports in Storybook                   | `5918eef`             |
-| 3     | Footer organism                                                                                                            | `8d40912`             |
-| 3     | Project Card organism (4 accents; whole card is clickable)                                                                 | `ef37f31`             |
-| 3     | Contact CTA organism                                                                                                       | `54d2aad`             |
-| 3     | Hero organism                                                                                                              | `6788dc7`             |
-| 3     | Contact Form organism (takes its server action as the `action` prop)                                                       | `ded3b83`             |
-| —     | `ink-500` lightened to `#8a80b3` for AA contrast (was `#7a70a3`, 4.41:1)                                                   | `e3fa02e`             |
-| —     | `bg-aurora` blends in Oklch; `--aurora-angle` sets the angle                                                               | `9fbf05a`             |
-| —     | Button labels stay on one line                                                                                             | `4409c8d`             |
-| —     | Vitest pre-bundles `next/link` and `next/navigation`                                                                       | `410892e`             |
+| Phase | What                                                                                                                                         | Commit                |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
+| 0     | Upgrade to Next 16, Storybook 11, ESLint 9, Vitest; package audit                                                                            | `3582d9b` … `b85f225` |
+| 1     | Aurora tokens in `globals.css` (colours, type, radii, `bg-aurora`, `surface-glass`, `surface-card`), fonts, body styles                      | `585bf43`             |
+| 1     | Storybook Foundations page (`src/components/foundations/Foundations.mdx`)                                                                    | `1f77107`             |
+| —     | lint-staged formats `.mdx`                                                                                                                   | `f821e8e`             |
+| 2     | Button atom (`buttonVariants` + `Button`, 4 kinds × 2 sizes, 6 stories), glow shadow tokens, dark story background                           | `e360118`             |
+| 2     | Icon atom (5 inline glyphs, `currentColor`, `aria-hidden` unless labelled, 7 stories)                                                        | `5aa59ad`             |
+| 2     | Tag atom (6 tones, `inset-ring` outline, 6 stories), `mono-s` line height 16px                                                               | `965ad01`             |
+| —     | `addon-a11y` enabled; story tests fail on accessibility violations (`a11y.test: 'error'`)                                                    | `7ed7833`             |
+| 2     | Avatar atom (S/M/L, initials from `name`, `role="img"` + `aria-label`, 3 stories)                                                            | `28bf5d4`             |
+| —     | Hover groundwork: `storybook-addon-pseudo-states`, `hocus` variant, `--ease-out-expo`; Storybook packages pinned to 11.0.3                   | `24fcfbd`             |
+| 3     | Button hover and focus: 8% veil, 3px icon nudge (motion-safe), Hover and Focus stories                                                       | `7c81045`             |
+| 3     | Nav Link molecule (active page from `usePathname`, 4 stories)                                                                                | `412c22e`             |
+| 3     | Status molecule (3 kinds)                                                                                                                    | `a1389fd`             |
+| 3     | Stat molecule (3 accents)                                                                                                                    | `77b0b4a`             |
+| 3     | Text Link molecule (underline or arrow hover)                                                                                                | `b91ef35`             |
+| 3     | Navbar organism (mobile menu is a native `<dialog>`); Desktop 1440 and Mobile 390 viewports in Storybook                                     | `5918eef`             |
+| 3     | Footer organism                                                                                                                              | `8d40912`             |
+| 3     | Project Card organism (4 accents; whole card is clickable)                                                                                   | `ef37f31`             |
+| 3     | Contact CTA organism                                                                                                                         | `54d2aad`             |
+| 3     | Hero organism                                                                                                                                | `6788dc7`             |
+| 3     | Contact Form organism (takes its server action as the `action` prop)                                                                         | `ded3b83`             |
+| 3     | Contact form server action (`src/app/contact/actions.ts`: arktype validation, sent through Resend) and Vitest `unit` project for `*.test.ts` | `f41f7df`             |
+| —     | `ink-500` lightened to `#8a80b3` for AA contrast (was `#7a70a3`, 4.41:1)                                                                     | `e3fa02e`             |
+| —     | `bg-aurora` blends in Oklch; `--aurora-angle` sets the angle                                                                                 | `9fbf05a`             |
+| —     | Button labels stay on one line                                                                                                               | `4409c8d`             |
+| —     | Vitest pre-bundles `next/link` and `next/navigation`                                                                                         | `410892e`             |
 
-## In progress: Phase 3, molecules and organisms
+## In progress: Phase 4, pages
 
-Phase 2 (atoms) is done: Button, Icon, Tag, Avatar.
+Phases 2 (atoms) and 3 (molecules and organisms) are done.
 
-All the molecules and organisms are built. Next: the **Contact Form server action** (arktype validation + delivery). Decide how messages are delivered first.
+Next: **Home**. Put `isolate overflow-x-clip` on the page wrapper, or the Hero glow causes sideways scrolling. The Contact page passes `sendMessage` to `ContactForm`.
+
+The contact form needs `RESEND_API_KEY`, `CONTACT_TO` and `CONTACT_FROM` (see `.env.example`) in `.env.local` and in Vercel. No spam protection yet: add it if spam arrives.
 
 Sketch still has the old `ink-500` (`#7a70a3`); update it to `#8a80b3`.
 
@@ -76,7 +79,6 @@ Storybook: a story's `play` function can't trigger CSS `:hover` (`userEvent.hove
 
 ## Still to do
 
-- **Phase 3:** Contact Form server action (arktype + delivery method).
 - **Phase 4 pages:** Home, About, Projects, Teaching, Contact; desktop 1440 and mobile 390.
-- **Phase 5 launch:** metadata (still "Create Next App"), accessibility pass, merge to `main`, domain on Vercel.
+- **Phase 5 launch:** Resend domain verified and a test message received, metadata (still "Create Next App"), accessibility pass, merge to `main`, domain on Vercel.
 - Not yet decided: pushing the branch and connecting Vercel.
