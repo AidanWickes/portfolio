@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { useRef, type ComponentProps } from 'react'
+import { useEffect, useRef, type ComponentProps } from 'react'
 
 import { buttonVariants } from '@/components/atoms/Button'
 import { Icon } from '@/components/atoms/Icon'
@@ -26,6 +26,19 @@ export const MobileMenu = () => {
     const dialog = useRef<HTMLDialogElement>(null)
     const pathname = usePathname()
     const close = () => dialog.current?.close()
+
+    // At lg the menu is hidden, but an open modal dialog would still block the page
+    useEffect(() => {
+        const desktop = matchMedia('(min-width: 64rem)')
+        const closeOnDesktop = () => desktop.matches && dialog.current?.close()
+        desktop.addEventListener('change', closeOnDesktop)
+        return () => desktop.removeEventListener('change', closeOnDesktop)
+    }, [])
+
+    // Back and forward buttons change the page without clicking a menu link
+    useEffect(() => {
+        dialog.current?.close()
+    }, [pathname])
 
     return (
         <>
