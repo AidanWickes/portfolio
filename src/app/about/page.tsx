@@ -28,9 +28,9 @@ const path = [
         detail: 'South Devon College · Hi-Tech and Digital Centre',
     },
     {
-        key: '2025–Now',
+        key: 'Now',
         title: 'Independent developer',
-        detail: 'Actifind, HanuFit, guitar.io, PokéNext and a kart tracker',
+        detail: 'Self-employed · Mobile apps and sites',
     },
     {
         key: '2025',

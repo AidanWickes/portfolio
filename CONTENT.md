@@ -63,7 +63,7 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 - [x] Buttons: Get in touch · View projects
 - [x] Stats
     - 5+ · Years in industry, counted from 2021 so it rises each January
-      (Proctors 2021–24, Full Fat Things 2025, independent since 2025)
+      (Proctors 2021–24, Full Fat Things 2025, independent developer since 2025)
     - WCAG 2.1 · Accessibility built in (Proctors accessibility work)
     - BSc · Internet Design, 2:1 (University of Plymouth)
 - [x] Selected work: Actifind, PokéNext (meta: "02 Projects · Personal")
@@ -79,8 +79,7 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 - [~] The path so far (new Independent developer row drafted 2026-12-21)
     - Now · Lecturer & assessor · South Devon College · Hi-Tech and Digital
       Centre
-    - 2025–Now · Independent developer · Actifind, HanuFit, guitar.io, PokéNext
-      and a kart tracker
+    - Now · Independent developer · Self-employed · Mobile apps and sites
     - 2025 · Developer · Full Fat Things · Dignity Funerals rebuild in Next.js
     - 2021–24 · Frontend Web Developer · Proctors · Accessibility, page builder,
       ordering system
