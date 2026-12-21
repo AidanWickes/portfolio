@@ -37,8 +37,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 >
                     Skip to content
                 </a>
-                {/* Clips the glows at the window edge, not at the 1440 column */}
-                <div className="isolate overflow-x-clip">
+                {/* Clips the Aurora at the window edge and at the page bottom (short pages like the 404) */}
+                <div className="isolate overflow-clip">
                     <div className="relative mx-auto max-w-[1440px] px-6 pt-4 lg:px-16 lg:pt-6">
                         <Aurora />
                         <Navbar />
