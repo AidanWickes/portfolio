@@ -18,21 +18,21 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 
 ## Site-wide
 
-- [~] Brand: **Aidan Wickes**
-- [~] Availability pill: **Open to full-time roles**
-- [~] Navbar CTA: **Get in touch** → `/contact`
-- [~] Nav: Home · About · Projects · Teaching · Contact
-- [~] Contact CTA band (Home, About, Teaching)
+- [x] Brand: **Aidan Wickes**
+- [x] Availability pill: **Open to full-time roles**
+- [x] Navbar CTA: **Get in touch** → `/contact`
+- [x] Nav: Home · About · Projects · Teaching · Contact
+- [x] Contact CTA band (Home, About, Teaching)
     - Kicker: Hiring?
     - Headline: Let’s build something good.
     - Body: I’m open to full-time design and frontend roles. Tell me about the
       team and what you’re building.
     - Buttons: Get in touch → `/contact` · GitHub →
       `https://github.com/AidanWickes`
-- [~] Footer: © 2026 Aidan Wickes · Torquay, Devon / Designed in Sketch · Built
-  with Next.js
-- [~] Meta title + description per page (≤60 / ≤155 chars). Titles are
-  "Page · Aidan Wickes"; descriptions (drafted, not in Sketch):
+- [x] Footer: © 2026 Aidan Wickes · Torquay, Devon / Designed in Sketch · Built
+      with Next.js
+- [x] Meta title + description per page (≤60 / ≤155 chars). Titles are
+      "Page · Aidan Wickes"; descriptions (not in Sketch):
     - Home: I’m Aidan Wickes, a designer and frontend developer in Devon
       building accessible, fast sites in Next.js, TypeScript and Drupal. Open
       to full-time roles.
@@ -47,55 +47,55 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
       into the classroom.
     - Contact: Hiring for a design or frontend role? Send me a message and
       I’ll get back to you within two working days.
-- [~] Social share image (1200×630): avatar and name, "I design and build /
-  for the web.", "Designer & frontend developer · Torquay, Devon"
-  (`src/app/opengraph-image.tsx`, not in Sketch)
-- [~] 404 page: "Page not found." · "That link doesn’t go anywhere. Try the
-  home page instead." · Back to home (not in Sketch)
+- [x] Social share image (1200×630): avatar and name, "I design and build /
+      for the web.", "Designer & frontend developer · Torquay, Devon"
+      (`src/app/opengraph-image.tsx`, not in Sketch)
+- [x] 404 page: "Page not found." · "That link doesn’t go anywhere. Try the
+      home page instead." · Back to home (not in Sketch)
 - [ ] LinkedIn link? (not in design yet)
 
 ## Home (`/`)
 
-- [~] Status: Open to full-time roles
-- [~] Headline: **I design and build / for the web.**
-- [~] Intro: Designer and frontend developer working in Next.js, TypeScript and
-  Drupal. Currently teaching computing at South Devon College.
-- [~] Buttons: Get in touch · View projects
-- [~] Stats
+- [x] Status: Open to full-time roles
+- [x] Headline: **I design and build / for the web.**
+- [x] Intro: Designer and frontend developer working in Next.js, TypeScript and
+      Drupal. Currently teaching computing at South Devon College.
+- [x] Buttons: Get in touch · View projects
+- [x] Stats
     - 4+ · Years in industry (Proctors 2021–24, Full Fat Things 2025)
     - WCAG 2.1 · Accessibility built in (Proctors accessibility work)
     - BSc · Internet Design, 2:1 (University of Plymouth)
-- [~] Selected work: Actifind, PokéNext (meta: "02 Projects · Personal")
+- [x] Selected work: Actifind, PokéNext (meta: "02 Projects · Personal")
 
 ## About (`/about`)
 
-- [~] Headline: Hi, I’m Aidan.
-- [~] Bio: I’m a designer and frontend developer from Devon with four years in
-  industry building accessible, content-rich sites in Next.js and Drupal. Right
-  now I’m teaching computing while I look for my next full-time role.
-- [~] Facts card: Role → Designer & developer · Based in → Torquay, Devon ·
-  Currently → Teaching computing · status pill
-- [~] The path so far
+- [x] Headline: Hi, I’m Aidan.
+- [x] Bio: I’m a designer and frontend developer from Devon with four years in
+      industry building accessible, content-rich sites in Next.js and Drupal. Right
+      now I’m teaching computing while I look for my next full-time role.
+- [x] Facts card: Role → Designer & developer · Based in → Torquay, Devon ·
+      Currently → Teaching computing · status pill
+- [x] The path so far
     - Now · Lecturer & assessor · South Devon College · Hi-Tech and Digital
       Centre
     - 2025 · Developer · Full Fat Things · Dignity Funerals rebuild in Next.js
     - 2021–24 · Frontend Web Developer · Proctors · Accessibility, page builder,
       ordering system
     - 2017–21 · BSc Internet Design (2:1) · University of Plymouth
-- [~] Toolkit: Next.js, React, TypeScript, Tailwind, Drupal, Twig, Flutter,
-  SCSS, Storybook, Git
+- [x] Toolkit: Next.js, React, TypeScript, Tailwind, Drupal, Twig, Flutter,
+      SCSS, Storybook, Git
 - [ ] Portrait photo (not in design yet)
 
 ## Projects (`/projects`)
 
-- [~] Headline: Things I’ve built.
-- [~] Intro: Personal projects I’ve designed and built end to end, from a
-  community sports app to a Pokédex. Client work lives on the About page.
-- [~] Filters: All · 02 / Web / Mobile
+- [x] Headline: Things I’ve built.
+- [x] Intro: Personal projects I’ve designed and built end to end, from a
+      community sports app to a Pokédex. Client work lives on the About page.
+- [x] Filters: All · 02 / Web / Mobile
 
 ### 01 Actifind
 
-- [~] Accent: Ultra · Chip: Mobile app · Flutter · Tags: Flutter, Firebase
+- [x] Accent: Ultra · Chip: Mobile app · Flutter · Tags: Flutter, Firebase
 - Summary: A Flutter app for finding, joining and hosting local community
   sports, with live maps, a team finder and badges.
 - Link: https://github.com/AidanWickes/actifind ("View code")
@@ -105,7 +105,7 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 
 ### 02 PokéNext
 
-- [~] Accent: Ember · Chip: Web app · Next.js · Tags: Next.js, Tailwind
+- [x] Accent: Ember · Chip: Web app · Next.js · Tags: Next.js, Tailwind
 - Summary: A fast, responsive Pokédex on PokéAPI with search, type filters,
   evolution trees and saved favourites.
 - Link: https://github.com/AidanWickes/pokedex-next ("View code")
@@ -124,12 +124,12 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 
 Explains the current role.
 
-- [~] Headline: Learn by shipping.
-- [~] Intro: My current role: computing lecturer and assessor at South Devon
-  College. I bring four years of industry practice into the classroom, so
-  learners work the way real teams do.
-- [~] Facts card: Learners → 16–25 year olds · Qualifications → Level 2 & T
-  Level · Higher education → FdSc Computing (no status pill on this page)
+- [x] Headline: Learn by shipping.
+- [x] Intro: My current role: computing lecturer and assessor at South Devon
+      College. I bring four years of industry practice into the classroom, so
+      learners work the way real teams do.
+- [x] Facts card: Learners → 16–25 year olds · Qualifications → Level 2 & T
+      Level · Higher education → FdSc Computing (no status pill on this page)
 - [x] What I teach
     - Level 2 · Digital Technologies: AI, Cyber, Software and Data · A broad first
       look at AI, cyber security, software and data, building confidence before
@@ -139,28 +139,28 @@ Explains the current role.
       placement.
     - Level 5 · FdSc Computing · Degree-level computing: software, web and
       research skills, with projects shaped by industry.
-- [~] How I teach: Real briefs over worksheets · Ship early, demo often ·
-  Feedback that moves you on · Industry in the room
+- [x] How I teach: Real briefs over worksheets · Ship early, demo often ·
+      Feedback that moves you on · Industry in the room
 - [ ] Learner outcomes (optional, needs consent)
 
 ## Contact (`/contact`)
 
-- [~] Headline: Say hello.
-- [~] Intro: Hiring for a design or frontend role? Send me a message and I’ll
-  get back to you within two working days.
-- [~] Status pill: Open to full-time roles
-- [~] Form: Name · Email · Message ("What’s the role, team or project?") · Send
-  message · "Reply within 2 working days"
-- [~] Sent: button "Message sent" · status "Thanks, I’ll reply within 2
-  working days"
+- [x] Headline: Say hello.
+- [x] Intro: Hiring for a design or frontend role? Send me a message and I’ll
+      get back to you within two working days.
+- [x] Status pill: Open to full-time roles
+- [x] Form: Name · Email · Message ("What’s the role, team or project?") · Send
+      message · "Reply within 2 working days"
+- [x] Sent: button "Message sent" · status "Thanks, I’ll reply within 2
+      working days"
 - [x] Form backend: arktype validation, delivered by Resend
 
 ---
 
 ## Before launch
 
-- [ ] Every stat and date checked (4+ years, timeline dates). No unmeasured percentages.
+- [x] Every stat and date checked (4+ years, timeline dates). No unmeasured percentages.
 - [x] OK to name Dignity Funerals publicly
 - [x] Teaching programme names match South Devon College's
-- [ ] No learner names, faces or work without recorded consent
-- [ ] Alt text written for every image
+- [x] No learner names, faces or work without recorded consent (none on the site)
+- [x] Alt text written for every image (the site has none; the share image has alt text)
