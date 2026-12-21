@@ -102,19 +102,46 @@
     border: 1px solid var(--color-ink-700);
 }
 
-/* Gradient headlines on the inner pages */
-@utility text-sunset {
+/*
+ * Gradient headlines. The gradient is twice the text's width and mirrored, so
+ * the colours drift across the text and loop without a seam. Sunset by default
+ */
+@utility text-shimmer {
     background-image: linear-gradient(
         to right in oklch,
-        var(--color-bloom),
-        var(--color-ember),
-        var(--color-volt)
+        var(
+            --shimmer,
+            var(--color-bloom),
+            var(--color-ember) 25%,
+            var(--color-volt) 50%,
+            var(--color-ember) 75%,
+            var(--color-bloom)
+        )
     );
+    background-size: 200% 100%;
     background-clip: text;
     color: transparent;
+    animation: shimmer 12s linear infinite;
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
     /* Room for descenders, which background-clip: text would cut off */
     padding-bottom: 0.2em;
     margin-bottom: -0.2em;
+}
+
+/* The Hero's colours for text-shimmer */
+@utility shimmer-spectrum {
+    --shimmer:
+        var(--color-volt), var(--color-tide) 20%, var(--color-ultra) 35%,
+        var(--color-bloom) 50%, var(--color-ultra) 65%, var(--color-tide) 80%,
+        var(--color-volt);
+}
+
+@keyframes shimmer {
+    to {
+        background-position: -200% 0;
+    }
 }
 
 /* The volt ring on every focused link and button */

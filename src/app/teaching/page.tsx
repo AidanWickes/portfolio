@@ -58,7 +58,7 @@ export default function TeachingPage() {
         <div className="pb-12 lg:pb-16">
             <div className="flex gap-5 pt-14 pb-12 max-lg:flex-col lg:items-end lg:justify-between lg:gap-12 lg:py-30">
                 <div className="flex min-w-0 flex-col gap-5 lg:gap-6">
-                    <h1 className="text-sunset w-fit text-display-m text-balance lg:text-display-l xl:text-display-xl">
+                    <h1 className="text-shimmer w-fit text-display-m text-balance lg:text-display-l xl:text-display-xl">
                         Learn by
                         <br />
                         shipping.

@@ -10,7 +10,7 @@ export default function ContactPage() {
     return (
         <div className="flex flex-col gap-5 py-18 lg:flex-row lg:items-end lg:justify-between lg:gap-12 lg:py-30">
             <div className="flex flex-col items-start gap-5 lg:gap-6">
-                <h1 className="text-sunset w-fit text-display-l max-xl:tracking-[-3px] xl:text-display-xl">
+                <h1 className="text-shimmer w-fit text-display-l max-xl:tracking-[-3px] xl:text-display-xl">
                     Say hello.
                 </h1>
                 <p className="max-w-[540px] text-lead text-cream-300 lg:text-body-l">
