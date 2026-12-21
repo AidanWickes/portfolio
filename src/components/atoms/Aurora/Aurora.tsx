@@ -55,7 +55,9 @@ void main() {
 
 /**
  * The animated rainbow behind the top of every page. A WebGL shader; one still
- * frame with reduced motion, and it stops drawing once scrolled out of view.
+ * frame with reduced motion. It keeps drawing when scrolled out of view: at a
+ * quarter of the pixels that costs almost nothing, and Firefox froze it when an
+ * IntersectionObserver paused it.
  * Dimmer below xl, where text sits on it and needs AA contrast.
  */
 export const Aurora = () => {
@@ -95,7 +97,6 @@ export const Aurora = () => {
 
         const still = matchMedia('(prefers-reduced-motion: reduce)')
         let frame = 0
-        let onScreen = true
         const draw = (now: number) => {
             const { clientWidth: w, clientHeight: h } = canvas
             // Soft shapes: a quarter of the pixels looks the same and costs far less
@@ -105,23 +106,18 @@ export const Aurora = () => {
             gl.uniform2f(size, w, h)
             gl.uniform1f(time, still.matches ? 20 : now / 1000)
             gl.drawArrays(gl.TRIANGLES, 0, 3)
-            frame = onScreen && !still.matches ? requestAnimationFrame(draw) : 0
+            frame = still.matches ? 0 : requestAnimationFrame(draw)
         }
         const restart = () => {
             cancelAnimationFrame(frame)
             draw(performance.now())
         }
-        const observer = new IntersectionObserver(([entry]) => {
-            onScreen = entry.isIntersecting
-            restart()
-        })
-        observer.observe(canvas)
+        restart()
         still.addEventListener('change', restart)
         addEventListener('resize', restart)
 
         return () => {
             cancelAnimationFrame(frame)
-            observer.disconnect()
             still.removeEventListener('change', restart)
             removeEventListener('resize', restart)
         }
