@@ -57,7 +57,7 @@ export default function AboutPage() {
             <Glow />
             <div className="flex gap-5 pt-14 pb-12 max-lg:flex-col lg:items-end lg:justify-between lg:gap-12 lg:py-30">
                 <div className="flex min-w-0 flex-col gap-5 lg:gap-6">
-                    <h1 className="w-fit bg-[linear-gradient(to_right_in_oklch,var(--color-bloom),var(--color-ember),var(--color-volt))] bg-clip-text text-[60px]/[60px] font-bold tracking-[-2px] text-balance text-transparent lg:text-display-l xl:text-display-xl">
+                    <h1 className="text-sunset w-fit text-[60px]/[60px] font-bold text-balance max-lg:tracking-[-2px] lg:text-display-l xl:text-display-xl">
                         Hi, I’m Aidan.
                     </h1>
                     <p className="max-w-[540px] text-[17px]/[26px] text-cream-300 lg:text-body-l">
@@ -67,7 +67,10 @@ export default function AboutPage() {
                         computing while I look for my next full-time role.
                     </p>
                 </div>
-                <FactsCard facts={facts} className="md:self-start lg:shrink-0">
+                <FactsCard
+                    facts={facts}
+                    className="md:max-lg:self-start lg:shrink-0"
+                >
                     <Status>Open to full-time roles</Status>
                 </FactsCard>
             </div>

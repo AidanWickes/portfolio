@@ -60,7 +60,7 @@ export default function TeachingPage() {
             <Glow />
             <div className="flex gap-5 pt-14 pb-12 max-lg:flex-col lg:items-end lg:justify-between lg:gap-12 lg:py-30">
                 <div className="flex min-w-0 flex-col gap-5 lg:gap-6">
-                    <h1 className="w-fit bg-[linear-gradient(to_right_in_oklch,var(--color-bloom),var(--color-ember),var(--color-volt))] bg-clip-text text-[60px]/[60px] font-bold tracking-[-2px] text-balance text-transparent lg:text-display-l xl:text-display-xl">
+                    <h1 className="text-sunset w-fit text-[60px]/[60px] font-bold text-balance max-lg:tracking-[-2px] lg:text-display-l xl:text-display-xl">
                         Learn by
                         <br />
                         shipping.

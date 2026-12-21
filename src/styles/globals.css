@@ -82,6 +82,21 @@
     border: 1px solid var(--color-ink-700);
 }
 
+/* Gradient headlines on the inner pages */
+@utility text-sunset {
+    background-image: linear-gradient(
+        to right in oklch,
+        var(--color-bloom),
+        var(--color-ember),
+        var(--color-volt)
+    );
+    background-clip: text;
+    color: transparent;
+    /* Room for descenders, which background-clip: text would cut off */
+    padding-bottom: 0.2em;
+    margin-bottom: -0.2em;
+}
+
 @custom-variant hocus {
     &:focus-visible {
         @slot;

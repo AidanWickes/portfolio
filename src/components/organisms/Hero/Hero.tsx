@@ -22,7 +22,7 @@ export const Hero = () => (
             <div className="top-15 -right-10 size-35 bg-volt blur-[90px] max-lg:hidden" />
         </div>
         <Status>Open to full-time roles</Status>
-        <h1 className="mt-5 text-[46px]/[50px] font-bold tracking-[-1.5px] text-balance md:text-display-l lg:mt-8 xl:text-display-xl">
+        <h1 className="mt-5 text-[46px]/[50px] font-bold text-balance max-md:tracking-[-1.5px] md:text-display-l lg:mt-8 xl:text-display-xl">
             I design and build{' '}
             <span className="block w-fit bg-[linear-gradient(to_right_in_oklch,var(--color-volt),var(--color-tide)_40%,var(--color-ultra)_70%,var(--color-bloom))] bg-clip-text text-transparent">
                 for the web.
