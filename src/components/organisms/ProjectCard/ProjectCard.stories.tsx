@@ -51,6 +51,23 @@ export const Ember: Story = {
     },
 }
 
+export const InProgress: Story = {
+    args: {
+        accent: 'ember',
+        index: 4,
+        title: 'HanuFit',
+        description:
+            'A fitness app that builds a plan around your goal, with a run/walk timer that speaks cues with the phone locked.',
+        type: 'iOS app · SwiftUI',
+        tags: ['SwiftUI', 'Apple Health'],
+        href: undefined,
+    },
+    play: async ({ canvas }) => {
+        await expect(canvas.getByText('In progress')).toBeInTheDocument()
+        await expect(canvas.queryByRole('link')).not.toBeInTheDocument()
+    },
+}
+
 export const Hover: Story = { parameters: { pseudo: { hover: true } } }
 
 export const Focus: Story = {
