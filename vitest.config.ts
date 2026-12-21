@@ -11,6 +11,13 @@ export default defineConfig({
     test: {
         projects: [
             {
+                test: {
+                    name: 'unit',
+                    environment: 'node',
+                    include: ['src/**/*.test.ts'],
+                },
+            },
+            {
                 extends: true,
                 // Bundle these up front: finding them mid-run reloads every test
                 optimizeDeps: { include: ['next/link', 'next/navigation'] },
