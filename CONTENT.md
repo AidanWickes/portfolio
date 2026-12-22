@@ -118,21 +118,21 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 
 ### 03 Guitar.io
 
-- [~] Accent: Ultra · Chip: Web app · JavaScript · Tags: JavaScript, CSS
+- [x] Accent: Ultra · Chip: Web app · JavaScript · Tags: JavaScript, CSS
 - Summary: Practice tools for guitarists: scale charts, a note finder, a
   metronome and the circle of fifths.
 - Link: https://github.com/AidanWickes/Guitar.io ("View code")
 
 ### 04 HanuFit
 
-- [~] Accent: Ember · Chip: iOS app · SwiftUI · Tags: SwiftUI, Apple Health
+- [x] Accent: Ember · Chip: iOS app · SwiftUI · Tags: SwiftUI, Apple Health
 - Summary: A fitness app that builds a plan around your goal, with a run/walk
   timer that speaks cues with the phone locked.
 - Link: none until the code is on GitHub, so the card says "In progress"
 
 ### 05 Kart Lap Tracker
 
-- [~] Accent: Ultra · Chip: Mobile app · Expo · Tags: React Native, TypeScript
+- [x] Accent: Ultra · Chip: Mobile app · Expo · Tags: React Native, TypeScript
 - Summary: Log karting sessions and lap times, then chart your pace and best
   laps. Everything stays on the phone.
 - Link: none while the repo is private, so the card says "In progress"
