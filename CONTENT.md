@@ -93,7 +93,9 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 - [x] Headline: Things I’ve built.
 - [x] Intro: Personal projects I’ve designed and built end to end, from a
       community sports app to a Pokédex. Client work lives on the About page.
-- [x] Filters: All · 02 / Web / Mobile
+- [x] Filters: All · 05 / Web / Mobile (the count comes from the list)
+- [x] Home's Selected work shows the first two cards; its caption counts them
+      all
 
 ### 01 Actifind
 
@@ -113,6 +115,27 @@ Status key: `[ ]` not started · `[~]` drafted, in Sketch · `[x]` approved
 - Link: https://github.com/AidanWickes/pokedex-next ("View code")
 - Case study material (CV): browsing, search and filter, animated cards, stats
   and evolution trees, favourites in browser storage.
+
+### 03 Guitar.io
+
+- [~] Accent: Ultra · Chip: Web app · JavaScript · Tags: JavaScript, CSS
+- Summary: Practice tools for guitarists: scale charts, a note finder, a
+  metronome and the circle of fifths.
+- Link: https://github.com/AidanWickes/Guitar.io ("View code")
+
+### 04 HanuFit
+
+- [~] Accent: Ember · Chip: iOS app · SwiftUI · Tags: SwiftUI, Apple Health
+- Summary: A fitness app that builds a plan around your goal, with a run/walk
+  timer that speaks cues with the phone locked.
+- Link: none until the code is on GitHub, so the card says "In progress"
+
+### 05 Kart Lap Tracker
+
+- [~] Accent: Ultra · Chip: Mobile app · Expo · Tags: React Native, TypeScript
+- Summary: Log karting sessions and lap times, then chart your pace and best
+  laps. Everything stays on the phone.
+- Link: none while the repo is private, so the card says "In progress"
 
 ### Later
 

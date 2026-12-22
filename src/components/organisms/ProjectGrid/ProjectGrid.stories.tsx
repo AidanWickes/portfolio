@@ -22,9 +22,15 @@ const titles = (canvas: Parameters<NonNullable<Story['play']>>[0]['canvas']) =>
 export const All: Story = {
     play: async ({ canvas }) => {
         await expect(
-            canvas.getByRole('button', { name: 'All · 02' })
+            canvas.getByRole('button', { name: 'All · 05' })
         ).toHaveAttribute('aria-pressed', 'true')
-        await expect(titles(canvas)).toEqual(['Actifind', 'PokéNext'])
+        await expect(titles(canvas)).toEqual([
+            'Actifind',
+            'PokéNext',
+            'Guitar.io',
+            'HanuFit',
+            'Kart Lap Tracker',
+        ])
     },
 }
 
@@ -35,10 +41,10 @@ export const Filtered: Story = {
             canvas.getByRole('button', { name: 'Web' })
         ).toHaveAttribute('aria-pressed', 'true')
         await expect(
-            canvas.getByRole('button', { name: 'All · 02' })
+            canvas.getByRole('button', { name: 'All · 05' })
         ).toHaveAttribute('aria-pressed', 'false')
-        await expect(titles(canvas)).toEqual(['PokéNext'])
-        await expect(canvas.getByText('1 project')).toHaveAttribute(
+        await expect(titles(canvas)).toEqual(['PokéNext', 'Guitar.io'])
+        await expect(canvas.getByText('2 projects')).toHaveAttribute(
             'aria-live',
             'polite'
         )
@@ -46,11 +52,15 @@ export const Filtered: Story = {
         await expect(canvas.getByText('02')).toBeInTheDocument()
 
         await userEvent.click(canvas.getByRole('button', { name: 'Mobile' }))
-        await expect(titles(canvas)).toEqual(['Actifind'])
+        await expect(titles(canvas)).toEqual([
+            'Actifind',
+            'HanuFit',
+            'Kart Lap Tracker',
+        ])
 
-        await userEvent.click(canvas.getByRole('button', { name: 'All · 02' }))
-        await expect(titles(canvas)).toEqual(['Actifind', 'PokéNext'])
-        await expect(canvas.getByText('2 projects')).toBeInTheDocument()
+        await userEvent.click(canvas.getByRole('button', { name: 'All · 05' }))
+        await expect(titles(canvas)).toHaveLength(5)
+        await expect(canvas.getByText('5 projects')).toBeInTheDocument()
     },
 }
 

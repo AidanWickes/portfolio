@@ -20,7 +20,8 @@ type ProjectCardProps = {
     type: string
     tags: string[]
     caption: string
-    href: string
+    /** The code on GitHub. Leave out while the code isn't public: the card shows In progress */
+    href?: string
 }
 
 export const ProjectCard = ({
@@ -35,8 +36,14 @@ export const ProjectCard = ({
 }: ProjectCardProps) => {
     const { from, large, small } = accents[accent]
 
+    // Without a link the card isn't clickable, so it doesn't react to hover
     return (
-        <article className="group veil rounded-card p-[11px] surface-card hover:before:opacity-4 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-volt has-focus-visible:before:opacity-4">
+        <article
+            className={cx(
+                'veil rounded-card p-[11px] surface-card has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-volt has-focus-visible:before:opacity-4',
+                href && 'group hover:before:opacity-4'
+            )}
+        >
             <div className="relative h-55 overflow-hidden rounded-[20px] sm:h-80">
                 <div
                     aria-hidden
@@ -82,17 +89,23 @@ export const ProjectCard = ({
                         {caption}
                     </p>
                     {/* The link's ::after covers the card, so all of it is clickable */}
-                    <Link
-                        href={href}
-                        aria-label={`View code: ${title}`}
-                        className="inline-flex h-12 items-center gap-2 px-1 text-label-m outline-none after:absolute after:inset-0 after:rounded-card"
-                    >
-                        View code
-                        <Icon
-                            name="arrow-up-right"
-                            className="text-volt transition-transform duration-350 ease-out-expo motion-safe:group-hover:translate-x-[3px] motion-safe:group-hover:-translate-y-[3px] motion-safe:group-has-focus-visible:translate-x-[3px] motion-safe:group-has-focus-visible:-translate-y-[3px]"
-                        />
-                    </Link>
+                    {href ? (
+                        <Link
+                            href={href}
+                            aria-label={`View code: ${title}`}
+                            className="inline-flex h-12 items-center gap-2 px-1 text-label-m outline-none after:absolute after:inset-0 after:rounded-card"
+                        >
+                            View code
+                            <Icon
+                                name="arrow-up-right"
+                                className="text-volt transition-transform duration-350 ease-out-expo motion-safe:group-hover:translate-x-[3px] motion-safe:group-hover:-translate-y-[3px] motion-safe:group-has-focus-visible:translate-x-[3px] motion-safe:group-has-focus-visible:-translate-y-[3px]"
+                            />
+                        </Link>
+                    ) : (
+                        <p className="flex h-12 items-center px-1 text-label-m text-cream-300">
+                            In progress
+                        </p>
+                    )}
                 </div>
             </div>
         </article>
