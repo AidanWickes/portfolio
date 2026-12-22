@@ -3,6 +3,8 @@ import { Footer } from '@/components/organisms/Footer'
 import { Navbar } from '@/components/organisms/Navbar'
 import fontVariables from '@/lib/fonts'
 import '@/styles/globals.css'
+import { Analytics } from '@vercel/analytics/next'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import { cx } from 'cva'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
@@ -46,6 +48,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                         <Footer />
                     </div>
                 </div>
+                {/* Vercel's cookieless page views and Core Web Vitals; they only send on Vercel */}
+                <Analytics />
+                <SpeedInsights />
             </body>
         </html>
     )
